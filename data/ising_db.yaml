@@ -1,0 +1,509 @@
+# Ising materials database, v0 (draft).  Schema: data/README.md
+#
+# Inputs only. Symmetry results (MSG, n_min, polynomials, altermagnet labels)
+# are computed by the pipeline from the structure files, never typed in here.
+# Every value carries a source. status: draft = gathered from the literature by
+# an AI assistant, not yet checked against the paper by a person.
+
+schema_version: "0.1"
+compiled: "2026-12-08"
+
+entries:
+
+  # ---------------------------------------------------------------- garnets
+  - id: DAG
+    formula: Dy3Al5O12
+    name: dysprosium aluminum garnet
+    family: rare-earth garnet
+    magnetic_ion: Dy3+
+    roles: [calibration, ucsc]
+    ising:
+      kind: local
+      detail: >-
+        Each Dy moment is pinned along a local cubic axis (x, y or z depending on the
+        site). Kramers doublet with g close to 18 along that axis; the other two
+        g components are very small.
+      source: doi:10.1103/PhysRevB.21.2008
+    T_N_K:
+      value: 2.53
+      note: reported values range from 2.49 to 2.54 K
+      source: doi:10.1063/1.1708360
+    structure:
+      magndata: ["0.127"]
+      source: "Hastings & Corliss, Phys. Rev. 138 (1965), ADS 1965PhRv..138..176H"
+    measurements:
+      - what: domain-odd magnetization and hysteresis in [111] fields (induced staggered field)
+        source: doi:10.1103/PhysRevB.21.2008
+      - what: induced staggered field seen by neutron scattering near the tricritical point
+        source: "Blume et al., Phys. Rev. Lett. 32, 544 (1974)"
+      - what: susceptibility, magnetization and specific heat near T_N
+        source: doi:10.1063/1.1708360
+    altermagnet_literature: {status: unchecked}
+    status: draft
+    notes: >-
+      Calibration point: effect measured and explained microscopically. Non-collinear
+      (three Ising axes); Sergey's view is that it splits into three collinear
+      subsystems, each an altermagnet -- to be checked by the pipeline.
+
+  - id: DGG
+    formula: Dy3Ga5O12
+    name: dysprosium gallium garnet
+    family: rare-earth garnet
+    magnetic_ion: Dy3+
+    roles: [candidate]
+    ising:
+      kind: local
+      detail: >-
+        Dy3+ in yttrium gallium garnet has g = 11.07, 1.07, 7.85 -- strongly
+        anisotropic but less extreme than in DAG.
+      source: doi:10.1103/PhysRevB.21.2008
+    T_N_K:
+      value: 0.373
+      note: confirm that this value in the source refers to DGG
+      source: arXiv:1707.06730
+    structure:
+      magndata: ["0.740"]
+      source: null
+    measurements:
+      - what: magnetization and magnetocaloric properties
+        source: arXiv:2204.01752
+    altermagnet_literature: {status: unchecked}
+    status: draft
+    notes: Giordano & Wolf estimate a g-tensor effect about 700x larger than in DAG.
+
+  - id: TGG
+    formula: Tb3Ga5O12
+    name: terbium gallium garnet
+    family: rare-earth garnet
+    magnetic_ion: Tb3+
+    roles: [candidate]
+    ising:
+      kind: local
+      detail: listed among the garnets with multi-axis Ising antiferromagnetic order (R = Nd, Tb, Dy, Ho, Er)
+      source: arXiv:2406.00694
+    T_N_K:
+      value: 0.25
+      source: arXiv:1707.06730
+    structure:
+      magndata: ["0.742", "0.746"]
+      source: null
+    measurements: []
+    altermagnet_literature: {status: unchecked}
+    status: draft
+    notes: Two MAGNDATA entries -- pick one or run both (one compound, several configurations).
+
+  - id: HoGG
+    formula: Ho3Ga5O12
+    name: holmium gallium garnet
+    family: rare-earth garnet
+    magnetic_ion: Ho3+
+    roles: [candidate]
+    ising:
+      kind: local
+      detail: listed among the garnets with multi-axis Ising antiferromagnetic order
+      source: arXiv:2406.00694
+    T_N_K:
+      value: 0.19
+      note: arXiv:1908.03530 reports about 0.3 K for a single crystal
+      source: arXiv:1707.06730
+    structure:
+      magndata: ["0.745"]
+      source: null
+    measurements:
+      - what: powder neutron diffraction, propagation vector k = (0,0,0)
+        source: arXiv:1908.03530
+    altermagnet_literature: {status: unchecked}
+    status: draft
+
+  - id: ErGG
+    formula: Er3Ga5O12
+    name: erbium gallium garnet
+    family: rare-earth garnet
+    magnetic_ion: Er3+
+    roles: [candidate]
+    ising:
+      kind: local
+      detail: six-sublattice Ising antiferromagnet (Gamma_3), common to many rare-earth garnets
+      source: arXiv:1905.03687
+    T_N_K:
+      value: null
+      source: null
+    structure:
+      magndata: ["0.741"]
+      source: arXiv:1905.03687
+    measurements:
+      - what: crystal-field spectroscopy and neutron powder diffraction
+        source: arXiv:1905.03687
+    altermagnet_literature: {status: unchecked}
+    status: draft
+
+  - id: TbAG
+    formula: Tb3Al5O12
+    name: terbium aluminum garnet
+    family: rare-earth garnet
+    magnetic_ion: Tb3+
+    roles: [candidate]
+    ising:
+      kind: local
+      detail: orders in the same six-sublattice AFA structure as DAG
+      source: arXiv:1707.06730
+    T_N_K:
+      value: 1.35
+      source: arXiv:1707.06730
+    structure:
+      magndata: ["0.744"]
+      source: null
+    measurements: []
+    altermagnet_literature: {status: unchecked}
+    status: draft
+
+  - id: HoAG
+    formula: Ho3Al5O12
+    name: holmium aluminum garnet
+    family: rare-earth garnet
+    magnetic_ion: Ho3+
+    roles: [candidate]
+    ising:
+      kind: local
+      detail: orders in the same six-sublattice AFA structure as DAG
+      source: arXiv:1707.06730
+    T_N_K:
+      value: 0.95
+      source: arXiv:1707.06730
+    structure:
+      magndata: ["0.743"]
+      source: null
+    measurements: []
+    altermagnet_literature: {status: unchecked}
+    status: draft
+
+  # ------------------------------------------------------- rutile fluorides
+  - id: CoF2
+    formula: CoF2
+    family: rutile fluoride
+    magnetic_ion: Co2+
+    roles: [ucsc, calibration]
+    ising:
+      kind: uniaxial
+      detail: >-
+        Moments along c. Co2+ is strongly anisotropic (g = 6.03, 2.30, 4.24 for Co2+
+        in MgF2). A source that explicitly calls CoF2 Ising-like is still needed.
+      source: doi:10.1103/PhysRevB.21.2008
+    T_N_K:
+      value: 38
+      note: 37-38 K reported
+      source: arXiv:2101.05622
+    structure:
+      magndata: ["0.178"]
+      source: arXiv:2606.17848
+    measurements:
+      - what: piezomagnetism; laser-induced THz magnetization
+        source: arXiv:2101.05622
+      - what: optical second-harmonic generation below T_N
+        source: arXiv:2606.17848
+    altermagnet_literature:
+      status: discussed
+      source: arXiv:2411.16188; arXiv:2606.17848; arXiv:2608.14889
+    status: draft
+    notes: >-
+      Piezomagnet: strain gives a coupling linear in H, a confound for the broadening
+      measurement. Giordano & Wolf: no staggered interactions in rutile, so lambda
+      would come from g-tensor anisotropy and non-Ising exchange.
+
+  - id: FeF2
+    formula: FeF2
+    family: rutile fluoride
+    magnetic_ion: Fe2+
+    roles: [candidate]
+    ising:
+      kind: uniaxial
+      detail: >-
+        Strongly anisotropic uniaxial AFM, described as an almost ideal 3D Ising
+        system; measured beta = 0.3258 agrees with 3D Ising.
+      source: PMC6906504
+    T_N_K:
+      value: 78.4
+      source: PMC6906504
+    structure:
+      magndata: []
+      source: null
+    measurements:
+      - what: neutron critical scattering, 1e-4 < |t| < 1e-1
+        source: "Belanger et al., Phys. Rev. B 35, 4823 (1987)"
+      - what: weak spontaneous magnetization below T_N, attributed to piezomagnetism
+        source: "Mattsson et al., J. Magn. Magn. Mater. 136 (1994)"
+    altermagnet_literature: {status: unchecked}
+    status: draft
+    notes: >-
+      Not found in the MAGNDATA index. Same rutile structure as MnF2 (0.15) and CoF2
+      (0.178); needs a structure source before ingestion.
+
+  - id: MnF2
+    formula: MnF2
+    family: rutile fluoride
+    magnetic_ion: Mn2+
+    roles: [control]
+    ising:
+      kind: weak
+      detail: Heisenberg AFM; only a small dipolar uniaxial anisotropy aligns spins along c
+      source: arXiv:1607.07677
+    T_N_K:
+      value: 67.3
+      source: arXiv:1607.07677
+    structure:
+      magndata: ["0.15"]
+      source: null
+    measurements: []
+    altermagnet_literature: {status: unchecked}
+    status: draft
+    notes: >-
+      Magnitude control: same symmetry (same polynomial) as CoF2, but Mn2+ is an S-state
+      ion, so Giordano & Wolf expect an extremely small effect.
+
+  # ------------------------------------------------- zircon-type compounds
+  - id: DyPO4
+    formula: DyPO4
+    family: zircon-type phosphate/vanadate
+    magnetic_ion: Dy3+
+    roles: [candidate]
+    ising:
+      kind: uniaxial
+      detail: sublattice magnetization along c; g_c about 19.5, g_a about 0
+      source: doi:10.1088/0022-3719/4/17/024
+    T_N_K:
+      value: 3.39
+      source: doi:10.1103/PhysRevB.13.3991
+    structure:
+      magndata: []
+      source: doi:10.1016/0038-1098(71)90588-6
+    measurements:
+      - what: Mossbauer spectroscopy across T_N
+        source: doi:10.1103/PhysRevB.13.3991
+      - what: Zeeman spectra; high-field moment measurements
+        source: doi:10.1088/0022-3719/4/17/024
+      - what: magnetoelectric studies of critical behavior (Solid State Commun., 1970)
+        source: cited in doi:10.1016/0038-1098(71)90588-6
+    altermagnet_literature: {status: unchecked}
+    status: draft
+    notes: >-
+      Not in the MAGNDATA index. A linear magnetoelectric effect is reported, so the
+      computed magnetic point group must allow it -- an independent cross-check.
+
+  - id: DyVO4
+    formula: DyVO4
+    family: zircon-type phosphate/vanadate
+    magnetic_ion: Dy3+
+    roles: [candidate]
+    ising:
+      kind: uniaxial
+      detail: large g-value anisotropy; regarded as an Ising antiferromagnet
+      source: doi:10.1007/978-1-4613-4520-6_51
+    T_N_K:
+      value: 3.0
+      note: approximately 3 K
+      source: doi:10.1007/978-1-4613-4520-6_51
+    structure:
+      magndata: ["1.664"]
+      source: null
+    measurements:
+      - what: low-field magnetic properties
+        source: doi:10.1007/978-1-4613-4520-6_51
+    altermagnet_literature: {status: unchecked}
+    status: draft
+    notes: MAGNDATA label does not start with "0." -- likely a non-zero propagation vector; check for an anti-translation.
+
+  # ------------------------------------------------ rare-earth perovskites
+  - id: DyScO3
+    formula: DyScO3
+    family: rare-earth perovskite
+    magnetic_ion: Dy3+
+    roles: [candidate]
+    ising:
+      kind: local
+      detail: Ising-like Dy moments in the ab plane, tilted by about +/-28 degrees (two Ising axes); GxAy order
+      source: doi:10.1103/PhysRevB.96.144407
+    T_N_K:
+      value: 3.1
+      note: 3.1-3.2 K reported
+      source: doi:10.1103/PhysRevB.96.144407
+    structure:
+      magndata: ["0.171"]
+      source: doi:10.1103/PhysRevB.96.144407
+    measurements:
+      - what: single-crystal and powder neutron scattering; magnetization
+        source: doi:10.1103/PhysRevB.96.144407
+      - what: DC and AC magnetization; slow spin dynamics
+        source: arXiv:2204.12398
+    altermagnet_literature: {status: unchecked}
+    status: draft
+    notes: Non-collinear (two Ising axes) -- the subsystem decomposition applies.
+
+  - id: TbScO3
+    formula: TbScO3
+    family: rare-earth perovskite
+    magnetic_ion: Tb3+
+    roles: [candidate]
+    ising:
+      kind: local
+      detail: Ising-like Tb moments in the ab plane at +/-48 degrees to a; GxAy noncollinear order
+      source: arXiv:2303.10578
+    T_N_K:
+      value: 2.53
+      source: arXiv:2303.10578
+    structure:
+      magndata: []
+      source: arXiv:2303.10578
+    measurements:
+      - what: neutron scattering and thermodynamics (quasi-1D Ising behavior)
+        source: arXiv:2303.10578
+    altermagnet_literature: {status: unchecked}
+    status: draft
+    notes: MAGNDATA not checked for this compound.
+
+  - id: TbAlO3
+    formula: TbAlO3
+    family: rare-earth perovskite
+    magnetic_ion: Tb3+
+    roles: [candidate]
+    ising:
+      kind: unclassified
+      detail: magnetoelectric effect near T_N fits an Ising model (beta = 0.32); metamagnetic
+      source: doi:10.1051/jphyslet:019750036010025100
+    T_N_K:
+      value: null
+      source: null
+    structure:
+      magndata: ["0.350"]
+      source: null
+    measurements:
+      - what: linear magnetoelectric effect vs temperature and field direction
+        source: doi:10.1051/jphyslet:019750036010025100
+    altermagnet_literature: {status: unchecked}
+    status: draft
+    notes: Linear magnetoelectric effect reported -- cross-check on the computed point group.
+
+  # ------------------------------------------- all-in-all-out pyrochlores
+  - id: Nd2Zr2O7
+    formula: Nd2Zr2O7
+    family: pyrochlore (all-in-all-out)
+    magnetic_ion: Nd3+
+    roles: [candidate]
+    ising:
+      kind: local
+      detail: strong local <111> Ising anisotropy (dipolar-octupolar doublet)
+      source: arXiv:1507.01801
+    T_N_K:
+      value: 0.285
+      note: arXiv:1511.02749 reports about 0.4 K
+      source: arXiv:1507.01801
+    structure:
+      magndata: ["0.340"]
+      source: arXiv:1511.02749
+    measurements:
+      - what: magnetization and AC susceptibility (dilution fridge)
+        source: arXiv:1507.01801
+      - what: neutron diffraction, AIAO with k = (0,0,0), reduced ordered moment
+        source: arXiv:1511.02749
+    altermagnet_literature: {status: unchecked}
+    status: draft
+    notes: AIAO with k = 0 -- expected to have the same point group as DAG (m-3m'), to be verified by the pipeline.
+
+  - id: Nd2Hf2O7
+    formula: Nd2Hf2O7
+    family: pyrochlore (all-in-all-out)
+    magnetic_ion: Nd3+
+    roles: [candidate]
+    ising:
+      kind: local
+      detail: Nd-based all-in-all-out Ising antiferromagnet
+      source: arXiv:2401.15027
+    T_N_K:
+      value: null
+      note: below about 0.5 K per arXiv:1903.09716
+      source: null
+    structure:
+      magndata: ["0.339"]
+      source: null
+    measurements: []
+    altermagnet_literature: {status: unchecked}
+    status: draft
+
+  - id: Nd2Sn2O7
+    formula: Nd2Sn2O7
+    family: pyrochlore (all-in-all-out)
+    magnetic_ion: Nd3+
+    roles: [candidate]
+    ising:
+      kind: local
+      detail: Nd-based all-in-all-out Ising antiferromagnet
+      source: arXiv:2401.15027
+    T_N_K:
+      value: null
+      source: null
+    structure:
+      magndata: ["0.326"]
+      source: null
+    measurements: []
+    altermagnet_literature: {status: unchecked}
+    status: draft
+
+  - id: Nd2Ir2O7
+    formula: Nd2Ir2O7
+    family: pyrochlore (all-in-all-out)
+    magnetic_ion: Nd3+ and Ir4+
+    roles: [candidate]
+    ising:
+      kind: local
+      detail: domains thought to be switchable through the Ising character of the Nd ions
+      source: arXiv:1508.01318
+    T_N_K:
+      value: null
+      source: null
+    structure:
+      magndata: ["0.954"]
+      source: null
+    measurements: []
+    altermagnet_literature: {status: unchecked}
+    status: draft
+
+  - id: Eu2Ir2O7
+    formula: Eu2Ir2O7
+    family: pyrochlore (all-in-all-out)
+    magnetic_ion: Ir4+
+    roles: [calibration]
+    ising:
+      kind: none
+      detail: >-
+        Ir4+ all-in-all-out order -- a two-domain (time-reversal pair) order parameter,
+        but the ion itself is not single-ion Ising.
+      source: doi:10.1038/srep09711
+    T_N_K:
+      value: 120
+      note: approximate (metal-insulator transition)
+      source: doi:10.1038/nphys4051
+    structure:
+      magndata: ["0.862"]
+      source: null
+    measurements:
+      - what: torque magnetometry -- nonlinear magnetization orthogonal to an in-plane field
+        source: doi:10.1038/nphys4051
+      - what: odd-in-field magnetoresistance; field-cooling selects the AIAO domain (thin films)
+        source: doi:10.1038/srep09711
+    altermagnet_literature: {status: unchecked}
+    status: draft
+    notes: Second calibration point -- the gradient of HxHyHz has effectively been measured.
+
+# Leads not yet sourced well enough to be entries. Promote by adding sourced fields.
+backlog:
+  - {formula: DyAlO3, magndata: ["0.842"], lead: "Dy perovskite, metamagnetic; Ising character to source"}
+  - {formula: TbPO4, magndata: ["0.467"], lead: "zircon-type; low-field properties studied with DyVO4 (doi:10.1007/978-1-4613-4520-6_51)"}
+  - {formula: FeCl2, magndata: ["1.241"], lead: "layered Ising metamagnet, T_N about 24 K; likely negative control"}
+  - {formula: FeBr2, magndata: ["1.242"], lead: "layered metamagnet, T_N 14.2 K (arXiv:cond-mat/9704065); likely negative control"}
+  - {formula: CsCoCl3, magndata: ["1.0.9", "1.0.38"], lead: "quasi-1D Ising chain antiferromagnet"}
+  - {formula: CoNb2O6, magndata: ["1.224", "1.656"], lead: "Ising chain magnet"}
+  - {formula: BaCo2V2O8, magndata: ["1.30"], lead: "Ising-like chain antiferromagnet"}
+  - {formula: SrCo2V2O8, magndata: ["1.71"], lead: "Ising-like chain antiferromagnet"}
+  - {formula: Ca3Co2O6, magndata: ["1.60", "1.1.39"], lead: "Ising chains; partly incommensurate"}
+  - {formula: Dy2Ge2O7, magndata: [], lead: "Ising-like Dy antiferromagnet, T_N about 2 K (arXiv:0808.3596)"}
+  - {formula: K2CoF4, magndata: [], lead: "classic 2D Ising antiferromagnet; not in MAGNDATA index"}
+  - {formula: Cd2Os2O7, magndata: ["0.2"], lead: "AIAO (Os5+), binary order but not single-ion Ising"}

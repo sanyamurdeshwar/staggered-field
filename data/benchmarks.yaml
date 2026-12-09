@@ -1,0 +1,39 @@
+# Non-Ising benchmark structures from Table 1 of the proposal (same schema as ising_db.yaml).
+# DAG and MnF2 are already in ising_db.yaml.
+
+schema_version: "0.1"
+compiled: "2026-12-08"
+
+entries:
+  - id: Cr2O3
+    formula: Cr2O3
+    family: corundum
+    magnetic_ion: Cr3+
+    roles: [benchmark]
+    ising: {kind: none, detail: benchmark for "forbidden by PT", source: null}
+    T_N_K: {value: null, source: null}
+    structure:
+      magndata: ["0.59", "0.110"]
+      source: null
+    measurements: []
+    altermagnet_literature: {status: unchecked}
+    status: draft
+    notes: Expected result -- forbidden at all orders (PT). Two MAGNDATA entries; check both agree.
+
+  - id: NiO
+    formula: NiO
+    family: rock salt
+    magnetic_ion: Ni2+
+    roles: [benchmark]
+    ising: {kind: none, detail: benchmark for "forbidden by anti-translation", source: null}
+    T_N_K: {value: null, source: null}
+    structure:
+      magndata: ["1.6", "1.800", "3.28"]
+      source: null
+    measurements: []
+    altermagnet_literature: {status: unchecked}
+    status: draft
+    notes: >-
+      Expected result for the single-k AFM-II structure -- forbidden (type IV). Several
+      MAGNDATA models exist (3.28 is a multi-k model); this is exactly the "unit is a
+      magnetic configuration, not a formula" case.
