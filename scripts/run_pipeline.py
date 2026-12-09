@@ -52,7 +52,7 @@ def main() -> int:
     for entry_id, label in jobs:
         rec = analyze_file(mdir / f"{label}.mcif", with_polynomials=not args.no_polynomials)
         rows.append({"entry": entry_id, **rec.to_dict()})
-        print(f"{label:8s} {entry_id or '':10s} {short(rows[-1])}")
+        print(f"{label:8s} {entry_id or '':10s} {short(rows[-1]):40s} {rec.altermagnet}")
 
     out = ROOT / "results"
     out.mkdir(exist_ok=True)
@@ -60,12 +60,14 @@ def main() -> int:
     md = [f"# Pipeline results: {name}", "",
           f"{len(rows)} structures. Polynomials in the Cartesian frame of each file's cell "
           "(x || a, y in the ab-plane).", "",
-          "| Entry | MAGNDATA | BNS | Symmetry re-check | Domains | Result |",
-          "|---|---|---|---|---|---|"]
+          "| Entry | MAGNDATA | BNS | Symmetry re-check | Domains | Field coupling | Altermagnet check (independent) |",
+          "|---|---|---|---|---|---|---|"]
     for r in rows:
         md.append(f"| {r['entry'] or ''} | {r['label']} | {r['bns_file'] or ''} | "
-                  f"{r['symmetry_check'] or ''} | {r['order_class'] or ''} | {short(r)} |")
-    flagged = [r for r in rows if r["error"] or (r["symmetry_check"] or "") != "agrees" or r["warnings"]]
+                  f"{r['symmetry_check'] or ''} | {r['order_class'] or ''} | {short(r)} | "
+                  f"{r['altermagnet'] or ''} |")
+    flagged = [r for r in rows if r["error"] or (r["symmetry_check"] or "") != "agrees" or r["warnings"]
+               or (r["theorem_check"] or "consistent") != "consistent"]
     if flagged:
         md += ["", "## Flags", ""]
         md += [f"- **{r['label']}**: " + "; ".join(([r["error"]] if r["error"] else [])

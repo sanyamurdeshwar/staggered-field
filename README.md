@@ -13,10 +13,12 @@ symmetry-only: it does not estimate λ.
 | Part | State |
 |---|---|
 | Symmetry engine (`staggered_field/engine`) | Working. Checked on all 1651 magnetic space groups and all 122 magnetic point groups |
+| Check against Huang et al. (arXiv:2608.20700), Table S1 | All 105 rows match: lowest degree, number of polynomials, and the polynomials themselves in their frame. One typo in their table (second `2'2'2` row should be `2'22'`) |
 | Ising materials database (`data/`) | v0 draft: 20 entries with sources, 12 backlog leads |
-| Structure ingestion (`staggered_field/ingest`) | Working on commensurate MAGNDATA files: reads 2357 of 2362; spglib re-check agrees on 2331 of 2357 (98.9%) |
+| Structure ingestion (`staggered_field/ingest`) | Commensurate MAGNDATA files: reads 2357 of 2362; spglib re-check agrees on 2331 of 2357 (98.9%) |
+| Independent altermagnet check (`staggered_field/altermagnet.py`) | Spin-group test from crystal symmetry + spin signs; non-collinear magnets split into collinear subsystems |
+| The proposal's theorem on real data | Holds for all 1141 collinear compensated MAGNDATA structures (240 altermagnets, 901 conventional) |
 | Results for the database entries | `results/ising_v0.md` |
-| Per-group check against Huang et al. (arXiv:2608.20700) | To do |
 | Incommensurate structures (173 files) | Not supported yet |
 
 ## Quick start
@@ -27,6 +29,7 @@ pip install -e ".[dev]"
 pytest                          # real-file tests skip unless data/mcifs/ exists
 python scripts/mpg_check.py     # engine report
 python scripts/run_pipeline.py  # database entries -> results/ising_v0.{md,json}
+python scripts/check_theorem.py # altermagnet <=> coupling, over all of MAGNDATA (a few minutes)
 ```
 
 To run on real structures, extract the MAGNDATA archive into `data/mcifs/` (see
@@ -38,14 +41,16 @@ To run on real structures, extract the MAGNDATA archive into `data/mcifs/` (see
 staggered_field/
   engine/groups.py       magnetic point groups as lists of Op(W, tau); T / PT tests
   engine/invariants.py   D(g), Molien counts (Eq. 4), Reynolds basis (Eq. 5), Cartesian frames
+  engine/symbols.py      magnetic point group from its symbol (e.g. "4'/mm'm")
   ingest/cif.py          tolerant CIF reader (records every repair)
   ingest/mcif.py         .mcif -> MagneticStructure; full magnetic cell
   ingest/rederive.py     spglib re-derivation and diff
   ingest/classify.py     type IV / two-domain / multi-domain / enlarged cell
+  altermagnet.py         independent spin-group altermagnet test
   pipeline.py            one file -> one Record
   materials.py           load + validate data/*.yaml
 data/                    curated inputs (see data/README.md)
-scripts/                 mpg_check.py, run_pipeline.py
+scripts/                 mpg_check.py, run_pipeline.py, check_theorem.py
 results/                 pipeline outputs (derived, committed)
 tests/                   pytest suite (GitHub Actions runs everything that needs no MAGNDATA files)
 ```
@@ -67,9 +72,8 @@ tests/                   pytest suite (GitHub Actions runs everything that needs
 
 ## Roadmap
 
-1. Per-group regression against Huang et al.'s table (n_min and polynomial basis, not just totals)
-2. Experiment notes for DAG and CoF2: lab-frame P, best field directions, directions where P = 0
-3. Independent altermagnet labels (amcheck, spinspg), including non-collinear subsystem decomposition
-4. Structures for FeF2, DyPO4 and TbScO3 (not in MAGNDATA)
-5. Novelty filter, then a shortlist of measured materials not yet known to be altermagnets
-6. Full-MAGNDATA run with review of flagged files; incommensurate support
+1. Experiment notes for DAG and CoF2: lab-frame P, best field directions, directions where P = 0
+2. Structures for FeF2, DyPO4 and TbScO3 (not in MAGNDATA)
+3. Novelty filter, then a shortlist of measured materials not yet known to be altermagnets
+4. Review the 26 flagged MAGNDATA files; incommensurate support
+5. Verify database entries against their papers (draft -> verified)

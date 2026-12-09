@@ -59,7 +59,7 @@ def has_PT(ops: list[Op]) -> bool:
 def fingerprint(ops: list[Op]) -> tuple:
     """Setting-independent fingerprint: multiset of (det W, tr W, tau).
     On spglib's 1651 MSGs it separates exactly 122 classes = the 122 MPG types."""
-    return tuple(sorted(Counter((int(round(np.linalg.det(op.W))), int(np.trace(op.W)), op.tau)
+    return tuple(sorted(Counter((int(round(np.linalg.det(op.W))), int(round(np.trace(op.W))), op.tau)
                                 for op in ops).items()))
 
 

@@ -17,6 +17,8 @@
   ],
   "frame": "Cartesian: x || a, y in the ab-plane, z || a x b (file's cell)",
   "verdict": "allowed at degree 3 (induced staggered field)",
+  "altermagnet": "non-collinear; subsystems: altermagnet, altermagnet, altermagnet",
+  "theorem_check": null,
   "warnings": [],
   "error": null
  },
@@ -38,6 +40,8 @@
   ],
   "frame": "Cartesian: x || a, y in the ab-plane, z || a x b (file's cell)",
   "verdict": "allowed at degree 3 (induced staggered field)",
+  "altermagnet": "non-collinear; subsystems: altermagnet, altermagnet, altermagnet",
+  "theorem_check": null,
   "warnings": [],
   "error": null
  },
@@ -59,6 +63,8 @@
   ],
   "frame": "Cartesian: x || a, y in the ab-plane, z || a x b (file's cell)",
   "verdict": "allowed at degree 3 (induced staggered field)",
+  "altermagnet": "non-collinear; subsystems: altermagnet, altermagnet, altermagnet",
+  "theorem_check": null,
   "warnings": [
    "disordered site: Tb2 (occupancy 0.015) shares a position with Ga1; kept Ga1"
   ],
@@ -82,6 +88,8 @@
   ],
   "frame": "Cartesian: x || a, y in the ab-plane, z || a x b (file's cell)",
   "verdict": "allowed at degree 3 (induced staggered field)",
+  "altermagnet": "non-collinear; subsystems: altermagnet, altermagnet, altermagnet",
+  "theorem_check": null,
   "warnings": [],
   "error": null
  },
@@ -103,6 +111,8 @@
   ],
   "frame": "Cartesian: x || a, y in the ab-plane, z || a x b (file's cell)",
   "verdict": "allowed at degree 3 (induced staggered field)",
+  "altermagnet": "non-collinear; subsystems: altermagnet, altermagnet, altermagnet",
+  "theorem_check": null,
   "warnings": [],
   "error": null
  },
@@ -124,6 +134,8 @@
   ],
   "frame": "Cartesian: x || a, y in the ab-plane, z || a x b (file's cell)",
   "verdict": "allowed at degree 3 (induced staggered field)",
+  "altermagnet": "non-collinear; subsystems: altermagnet, altermagnet, altermagnet",
+  "theorem_check": null,
   "warnings": [],
   "error": null
  },
@@ -145,6 +157,8 @@
   ],
   "frame": "Cartesian: x || a, y in the ab-plane, z || a x b (file's cell)",
   "verdict": "allowed at degree 3 (induced staggered field)",
+  "altermagnet": "non-collinear; subsystems: altermagnet, altermagnet, altermagnet",
+  "theorem_check": null,
   "warnings": [],
   "error": null
  },
@@ -166,6 +180,8 @@
   ],
   "frame": "Cartesian: x || a, y in the ab-plane, z || a x b (file's cell)",
   "verdict": "allowed at degree 3 (induced staggered field)",
+  "altermagnet": "non-collinear; subsystems: altermagnet, altermagnet, altermagnet",
+  "theorem_check": null,
   "warnings": [],
   "error": null
  },
@@ -187,6 +203,8 @@
   ],
   "frame": "Cartesian: x || a, y in the ab-plane, z || a x b (file's cell)",
   "verdict": "allowed at degree 3 (induced staggered field)",
+  "altermagnet": "altermagnet",
+  "theorem_check": "consistent",
   "warnings": [],
   "error": null
  },
@@ -208,6 +226,8 @@
   ],
   "frame": "Cartesian: x || a, y in the ab-plane, z || a x b (file's cell)",
   "verdict": "allowed at degree 3 (induced staggered field)",
+  "altermagnet": "altermagnet",
+  "theorem_check": "consistent",
   "warnings": [],
   "error": null
  },
@@ -227,6 +247,8 @@
   "polynomials": [],
   "frame": null,
   "verdict": "forbidden at all orders: anti-translation (T in M)",
+  "altermagnet": "conventional AFM",
+  "theorem_check": "consistent",
   "warnings": [],
   "error": null
  },
@@ -246,6 +268,8 @@
   "polynomials": [],
   "frame": null,
   "verdict": "forbidden at all orders: PT in M",
+  "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM",
+  "theorem_check": null,
   "warnings": [],
   "error": null
  },
@@ -265,6 +289,8 @@
   "polynomials": [],
   "frame": null,
   "verdict": "forbidden at all orders: PT in M",
+  "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM",
+  "theorem_check": null,
   "warnings": [],
   "error": null
  },
@@ -286,6 +312,8 @@
   ],
   "frame": "Cartesian: x || a, y in the ab-plane, z || a x b (file's cell)",
   "verdict": "allowed at degree 3 (induced staggered field)",
+  "altermagnet": "non-collinear; subsystems: not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated",
+  "theorem_check": null,
   "warnings": [],
   "error": null
  },
@@ -307,6 +335,8 @@
   ],
   "frame": "Cartesian: x || a, y in the ab-plane, z || a x b (file's cell)",
   "verdict": "allowed at degree 3 (induced staggered field)",
+  "altermagnet": "non-collinear; subsystems: not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated",
+  "theorem_check": null,
   "warnings": [],
   "error": null
  },
@@ -328,6 +358,8 @@
   ],
   "frame": "Cartesian: x || a, y in the ab-plane, z || a x b (file's cell)",
   "verdict": "allowed at degree 3 (induced staggered field)",
+  "altermagnet": "non-collinear; subsystems: not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated",
+  "theorem_check": null,
   "warnings": [],
   "error": null
  },
@@ -349,6 +381,8 @@
   ],
   "frame": "Cartesian: x || a, y in the ab-plane, z || a x b (file's cell)",
   "verdict": "allowed at degree 3 (induced staggered field)",
+  "altermagnet": "non-collinear; subsystems: not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated",
+  "theorem_check": null,
   "warnings": [],
   "error": null
  },
@@ -370,6 +404,8 @@
   ],
   "frame": "Cartesian: x || a, y in the ab-plane, z || a x b (file's cell)",
   "verdict": "allowed at degree 3 (induced staggered field)",
+  "altermagnet": "non-collinear; subsystems: not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated",
+  "theorem_check": null,
   "warnings": [],
   "error": null
  },
@@ -389,6 +425,8 @@
   "polynomials": [],
   "frame": null,
   "verdict": "forbidden at all orders: PT in M",
+  "altermagnet": "conventional AFM",
+  "theorem_check": "consistent",
   "warnings": [],
   "error": null
  },
@@ -408,6 +446,8 @@
   "polynomials": [],
   "frame": null,
   "verdict": "forbidden at all orders: PT in M",
+  "altermagnet": "conventional AFM",
+  "theorem_check": "consistent",
   "warnings": [],
   "error": null
  },
@@ -427,6 +467,8 @@
   "polynomials": [],
   "frame": null,
   "verdict": "forbidden at all orders: anti-translation (T in M)",
+  "altermagnet": "conventional AFM",
+  "theorem_check": "consistent",
   "warnings": [
    "non-UTF-8 bytes replaced"
   ],
@@ -448,6 +490,8 @@
   "polynomials": [],
   "frame": null,
   "verdict": "forbidden at all orders: anti-translation (T in M)",
+  "altermagnet": "conventional AFM",
+  "theorem_check": "consistent",
   "warnings": [],
   "error": null
  },
@@ -467,6 +511,8 @@
   "polynomials": [],
   "frame": null,
   "verdict": "forbidden at all orders: anti-translation (T in M)",
+  "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM, conventional AFM, conventional AFM",
+  "theorem_check": null,
   "warnings": [
    "line 82: extra ']' ignored",
    "line 83: extra ']' ignored"

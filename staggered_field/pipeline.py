@@ -5,6 +5,7 @@ from __future__ import annotations
 from dataclasses import asdict, dataclass, field
 from pathlib import Path
 
+from .altermagnet import ALTERMAGNET, CONVENTIONAL, classify_altermagnet
 from .engine import has_PT, has_T, lowest_odd_degree, molien_coefficients
 from .engine.invariants import (cartesian_field_matrices, reynolds_basis,
                                 reynolds_basis_from_matrices)
@@ -32,6 +33,8 @@ class Record:
     polynomials: list[str] = field(default_factory=list)
     frame: str | None = None
     verdict: str | None = None
+    altermagnet: str | None = None         # independent spin-group label
+    theorem_check: str | None = None       # collinear compensated only: label vs coupling
     warnings: list[str] = field(default_factory=list)
     error: str | None = None
 
@@ -87,5 +90,11 @@ def analyze_file(path: str | Path, with_polynomials: bool = True) -> Record:
             assert len(basis) == rec.n_invariants
             rec.polynomials = [str(p) for p in basis]
     rec.verdict = _verdict(rec)
+    am = classify_altermagnet(ms)
+    rec.altermagnet = am.summary
+    if am.collinear and am.label in (ALTERMAGNET, CONVENTIONAL):
+        allowed = not rec.has_T and not rec.has_PT
+        rec.theorem_check = ("consistent" if (am.label == ALTERMAGNET) == allowed
+                             else "INCONSISTENT: altermagnet label disagrees with coupling")
     rec.warnings = ms.warnings
     return rec

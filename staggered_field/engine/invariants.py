@@ -42,7 +42,7 @@ def field_action(op: Op) -> np.ndarray:
 
 def sym_power_traces(M: np.ndarray, nmax: int = NMAX) -> list[int]:
     """Coefficients of 1/det(I - tM) = sum_n t^n tr Sym^n(M), exact for integer M."""
-    a1 = int(np.trace(M))
+    a1 = int(round(np.trace(M)))
     a2 = int(round((np.trace(M) ** 2 - np.trace(M @ M)) / 2))
     a3 = _det(M)
     c = [1]

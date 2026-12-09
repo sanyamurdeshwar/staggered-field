@@ -1,0 +1,110 @@
+# Huang et al., arXiv:2608.20700, Supplemental Table S1 (all 105 rows), transcribed from the PDF.
+# ASCII symbols: '-' = overbar, "'" = prime. n_min '-' = forbidden (PT in M).
+# Basis: ';'-separated polynomials in Bx, By, Bz, in the paper's Cartesian frame.
+# symbol_used differs from symbol_printed only where the printed symbol is a typo.
+symbol_printed,symbol_used,parent,n_min,basis
+-1,-1,-11',1,Bx; By; Bz
+-1',-1',-11',-,
+-3,-3,-31',1,Bz
+-3',-3',-31',-,
+-3m',-3m',-3m1',1,Bz
+-3m,-3m,-3m1',3,Bx*(Bx**2-3*By**2)
+-3'm',-3'm',-3m1',-,
+-3'm,-3'm,-3m1',-,
+-4,-4,-41',1,Bz
+-4',-4',-41',3,Bx*By*Bz; Bz*(Bx-By)*(Bx+By)
+-42'm',-42'm',-42m1',1,Bz
+-4'2m',-4'2m',-42m1',3,Bx*By*Bz
+-4'2'm,-4'2'm,-42m1',3,Bz*(Bx-By)*(Bx+By)
+-42m,-42m,-42m1',5,Bx*By*Bz*(Bx-By)*(Bx+By)
+-4'3m',-4'3m',-43m1',3,Bx*By*Bz
+-43m,-43m,-43m1',9,Bx*By*Bz*(Bx-By)*(Bx+By)*(Bx-Bz)*(Bx+Bz)*(By-Bz)*(By+Bz)
+-6,-6,-61',1,Bz
+-6',-6',-61',3,Bx*(Bx**2-3*By**2); By*(3*Bx**2-By**2)
+-6m'2',-6m'2',-6m21',1,Bz
+-6'm'2,-6'm'2,-6m21',3,By*(3*Bx**2-By**2)
+-6'm2',-6'm2',-6m21',3,Bx*(Bx**2-3*By**2)
+-6m2,-6m2,-6m21',7,Bx*By*Bz*(Bx**2-3*By**2)*(3*Bx**2-By**2)
+1,1,11',1,Bx; By; Bz
+2/m,2/m,2/m1',1,By
+2'/m',2'/m',2/m1',1,Bx; Bz
+2/m',2/m',2/m1',-,
+2'/m,2'/m,2/m1',-,
+2,2,21',1,By
+2',2',21',1,Bx; Bz
+22'2',22'2',2221',1,Bx
+2'2'2,2'22',2221',1,By
+2'2'2,2'2'2,2221',1,Bz
+222,222,2221',3,Bx*By*Bz
+23,23,231',3,Bx*By*Bz
+3,3,31',1,Bz
+32',32',321',1,Bz
+32,32,321',3,Bx*(Bx**2-3*By**2)
+3m',3m',3m1',1,Bz
+3m,3m,3m1',3,Bx*(Bx**2-3*By**2)
+4/m,4/m,4/m1',1,Bz
+4'/m,4'/m,4/m1',3,Bx*By*Bz; Bz*(Bx-By)*(Bx+By)
+4/m',4/m',4/m1',-,
+4'/m',4'/m',4/m1',-,
+4/mm'm',4/mm'm',4/mmm1',1,Bz
+4'/mmm',4'/mmm',4/mmm1',3,Bx*By*Bz
+4'/mm'm,4'/mm'm,4/mmm1',3,Bz*(Bx-By)*(Bx+By)
+4/mmm,4/mmm,4/mmm1',5,Bx*By*Bz*(Bx-By)*(Bx+By)
+4/m'm'm',4/m'm'm',4/mmm1',-,
+4/m'mm,4/m'mm,4/mmm1',-,
+4'/m'm'm,4'/m'm'm,4/mmm1',-,
+4'/m'mm',4'/m'mm',4/mmm1',-,
+4,4,41',1,Bz
+4',4',41',3,Bx*By*Bz; Bz*(Bx-By)*(Bx+By)
+42'2',42'2',4221',1,Bz
+4'22',4'22',4221',3,Bx*By*Bz
+4'2'2,4'2'2,4221',3,Bz*(Bx-By)*(Bx+By)
+422,422,4221',5,Bx*By*Bz*(Bx-By)*(Bx+By)
+4'32',4'32',4321',3,Bx*By*Bz
+432,432,4321',9,Bx*By*Bz*(Bx-By)*(Bx+By)*(Bx-Bz)*(Bx+Bz)*(By-Bz)*(By+Bz)
+4m'm',4m'm',4mm1',1,Bz
+4'mm',4'mm',4mm1',3,Bx*By*Bz
+4'm'm,4'm'm,4mm1',3,Bz*(Bx-By)*(Bx+By)
+4mm,4mm,4mm1',5,Bx*By*Bz*(Bx-By)*(Bx+By)
+6/m,6/m,6/m1',1,Bz
+6'/m',6'/m',6/m1',3,Bx*(Bx**2-3*By**2); By*(3*Bx**2-By**2)
+6/m',6/m',6/m1',-,
+6'/m,6'/m,6/m1',-,
+6/mm'm',6/mm'm',6/mmm1',1,Bz
+6'/m'm'm,6'/m'm'm,6/mmm1',3,By*(3*Bx**2-By**2)
+6'/m'mm',6'/m'mm',6/mmm1',3,Bx*(Bx**2-3*By**2)
+6/mmm,6/mmm,6/mmm1',7,Bx*By*Bz*(Bx**2-3*By**2)*(3*Bx**2-By**2)
+6/m'm'm',6/m'm'm',6/mmm1',-,
+6/m'mm,6/m'mm,6/mmm1',-,
+6'/mmm',6'/mmm',6/mmm1',-,
+6'/mm'm,6'/mm'm,6/mmm1',-,
+6,6,61',1,Bz
+6',6',61',3,Bx*(Bx**2-3*By**2); By*(3*Bx**2-By**2)
+62'2',62'2',6221',1,Bz
+6'2'2,6'2'2,6221',3,By*(3*Bx**2-By**2)
+6'22',6'22',6221',3,Bx*(Bx**2-3*By**2)
+622,622,6221',7,Bx*By*Bz*(Bx**2-3*By**2)*(3*Bx**2-By**2)
+6m'm',6m'm',6mm1',1,Bz
+6'mm',6'mm',6mm1',3,Bx*(Bx**2-3*By**2)
+6'm'm,6'm'm,6mm1',3,By*(3*Bx**2-By**2)
+6mm,6mm,6mm1',7,Bx*By*Bz*(Bx**2-3*By**2)*(3*Bx**2-By**2)
+m-3,m-3,m-31',3,Bx*By*Bz
+m'-3',m'-3',m-31',-,
+m-3m',m-3m',m-3m1',3,Bx*By*Bz
+m-3m,m-3m,m-3m1',9,Bx*By*Bz*(Bx-By)*(Bx+By)*(Bx-Bz)*(Bx+Bz)*(By-Bz)*(By+Bz)
+m'-3'm',m'-3'm',m-3m1',-,
+m'-3'm,m'-3'm,m-3m1',-,
+m,m,m1',1,By
+m',m',m1',1,Bx; Bz
+m'm'2,m'm'2,mm21',1,Bz
+m'm2',m'm2',mm21',1,By
+mm'2',mm'2',mm21',1,Bx
+mm2,mm2,mm21',3,Bx*By*Bz
+mm'm',mm'm',mmm1',1,Bx
+m'mm',m'mm',mmm1',1,By
+m'm'm,m'm'm,mmm1',1,Bz
+mmm,mmm,mmm1',3,Bx*By*Bz
+m'm'm',m'm'm',mmm1',-,
+m'mm,m'mm,mmm1',-,
+mm'm,mm'm,mmm1',-,
+mmm',mmm',mmm1',-,

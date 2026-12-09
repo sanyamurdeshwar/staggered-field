@@ -43,3 +43,26 @@ def test_pinned_result(label):
     assert rec.order_class == order
     assert rec.n_min == n
     assert rec.polynomials == polys
+
+
+AM3 = "non-collinear; subsystems: altermagnet, altermagnet, altermagnet"
+NC4 = "non-collinear; subsystems: " + ", ".join(["not symmetry-compensated"] * 4)
+AM_EXPECTED = {
+    **{lab: AM3 for lab in ["0.127", "0.740", "0.741", "0.742", "0.743", "0.744", "0.745", "0.746"]},
+    "0.178": "altermagnet", "0.15": "altermagnet",                      # CoF2, MnF2
+    **{lab: NC4 for lab in ["0.340", "0.339", "0.326", "0.954", "0.862"]},  # AIAO: no compensated subsystems
+    "0.171": "non-collinear; subsystems: conventional AFM, conventional AFM",
+    "0.350": "non-collinear; subsystems: conventional AFM, conventional AFM",
+    "1.664": "conventional AFM", "0.59": "conventional AFM", "0.110": "conventional AFM",
+    "1.6": "conventional AFM", "1.800": "conventional AFM",
+    "3.28": "non-collinear; subsystems: " + ", ".join(["conventional AFM"] * 4),
+}
+
+
+@pytest.mark.parametrize("label", sorted(AM_EXPECTED))
+def test_altermagnet_label(label):
+    """Independent spin-group label. DAG-type garnets: three altermagnetic subsystems
+    (Sergey's decomposition); AIAO pyrochlores do not decompose that way."""
+    rec = analyze_file(MCIF_DIR / f"{label}.mcif", with_polynomials=False)
+    assert rec.altermagnet == AM_EXPECTED[label]
+    assert rec.theorem_check in (None, "consistent")
