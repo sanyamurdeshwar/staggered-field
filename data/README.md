@@ -4,6 +4,19 @@
 |---|---|
 | `ising_db.yaml` | Curated Ising materials (v0, draft): 20 entries plus a backlog of leads |
 | `benchmarks.yaml` | Non-Ising benchmark structures from Table 1 (Cr2O3, NiO) |
+| `mcifs/` | **Local only, git-ignored.** The MAGNDATA database, one `<label>.mcif` per entry |
+
+## Getting the MAGNDATA files
+
+Download the repository from your MAGNDATA account, then extract it here:
+
+```bash
+tar -xjf ~/Downloads/<magndata archive>.tar.bz2 -C data/     # creates data/mcifs/
+```
+
+The archive also contains macOS `._*` metadata files; the code ignores them. Do not commit
+the files: the database's usage conditions have not been checked for a public repo. Tests
+in `tests/test_magndata.py` run only when `data/mcifs/` exists (or set `STAGGERED_MCIF_DIR`).
 
 ## Rules
 

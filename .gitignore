@@ -9,6 +9,11 @@ dist/
 venv/
 .ipynb_checkpoints/
 
+# MAGNDATA files: terms of use unclear for a public repo -- keep local
+data/mcifs
+data/mcif
+*.tar.bz2
+
 # macOS
 .DS_Store
 
