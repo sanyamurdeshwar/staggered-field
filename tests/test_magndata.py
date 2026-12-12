@@ -66,3 +66,36 @@ def test_altermagnet_label(label):
     rec = analyze_file(MCIF_DIR / f"{label}.mcif", with_polynomials=False)
     assert rec.altermagnet == AM_EXPECTED[label]
     assert rec.theorem_check in (None, "consistent")
+
+
+# ---- review decisions and repaired files (data/magndata_review.yaml) ----
+def test_excluded_file_is_marked():
+    rec = analyze_file(MCIF_DIR / "0.1175.mcif", with_polynomials=False)
+    assert rec.review.startswith("exclude") and rec.error
+
+
+@pytest.mark.parametrize("label", ["2.45", "2.46"])
+def test_type_iv_verdict_is_robust(label):
+    """spglib finds a larger group than the file, but both are type IV."""
+    rec = analyze_file(MCIF_DIR / f"{label}.mcif", with_polynomials=False)
+    assert rec.review.startswith("accept") and rec.has_T
+
+
+@pytest.mark.parametrize("label", ["1.858", "1.859", "2.19", "1.283", "0.100", "1.89"])
+def test_previously_broken_files_now_agree(label):
+    """Repaired tables, stray brackets, disorder merging, edge duplicates."""
+    rec = analyze_file(MCIF_DIR / f"{label}.mcif", with_polynomials=False)
+    assert rec.error is None
+    assert rec.symmetry_check.startswith("agrees")
+
+
+def test_dag_notes_match_history():
+    """Strongest along [111], zero along [100] and [110] -- where the 1970s anomalies were and were not."""
+    from staggered_field.ingest.mcif import read_mcif
+    from staggered_field.notes import build_notes
+    ms = read_mcif(MCIF_DIR / "0.127.mcif")
+    nt = build_notes(ms, analyze_file(MCIF_DIR / "0.127.mcif", with_polynomials=False), "DAG")
+    pa = nt.polys[0]
+    rows = {r.uvw: r.rel for r in pa.table}
+    assert pa.best_uvw == (1, 1, 1) and pa.n_equivalent_best == 4
+    assert rows[(1, 0, 0)] == 0 and rows[(1, 1, 0)] == 0 and rows[(1, 1, 1)] == pytest.approx(1)

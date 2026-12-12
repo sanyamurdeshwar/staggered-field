@@ -24,6 +24,7 @@ from ..engine.groups import Op, unique_ops
 from .cif import CifBlock, read_cif
 
 MOMENT_TOL = 1e-3   # Bohr magnetons; moments are given to 2-4 decimals
+SITE_TOL = 1e-2     # Angstrom; atoms closer than this are the same position
 _TERM = re.compile(r"[+-]?[^+-]+")
 _NUM = re.compile(r"^-?\d+(\.\d*)?|^-?\.\d+")
 
@@ -87,7 +88,7 @@ def lattice_from_cell(a, b, c, alpha, beta, gamma) -> np.ndarray:
 
 
 def _parse_k(s: str) -> np.ndarray:
-    vals = s.strip().strip("[]").replace(",", " ").split()
+    vals = s.replace("[", " ").replace("]", " ").replace(",", " ").split()
     return np.array([float(Fraction(v)) for v in vals])
 
 
@@ -134,42 +135,87 @@ class MagneticStructure:
         if msg not in self.warnings:
             self.warnings.append(msg)
 
-    def full_cell(self, tol: float = 1e-4):
+    def full_cell(self, tol: float = SITE_TOL):
         """All atoms in the magnetic cell: (positions, species, Cartesian moments).
 
-        Partially occupied sites that share a position (antisite disorder) are
-        resolved by keeping the majority site, with a warning. Raises MCIFError
-        if two fully occupied atoms overlap, or if symmetry puts two different
-        moments on one site (a broken file or a reader bug)."""
-        pos, spec, mom, occ, lab = [], [], [], [], []
-        # majority sites first, so minority ones are the ones dropped
-        for s in sorted(self.sites, key=lambda s: -s.occupancy):
+        Atoms closer than ``tol`` (Angstrom) are the same position.
+        * Same site generated twice by symmetry: its moments must agree, else MCIFError.
+        * Symmetry-equivalent sites listed separately (O1_1, O1_2 ...): merged.
+        * Partially occupied sites sharing a position (substitutional disorder):
+          merged into one mixed atom, e.g. species 'Cu0.5+Fe0.5', whose moment is
+          the sum of the listed moments. No atom and no moment is ever dropped.
+        * Two fully occupied, different atoms on one position: MCIFError."""
+        cache = getattr(self, "_full_cell_cache", None)
+        if cache is not None and cache[0] == tol:
+            return cache[1]
+        LT = self.lattice.T
+        entries = []                  # [frac, [(label, species, occ, moment), ...]]
+        # periodic spatial hash on fractional coordinates; bins are wider than tol
+        # (in every direction, also for skewed cells), and neighbour bins wrap around
+        heights = abs(np.linalg.det(self.lattice)) / np.linalg.norm(
+            np.cross(self.lattice[[1, 2, 0]], self.lattice[[2, 0, 1]]), axis=1)
+        nbin = np.maximum(1, np.floor(heights / (2 * tol)).astype(int))
+        grid: dict[tuple, list[int]] = {}
+
+        def find(x):
+            key = tuple((np.floor(x * nbin).astype(int)) % nbin)
+            for dx in (-1, 0, 1):
+                for dy in (-1, 0, 1):
+                    for dz in (-1, 0, 1):
+                        nb = ((key[0] + dx) % nbin[0], (key[1] + dy) % nbin[1], (key[2] + dz) % nbin[2])
+                        for k in grid.get(nb, ()):
+                            d = (x - entries[k][0] + 0.5) % 1.0 - 0.5
+                            if np.linalg.norm(LT @ d) < tol:
+                                return k, key
+            return None, key
+
+        for s in self.sites:
             for op in self.ops:
                 x = (op.W @ s.frac + op.t) % 1.0
-                x[np.isclose(x, 1.0, atol=tol)] = 0.0
+                x[np.abs(x - 1.0) < 1e-9] = 0.0
                 m = op.theta * round(np.linalg.det(op.W)) * self.w_cartesian(op.W) @ s.moment
-                for k, p in enumerate(pos):
-                    d = (x - p + 0.5) % 1.0 - 0.5
-                    if np.all(np.abs(d) < tol):
-                        partial = min(occ[k], s.occupancy) < 1.0
-                        if lab[k] != s.label and partial:
-                            self._warn(f"disordered site: {s.label} (occupancy {s.occupancy:g}) "
-                                       f"shares a position with {lab[k]}; kept {lab[k]}")
-                        elif lab[k] != s.label and spec[k] != s.species:
-                            raise MCIFError(f"{s.label} overlaps {lab[k]} ({spec[k]})")
-                        elif not np.allclose(mom[k], m, atol=MOMENT_TOL):
-                            raise MCIFError(f"inconsistent moment on {s.label}: "
-                                            f"{np.round(mom[k], 3)} vs {np.round(m, 3)}")
-                        elif lab[k] != s.label:
-                            self._warn("file lists symmetry-equivalent sites separately; merged")
-                        break
+                k, key = find(x)
+                if k is None:
+                    entries.append([x, [(s.label, s.species, s.occupancy, m)]])
+                    grid.setdefault(key, []).append(len(entries) - 1)
+                    continue
+                occupants = entries[k][1]
+                same = [o for o in occupants if o[0] == s.label]
+                if same:
+                    if not np.allclose(same[0][3], m, atol=MOMENT_TOL):
+                        raise MCIFError(f"inconsistent moment on {s.label}: "
+                                        f"{np.round(same[0][3], 3)} vs {np.round(m, 3)}")
+                    continue
+                occupants.append((s.label, s.species, s.occupancy, m))
+
+        pos, spec, mom = [], [], []
+        for x, occupants in entries:
+            if len(occupants) == 1:
+                spec.append(occupants[0][1])
+                mom.append(occupants[0][3])
+            else:
+                species = {o[1] for o in occupants}
+                if all(o[2] >= 1.0 for o in occupants):
+                    if len(species) > 1:
+                        raise MCIFError(f"{occupants[0][0]} overlaps {occupants[1][0]} "
+                                        f"(both fully occupied)")
+                    if not all(np.allclose(o[3], occupants[0][3], atol=MOMENT_TOL)
+                               for o in occupants):
+                        raise MCIFError(f"sites {[o[0] for o in occupants]} coincide "
+                                        f"with different moments")
+                    self._warn("file lists symmetry-equivalent sites separately; merged")
+                    spec.append(occupants[0][1])
+                    mom.append(occupants[0][3])
                 else:
-                    pos.append(x)
-                    spec.append(s.species)
-                    mom.append(m)
-                    occ.append(s.occupancy)
-                    lab.append(s.label)
-        return np.array(pos), spec, np.array(mom)
+                    mix = "+".join(f"{sp}{oc:g}" for sp, oc in sorted((o[1], o[2]) for o in occupants))
+                    self._warn(f"disordered site {'/'.join(sorted(o[0] for o in occupants))} "
+                               f"merged as {mix}")
+                    spec.append(mix)
+                    mom.append(np.sum([o[3] for o in occupants], axis=0))
+            pos.append(x)
+        result = (np.array(pos), spec, np.array(mom))
+        self._full_cell_cache = (tol, result)
+        return result
 
 
 def _ops(block: CifBlock) -> list[SymOp]:

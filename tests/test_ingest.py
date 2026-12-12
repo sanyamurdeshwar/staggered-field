@@ -152,14 +152,44 @@ def test_anticentring_alone_makes_type_iv(tmp_path):
     assert analyze_file(p).verdict.startswith("forbidden at all orders: anti-translation")
 
 
-def test_disordered_site_keeps_majority(tmp_path):
+def test_disordered_site_is_merged_not_dropped(tmp_path):
+    """Partially occupied atoms sharing a site become one mixed atom; nothing is dropped
+    (dropping the magnetic one used to erase all moments in files like 1.283)."""
     text = mcif_text("136.499", 136, (4.69, 4.69, 3.17, 90, 90, 90),
                      [("Co1", "Co", (0, 0, 0)), ("F1", "F", (0.303, 0.303, 0))], {"Co1": (0, 0, 2.6)})
     text = text.replace("_atom_site_fract_z\n", "_atom_site_fract_z\n_atom_site_occupancy\n")
-    text = text.replace("Co1 Co 0 0 0", "Co1 Co 0 0 0 0.98\nMg1 Mg 0 0 0 0.02")
+    text = text.replace("Co1 Co 0 0 0", "Co1 Co 0 0 0 0.5\nMg1 Mg 0 0 0 0.5")
     text = text.replace("F1 F 0.303 0.303 0", "F1 F 0.303 0.303 0 1")
     p = tmp_path / "disorder.mcif"
     p.write_text(text)
     ms = read_mcif(p)
     pos, spec, mom = ms.full_cell()
-    assert "Mg" not in spec and any("disordered site" in w for w in ms.warnings)
+    assert spec.count("Co0.5+Mg0.5") == 2
+    assert np.allclose(np.abs(mom[[i for i, s in enumerate(spec) if s.startswith("Co")]][:, 2]), 2.6)
+    assert any("merged as Co0.5+Mg0.5" in w for w in ms.warnings)
+    assert rederive(ms).same_bns
+
+
+def test_duplicates_across_the_cell_edge_are_merged(tmp_path):
+    """An atom at x = 0.99999 and its copy at 0.00001 are the same atom."""
+    p = tmp_path / "edge.mcif"
+    p.write_text(mcif_text("1.1", 1, (10, 10, 10, 90, 90, 90),
+                           [("Fe1", "Fe", (0.99999, 0.5, 0.5)), ("Fe2", "Fe", (0.00001, 0.5, 0.5))],
+                           {"Fe1": (0, 0, 1), "Fe2": (0, 0, 1)}))
+    pos, spec, mom = read_mcif(p).full_cell()
+    assert len(pos) == 1
+
+
+def test_row_with_missing_trailing_value_is_padded():
+    text = "\n".join(["data_x", "loop_", "_atom_site_label", "_atom_site_type_symbol",
+                      "_atom_site_fract_x", "_atom_site_occupancy",
+                      "Dy1 Dy 0.1 1", "Ga1 Ga 0.2", "Ga2 Ga 0.3", "O1 O 0.4 1"])
+    b = parse_cif_text(text)
+    assert b.column("_atom_site_label") == ["Dy1", "Ga1", "Ga2", "O1"]
+    assert b.column("_atom_site_occupancy") == ["1", "?", "?", "1"]
+    assert any("padded" in w for w in b.warnings)
+
+
+def test_stray_bracket_in_k_vector():
+    b = parse_cif_text("data_x\nloop_\n_k.id\n_k.kxkykz\nk1 [0 0 0]\nk2 [1/2 [1/2 1/2] ]\n")
+    assert b.column("_k_kxkykz") == ["[0 0 0]", "[1/2 [1/2 1/2]"]

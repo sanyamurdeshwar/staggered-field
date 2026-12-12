@@ -1,0 +1,64 @@
+# Decisions on MAGNDATA files that the automatic cross-checks cannot settle.
+# The pipeline attaches these to its results; "exclude" removes a file from candidate lists.
+#
+#   accept   use the file's own symmetry (reason says why that is safe)
+#   exclude  do not use the file (reason says what is wrong with it)
+#
+# Reviewed 2026-12-11. Every other commensurate file either agrees with spglib
+# (strict or looser tolerance) or is listed here.
+
+schema_version: "0.1"
+reviewed: "2026-12-11"
+
+reviews:
+  "0.1099":
+    status: accept
+    reason: >-
+      spglib under-detects the symmetry (36.174 stated, 9.37 found at every tolerance);
+      the cell is nearly tetragonal (a and c differ by 0.2%), which can confuse cell
+      standardisation. All 8 operations in the file hold on the rebuilt cell.
+  "0.431":
+    status: accept
+    reason: >-
+      spglib's space-group search fails on this cell. Both operations in the file hold
+      on the rebuilt cell.
+  "2.45":
+    status: accept
+    reason: >-
+      spglib finds a larger group (13.73) than the file states (3.6), and the file's
+      operations hold. The verdict does not depend on which is right: both groups are
+      type IV (anti-translation), so the coupling is forbidden either way.
+  "2.46":
+    status: accept
+    reason: >-
+      Same situation as 2.45 (file 3.6, spglib 13.73, both type IV): forbidden either way.
+  "1.506":
+    status: accept
+    reason: >-
+      Agrees with spglib only at the coarse tolerance (0.05 A, 0.2 muB); the file's numbers
+      are coarsely rounded. Verdict (type IV, forbidden) is the same in both groups.
+  "0.1175":
+    status: exclude
+    reason: >-
+      The stated Er1 moment contradicts the file's own symmetry: two operations that fix
+      the Er1 site give in-plane moments 60 degrees apart, so the listed symmetry would
+      force the in-plane component to zero.
+  "1.883":
+    status: exclude
+    reason: >-
+      An operation that fixes the Ni1 site reverses its moment, so the file's symmetry
+      would force that moment to zero; the file lists a non-zero moment.
+
+# Explanations for the few altermagnet-label disagreements between our check, amcheck and
+# spinspg (results/altermagnet_crosscheck.md). Included in that report.
+crosscheck_notes:
+  "2.15": >-
+    Method difference, not an error. amcheck judges each Wyckoff orbit separately and finds one
+    orbit whose up and down spins are related by a translation or inversion. No single operation
+    reverses the whole spin arrangement, so as a whole the structure is not symmetry-compensated,
+    which is what our check and spinspg (the full spin-group tool) report.
+  "2.26": >-
+    Same method difference as 2.15.
+  "3.27": >-
+    Tool failure, not a disagreement: spinspg raised an error on 1 of the 96 collinear
+    subsystems and agrees on the other 95; amcheck agrees with our check on all 96.

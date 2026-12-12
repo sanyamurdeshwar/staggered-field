@@ -28,6 +28,7 @@ def norm_tag(tag: str) -> str:
 class Token:
     text: str
     quoted: bool = False   # quoted strings and text fields are never keywords
+    line: int = 0
 
 
 @dataclass
@@ -80,7 +81,7 @@ def _tokenize(text: str, warnings: list[str]) -> list[Token]:
                 i += 1
             else:
                 i += 1                                 # skip closing ';'
-            tokens.append(Token("\n".join(buf).strip(), quoted=True))
+            tokens.append(Token("\n".join(buf).strip(), quoted=True, line=i))
             continue
         j, n = 0, len(line)
         while j < n:
@@ -95,15 +96,15 @@ def _tokenize(text: str, warnings: list[str]) -> list[Token]:
                     k += 1
                 if k >= n:
                     warnings.append(f"line {i + 1}: unterminated {c} string; took rest of line")
-                    tokens.append(Token(line[j + 1:].rstrip(c).strip(), quoted=True))
+                    tokens.append(Token(line[j + 1:].rstrip(c).strip(), quoted=True, line=i))
                     j = n
                 else:
-                    tokens.append(Token(line[j + 1:k], quoted=True))
+                    tokens.append(Token(line[j + 1:k], quoted=True, line=i))
                     j = k + 1
             elif c == "[":                             # CIF 2 list, e.g. [1/2 0 0]
                 k = line.find("]", j)
                 k = n - 1 if k < 0 else k
-                tokens.append(Token(line[j:k + 1], quoted=True))
+                tokens.append(Token(line[j:k + 1], quoted=True, line=i))
                 j = k + 1
                 while j < n and line[j] == "]":        # e.g. '[1/2 -1/2 1/2]]'
                     warnings.append(f"line {i + 1}: extra ']' ignored")
@@ -112,10 +113,21 @@ def _tokenize(text: str, warnings: list[str]) -> list[Token]:
                 k = j
                 while k < n and not line[k].isspace():
                     k += 1
-                tokens.append(Token(line[j:k]))
+                if set(line[j:k]) == {"]"}:            # stray bracket, e.g. '[1/2 [1/2 1/2] ]'
+                    warnings.append(f"line {i + 1}: stray ']' ignored")
+                else:
+                    tokens.append(Token(line[j:k], line=i))
                 j = k
         i += 1
     return tokens
+
+
+def _looks_numeric(text: str) -> bool:
+    try:
+        float(text.split("(")[0].replace("/", "e0/").split("/")[0])
+        return True
+    except ValueError:
+        return False
 
 
 def _is_keyword(tok: Token) -> bool:
@@ -147,16 +159,28 @@ def parse_cif_text(text: str) -> CifBlock:
             while i < n and not toks[i].quoted and toks[i].text.startswith("_"):
                 tags.append(norm_tag(toks[i].text))
                 i += 1
-            vals = []
+            vtoks = []
             while i < n and not _is_keyword(toks[i]):
-                vals.append(toks[i].text)
+                vtoks.append(toks[i])
                 i += 1
+            vals = [t.text for t in vtoks]
             if tags:
-                if len(vals) % len(tags):
+                nt = len(tags)
+                rows = {}
+                for t in vtoks:
+                    rows.setdefault(t.line, []).append(t.text)
+                one_row_per_line = all(0 < len(r) <= nt and not _looks_numeric(r[0])
+                                       for r in rows.values())
+                if one_row_per_line and any(len(r) < nt for r in rows.values()):
+                    # every line starts with a label, so each line is one row:
+                    # pad rows that are missing trailing values
+                    block.warnings.append(f"loop {tags[0]}: rows with missing values padded with '?'")
+                    vals = [v for r in rows.values() for v in r + ["?"] * (nt - len(r))]
+                elif len(vals) % nt:
                     block.warnings.append(
-                        f"loop {tags[0]}: {len(vals)} values for {len(tags)} tags; truncated")
-                    vals = vals[: len(vals) - len(vals) % len(tags)]
-                block.loops.append({t: vals[k::len(tags)] for k, t in enumerate(tags)})
+                        f"loop {tags[0]}: {len(vals)} values for {nt} tags; truncated")
+                    vals = vals[: len(vals) - len(vals) % nt]
+                block.loops.append({t: vals[k::nt] for k, t in enumerate(tags)})
         elif not tok.quoted and tok.text.startswith("_"):
             key = norm_tag(tok.text)
             if i + 1 < n and not _is_keyword(toks[i + 1]):

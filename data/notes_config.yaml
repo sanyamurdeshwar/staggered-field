@@ -1,0 +1,21 @@
+# Settings for the measurement notes (scripts/make_notes.py).
+# Edit after hearing from Sergey / the UCSC experimentalists, then re-run the script.
+
+schema_version: "0.1"
+
+# Critical exponents used for the scaling predictions. Standard 3D Ising values.
+universality:
+  name: 3D Ising
+  beta: 0.3265
+  delta: 4.789
+
+# Per database entry. lab_field_directions: crystal directions [u, v, w] actually used in
+# the lab; the notes then report the relative effect for each. Leave empty until known.
+materials:
+  DAG:
+    lab_field_directions: []
+    notes:
+      - "Historical anomalies (hysteresis, no sharp transition) were seen for fields along [111]."
+  CoF2:
+    lab_field_directions: []
+    notes: []

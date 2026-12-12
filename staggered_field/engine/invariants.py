@@ -152,3 +152,20 @@ def cartesian_field_matrices(ops: Iterable[Op], lattice: np.ndarray) -> list[sp.
             return None
         out.append(M)
     return out
+
+
+def piezomagnetic_components(ops: Iterable[Op]) -> int:
+    """Number of independent piezomagnetic coefficients (M_i = Lambda_ijk strain_jk)
+    allowed by the group: invariants of (axial, time-odd vector) x (symmetric polar
+    time-even rank-2 tensor). Non-zero means random strain plus a field can act as a
+    random staggered field -- a confound for transition-broadening measurements."""
+    ops = list(ops)
+    total = 0.0
+    for op in ops:
+        W = op.W.astype(float)
+        chi_D = (-1) ** op.tau * _det(op.W) * np.trace(W)
+        chi_sym2 = (np.trace(W) ** 2 + np.trace(W @ W)) / 2
+        total += chi_D * chi_sym2
+    n = total / len(ops)
+    assert abs(n - round(n)) < 1e-9, n
+    return int(round(n))

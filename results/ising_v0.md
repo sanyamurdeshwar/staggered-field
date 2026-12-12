@@ -30,7 +30,7 @@
 
 ## Flags
 
-- **0.742**: disordered site: Tb2 (occupancy 0.015) shares a position with Ga1; kept Ga1
+- **0.742**: disordered site Ga1/Tb2 merged as Ga0.985+Tb0.015
 - **1.6**: non-UTF-8 bytes replaced
 - **3.28**: line 82: extra ']' ignored; line 83: extra ']' ignored
 

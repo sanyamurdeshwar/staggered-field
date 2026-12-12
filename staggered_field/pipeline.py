@@ -3,7 +3,10 @@ magnetic configuration, not a chemical formula)."""
 from __future__ import annotations
 
 from dataclasses import asdict, dataclass, field
+from functools import lru_cache
 from pathlib import Path
+
+import yaml
 
 from .altermagnet import ALTERMAGNET, CONVENTIONAL, classify_altermagnet
 from .engine import has_PT, has_T, lowest_odd_degree, molien_coefficients
@@ -12,6 +15,18 @@ from .engine.invariants import (cartesian_field_matrices, reynolds_basis,
 from .ingest.classify import classify
 from .ingest.mcif import MCIFError, read_mcif
 from .ingest.rederive import rederive
+
+REVIEW_FILE = Path(__file__).resolve().parent.parent / "data" / "magndata_review.yaml"
+
+
+@lru_cache(maxsize=1)
+def reviews() -> dict:
+    """Per-file review decisions (data/magndata_review.yaml)."""
+    if not REVIEW_FILE.exists():
+        return {}
+    doc = yaml.safe_load(REVIEW_FILE.read_text()) or {}
+    return {str(k): v for k, v in (doc.get("reviews") or {}).items()}
+
 
 FRAME_CART = "Cartesian: x || a, y in the ab-plane, z || a x b (file's cell)"
 FRAME_LATTICE = "lattice basis of the file's cell (Cartesian conversion failed)"
@@ -35,6 +50,7 @@ class Record:
     verdict: str | None = None
     altermagnet: str | None = None         # independent spin-group label
     theorem_check: str | None = None       # collinear compensated only: label vs coupling
+    review: str | None = None             # decision from data/magndata_review.yaml
     warnings: list[str] = field(default_factory=list)
     error: str | None = None
 
@@ -59,6 +75,9 @@ def _verdict(r: Record) -> str:
 def analyze_file(path: str | Path, with_polynomials: bool = True) -> Record:
     path = Path(path)
     rec = Record(label=path.stem)
+    rv = reviews().get(path.stem)
+    if rv:
+        rec.review = f"{rv['status']}: {' '.join(rv['reason'].split())}"
     try:
         ms = read_mcif(path)
     except (MCIFError, ValueError) as e:
@@ -90,9 +109,13 @@ def analyze_file(path: str | Path, with_polynomials: bool = True) -> Record:
             assert len(basis) == rec.n_invariants
             rec.polynomials = [str(p) for p in basis]
     rec.verdict = _verdict(rec)
+    if rec.review and rec.review.startswith("exclude"):
+        rec.verdict = "excluded after review"
     am = classify_altermagnet(ms)
     rec.altermagnet = am.summary
-    if am.collinear and am.label in (ALTERMAGNET, CONVENTIONAL):
+    if am.uncertain:
+        rec.theorem_check = "uncertain (unmatched symmetry operations)"
+    elif am.collinear and am.label in (ALTERMAGNET, CONVENTIONAL):
         allowed = not rec.has_T and not rec.has_PT
         rec.theorem_check = ("consistent" if (am.label == ALTERMAGNET) == allowed
                              else "INCONSISTENT: altermagnet label disagrees with coupling")
