@@ -19,6 +19,7 @@ symmetry-only: it does not estimate λ.
 | Altermagnet labels (`staggered_field/altermagnet.py`) | Independent spin-group test. Agrees with amcheck and spinspg on 2352 of 2355 structures (99.9%); the 3 exceptions are explained in `results/altermagnet_crosscheck.md` |
 | The proposal's theorem on real data | Holds for all 1148 collinear compensated MAGNDATA structures: 241 altermagnets (all allowed), 907 conventional (all forbidden). `scripts/check_theorem.py` |
 | Measurement notes (`staggered_field/notes.py`) | Per material: P(H), best and zero field directions, domain-odd magnetization, scaling, confounds. DAG and CoF2 in `results/notes/` |
+| Full MAGNDATA screen (`scripts/screen.py`) | 2535 files → 2360 readable → 1027 allowed → 585 two-domain → 307 compensated, from 239 compounds (111 with degree 3 or higher). Longlist in `results/screen/longlist.md`; preliminary, not yet checked against the literature |
 | Incommensurate structures (173 files) | Not supported yet |
 
 ## Quick start
@@ -32,6 +33,7 @@ python scripts/run_pipeline.py  # database entries -> results/ising_v0.{md,json}
 python scripts/check_theorem.py # altermagnet <=> coupling, over all of MAGNDATA (a few minutes)
 python scripts/make_notes.py    # measurement notes -> results/notes/ (DAG, CoF2 by default)
 python scripts/crosscheck_altermagnet.py  # ours vs amcheck vs spinspg (needs .[crosscheck]; ~30 min)
+python scripts/screen.py --notes          # full screen -> results/screen/ (a few minutes)
 ```
 
 To run on real structures, extract the MAGNDATA archive into `data/mcifs/` (see
@@ -52,9 +54,11 @@ staggered_field/
   external.py            amcheck and spinspg wrappers (cross-checks)
   notes.py               measurement notes for experimentalists
   pipeline.py            one file -> one Record
+  screen.py              whole-database screen: stages, formulas, Ising tags, ranking
   materials.py           load + validate data/*.yaml
 data/                    curated inputs (see data/README.md)
-scripts/                 mpg_check.py, run_pipeline.py, check_theorem.py, make_notes.py, crosscheck_altermagnet.py
+scripts/                 mpg_check.py, run_pipeline.py, check_theorem.py, make_notes.py,
+                         crosscheck_altermagnet.py, screen.py
 results/                 pipeline outputs (derived, committed)
 tests/                   pytest suite (GitHub Actions runs everything that needs no MAGNDATA files)
 ```
@@ -76,8 +80,26 @@ tests/                   pytest suite (GitHub Actions runs everything that needs
 
 ## Roadmap
 
-1. Full screen of MAGNDATA: allowed, compensated, two-domain, cross-checked; tag Ising-like ions; group by compound
+1. ~~Full screen of MAGNDATA~~ (done: `results/screen/`)
 2. Literature check (already called an altermagnet? magnetization/susceptibility data?), then a shortlist
 3. Structures for FeF2, DyPO4 and TbScO3 (not in MAGNDATA)
 4. Lab field directions from UCSC into `data/notes_config.yaml`; confirm the scaling predictions with Sergey
 5. Verify database entries against their papers (draft -> verified)
+
+## The screen, stage by stage
+
+Each MAGNDATA structure has to pass five stages, in order. `results/screen/funnel.md`
+shows how many survive each one and why the rest dropped out.
+
+1. **Readable**: parsed, commensurate, not excluded on review.
+2. **Symmetry trustworthy**: the file's magnetic group agrees with spglib's re-derivation
+   (or was accepted on review).
+3. **Allowed**: no anti-translation and no PT, so an odd P(H) exists at some degree.
+4. **Two domains**: the magnetic order breaks only time reversal relative to its parent,
+   so the field picks between exactly two domains.
+5. **Compensated**: an antiferromagnet, not a ferro- or ferrimagnet. Collinear structures
+   must be altermagnets; non-collinear ones must have a net moment below 5% of the total.
+
+Survivors are grouped by compound and ranked: degree 3 and higher first, pure compounds
+before doped ones, then by how likely the magnetic ion is to be Ising-like (a heuristic
+from the ion and its charge, to confirm in the literature).
