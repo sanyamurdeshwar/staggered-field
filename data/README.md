@@ -5,6 +5,7 @@
 | `ising_db.yaml` | Curated Ising materials (v0, draft): 20 entries plus a backlog of leads |
 | `benchmarks.yaml` | Non-Ising benchmark structures from Table 1 (Cr2O3, NiO) |
 | `magndata_review.yaml` | Decisions (accept/exclude, with reasons) for the few MAGNDATA files the automatic cross-checks cannot settle |
+| `literature_check.yaml` | Literature check of every degree-3+ compound from the screen: prior altermagnet labels, prior field-selection proposals, Ising-ness, samples, measurements, structure; each claim with sources; decision per compound (draft) |
 | `notes_config.yaml` | Settings for the measurement notes: critical exponents, lab field directions per material |
 | `mcifs/` | **Local only, git-ignored.** The MAGNDATA database, one `<label>.mcif` per entry |
 

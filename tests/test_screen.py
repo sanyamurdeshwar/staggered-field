@@ -144,6 +144,13 @@ def test_group_compounds_ranking():
     assert ising["labels"] == ["0.4", "0.5"] and ising["n_min"] == 3 and ising["in_db"] == "MyDB"
 
 
+def test_compound_with_a_degree_3_phase_counts_as_degree_3():
+    """DyFeO3-like: the high-T phase is a weak ferromagnet (n = 1), the low-T phase n = 3."""
+    rows = [_row("0.1", "Ortho", n=1), _row("0.2", "Ortho", n=3)]
+    g = group_compounds(rows)
+    assert len(g) == 1 and g[0]["n_min"] == 3 and g[0]["labels"] == ["0.2", "0.1"]
+
+
 def test_screen_script_end_to_end(tmp_path):
     mdir = tmp_path / "mcifs"
     mdir.mkdir()

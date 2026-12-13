@@ -263,7 +263,9 @@ def group_compounds(rows: list[dict], db_formulas: dict[str, str] | None = None)
             groups[r["formula"]].append(r)
     out = []
     for formula, rs in groups.items():
-        rs = sorted(rs, key=lambda r: (r["n_min"], [int(x) for x in r["label"].split(".")]))
+        # a compound can have several magnetic phases; it counts as degree >= 3 if any
+        # surviving phase is, and that phase represents it (lowest such degree first)
+        rs = sorted(rs, key=lambda r: (r["n_min"] < 3, r["n_min"], [int(x) for x in r["label"].split(".")]))
         rep = rs[0]
         tns = sorted(r["T_N"] for r in rs if r["T_N"] is not None)
         out.append(dict(
