@@ -279,7 +279,7 @@ null
 "order_class": "two-domain",
 "n_min": 3,
 "altermagnet": "altermagnet",
-"net_moment": 1.4046668540260182e-32,
+"net_moment": 3.2375971270946533e-32,
 "ions": [
 [
 "Fe",
@@ -734,7 +734,7 @@ null
 "order_class": "two-domain",
 "n_min": 1,
 "altermagnet": "altermagnet",
-"net_moment": 1.232595164407831e-32,
+"net_moment": 6.162975822039155e-33,
 "ions": [
 [
 "Fe",
@@ -1117,7 +1117,7 @@ null
 "order_class": "two-domain",
 "n_min": 3,
 "altermagnet": "altermagnet",
-"net_moment": 1.2912242951267034e-32,
+"net_moment": 2.041604871372918e-32,
 "ions": [
 [
 "Co",
@@ -1169,7 +1169,7 @@ null
 "order_class": "multi-domain (6 domains)",
 "n_min": 1,
 "altermagnet": "not symmetry-compensated",
-"net_moment": 0.9999999999999998,
+"net_moment": 1.0,
 "ions": [
 [
 "Ce",
@@ -1319,7 +1319,7 @@ null
 "order_class": "multi-domain (6 domains)",
 "n_min": 1,
 "altermagnet": "non-collinear; subsystems: not symmetry-compensated, not symmetry-compensated",
-"net_moment": 0.25967820739055414,
+"net_moment": 0.2596782073905542,
 "ions": [
 [
 "Nd",
@@ -1496,7 +1496,7 @@ null
 "order_class": "multi-domain (4 domains)",
 "n_min": 1,
 "altermagnet": "altermagnet",
-"net_moment": 5.0986356335380804e-33,
+"net_moment": 1.0197271267076161e-32,
 "ions": [
 [
 "Er",
@@ -1700,7 +1700,7 @@ null
 "order_class": "multi-domain (8 domains)",
 "n_min": 3,
 "altermagnet": "non-collinear; subsystems: not symmetry-compensated, not symmetry-compensated, not symmetry-compensated",
-"net_moment": 3.157885504385959e-33,
+"net_moment": 7.5331825840124814e-34,
 "ions": [
 [
 "Mn",
@@ -1883,7 +1883,7 @@ null
 "order_class": "multi-domain (6 domains)",
 "n_min": 1,
 "altermagnet": "non-collinear; subsystems: not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated",
-"net_moment": 0.1892886104984302,
+"net_moment": 0.18928861049843018,
 "ions": [
 [
 "Fe",
@@ -1933,7 +1933,7 @@ null
 "order_class": "two-domain",
 "n_min": 1,
 "altermagnet": "altermagnet",
-"net_moment": 3.5217004697366597e-33,
+"net_moment": 1.7608502348683298e-33,
 "ions": [
 [
 "Mn",
@@ -2482,7 +2482,7 @@ null
 "order_class": "two-domain",
 "n_min": 1,
 "altermagnet": "not symmetry-compensated",
-"net_moment": 0.0,
+"net_moment": 1.1973424876932477e-32,
 "ions": [
 [
 "Fe",
@@ -2584,7 +2584,7 @@ null
 "order_class": "two-domain",
 "n_min": 3,
 "altermagnet": "altermagnet",
-"net_moment": 1.6434602192104412e-32,
+"net_moment": 1.8374443842356262e-32,
 "ions": [
 [
 "Co",
@@ -2686,7 +2686,7 @@ null
 "order_class": "two-domain",
 "n_min": 3,
 "altermagnet": "altermagnet",
-"net_moment": 0.0,
+"net_moment": 8.032962204705297e-33,
 "ions": [
 [
 "Mn",
@@ -2713,7 +2713,7 @@ null
 "order_class": "two-domain",
 "n_min": 3,
 "altermagnet": "altermagnet",
-"net_moment": 1.3345901102586787e-32,
+"net_moment": 5.2346930883515e-33,
 "ions": [
 [
 "Mn",
@@ -3000,7 +3000,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 0.0,
+"net_moment": 3.62527989531715e-33,
 "ions": [
 [
 "Cr",
@@ -3075,7 +3075,7 @@ null
 "order_class": "two-domain",
 "n_min": 1,
 "altermagnet": "altermagnet",
-"net_moment": 7.389371761004873e-33,
+"net_moment": 5.2250748809149254e-33,
 "ions": [
 [
 "Cr",
@@ -3102,7 +3102,7 @@ null
 "order_class": "multi-domain (4 domains)",
 "n_min": 1,
 "altermagnet": "non-collinear; subsystems: altermagnet, altermagnet",
-"net_moment": 0.0,
+"net_moment": 4.2846844713624925e-33,
 "ions": [
 [
 "Cr",
@@ -3328,7 +3328,7 @@ null
 "order_class": "two-domain",
 "n_min": 3,
 "altermagnet": "altermagnet",
-"net_moment": 3.5217004697366605e-32,
+"net_moment": 2.6412753523024954e-32,
 "ions": [
 [
 "Co",
@@ -3405,7 +3405,7 @@ null
 "order_class": "two-domain",
 "n_min": 3,
 "altermagnet": "altermagnet",
-"net_moment": 0.0,
+"net_moment": 8.072997397205088e-33,
 "ions": [
 [
 "Cr",
@@ -3436,7 +3436,7 @@ null
 "order_class": "two-domain",
 "n_min": 3,
 "altermagnet": "altermagnet",
-"net_moment": 6.086889700779411e-33,
+"net_moment": 8.194726050386688e-33,
 "ions": [
 [
 "Cr",
@@ -3467,7 +3467,7 @@ null
 "order_class": "two-domain",
 "n_min": 3,
 "altermagnet": "altermagnet",
-"net_moment": 1.8507434901018483e-33,
+"net_moment": 7.402973960407393e-33,
 "ions": [
 [
 "Cr",
@@ -3677,7 +3677,7 @@ null
 "order_class": "multi-domain (4 domains)",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 2.241082117105147e-32,
+"net_moment": 1.6808115878288603e-32,
 "ions": [
 [
 "Er",
@@ -4020,7 +4020,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 0.0,
+"net_moment": 4.051538369208379e-33,
 "ions": [
 [
 "Yb",
@@ -4178,7 +4178,7 @@ null
 "order_class": "multi-domain (4 domains)",
 "n_min": 3,
 "altermagnet": "altermagnet",
-"net_moment": 2.6174800788583285e-32,
+"net_moment": 2.4985037116374954e-32,
 "ions": [
 [
 "Co",
@@ -4720,7 +4720,7 @@ null
 "order_class": "two-domain",
 "n_min": 3,
 "altermagnet": "altermagnet",
-"net_moment": 1.8488927466117467e-32,
+"net_moment": 6.162975822039156e-33,
 "ions": [
 [
 "Fe",
@@ -5134,7 +5134,7 @@ null
 "order_class": "two-domain",
 "n_min": 3,
 "altermagnet": "altermagnet",
-"net_moment": 1.043864468502567e-32,
+"net_moment": 8.877145207132035e-33,
 "ions": [
 [
 "Ru",
@@ -5185,7 +5185,7 @@ null
 "order_class": "two-domain",
 "n_min": 3,
 "altermagnet": "altermagnet",
-"net_moment": 1.1272664933960899e-32,
+"net_moment": 2.2545329867921797e-32,
 "ions": [
 [
 "Tb",
@@ -5262,7 +5262,7 @@ null
 "order_class": "multi-domain (4 domains)",
 "n_min": 1,
 "altermagnet": "non-collinear; subsystems: altermagnet, altermagnet",
-"net_moment": 4.52373959161431e-33,
+"net_moment": 1.1309348979035775e-33,
 "ions": [
 [
 "Fe",
@@ -5287,7 +5287,7 @@ null
 "order_class": "two-domain",
 "n_min": 3,
 "altermagnet": "altermagnet",
-"net_moment": 1.0815454648751234e-32,
+"net_moment": 9.09043926227905e-33,
 "ions": [
 [
 "Co",
@@ -5341,7 +5341,7 @@ null
 "order_class": "multi-domain (6 domains)",
 "n_min": 1,
 "altermagnet": "non-collinear; subsystems: not symmetry-compensated, not symmetry-compensated, not symmetry-compensated",
-"net_moment": 2.206839017737858e-17,
+"net_moment": 1.786887743014215e-17,
 "ions": [
 [
 "Mn",
@@ -5493,7 +5493,7 @@ null
 "order_class": "multi-domain (6 domains)",
 "n_min": 1,
 "altermagnet": "not symmetry-compensated",
-"net_moment": 5.9089925370205063e-33,
+"net_moment": 4.671468773480406e-33,
 "ions": [
 [
 "Er",
@@ -6627,7 +6627,7 @@ null
 "order_class": "two-domain",
 "n_min": 1,
 "altermagnet": "altermagnet",
-"net_moment": 1.998802969309996e-32,
+"net_moment": 1.3325353128733306e-32,
 "ions": [
 [
 "Co",
@@ -6753,7 +6753,7 @@ null
 "order_class": "two-domain",
 "n_min": 7,
 "altermagnet": "non-collinear; subsystems: altermagnet, altermagnet, altermagnet",
-"net_moment": 3.3874702486825635e-17,
+"net_moment": 0.0,
 "ions": [
 [
 "Mn",
@@ -6780,7 +6780,7 @@ null
 "order_class": "two-domain",
 "n_min": 7,
 "altermagnet": "non-collinear; subsystems: altermagnet, altermagnet, altermagnet",
-"net_moment": 2.9605947281782324e-17,
+"net_moment": 6.62009106603404e-17,
 "ions": [
 [
 "Mn",
@@ -6807,7 +6807,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 3.976113433573648e-33,
+"net_moment": 5.623073543293708e-33,
 "ions": [
 [
 "Ho",
@@ -6832,7 +6832,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 3.976113433573648e-33,
+"net_moment": 7.952226867147296e-33,
 "ions": [
 [
 "Ho",
@@ -6857,7 +6857,7 @@ null
 "order_class": "two-domain",
 "n_min": 3,
 "altermagnet": "altermagnet",
-"net_moment": 0.0,
+"net_moment": 2.905254664035083e-33,
 "ions": [
 [
 "Mn",
@@ -6884,7 +6884,7 @@ null
 "order_class": "multi-domain (16 domains)",
 "n_min": 1,
 "altermagnet": "non-collinear; subsystems: not symmetry-compensated, not symmetry-compensated, not symmetry-compensated",
-"net_moment": 0.0,
+"net_moment": 1.705552069501918e-17,
 "ions": [
 [
 "Mn",
@@ -6909,7 +6909,7 @@ null
 "order_class": "two-domain",
 "n_min": 3,
 "altermagnet": "altermagnet",
-"net_moment": 0.0,
+"net_moment": 2.5786284000311385e-33,
 "ions": [
 [
 "Mn",
@@ -6961,7 +6961,7 @@ null
 "order_class": "multi-domain (16 domains)",
 "n_min": 1,
 "altermagnet": "non-collinear; subsystems: not symmetry-compensated, not symmetry-compensated, not symmetry-compensated",
-"net_moment": 0.0,
+"net_moment": 6.476317703028803e-17,
 "ions": [
 [
 "Mn",
@@ -7091,7 +7091,7 @@ null
 "order_class": "multi-domain (4 domains)",
 "n_min": 1,
 "altermagnet": "non-collinear; subsystems: altermagnet, altermagnet",
-"net_moment": 9.338318562969909e-33,
+"net_moment": 1.2451091417293213e-32,
 "ions": [
 [
 "Cu",
@@ -7116,7 +7116,7 @@ null
 "order_class": "multi-domain (4 domains)",
 "n_min": 3,
 "altermagnet": "altermagnet",
-"net_moment": 2.6174800788583285e-32,
+"net_moment": 2.4985037116374954e-32,
 "ions": [
 [
 "Co",
@@ -7482,7 +7482,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 6.577963189387682e-33,
+"net_moment": 1.7153229378236268e-32,
 "ions": [
 [
 "Fe",
@@ -7632,7 +7632,7 @@ null
 "order_class": "two-domain",
 "n_min": 1,
 "altermagnet": "altermagnet",
-"net_moment": 1.399591240809734e-32,
+"net_moment": 1.6795094889716809e-32,
 "ions": [
 [
 "Ru",
@@ -7871,7 +7871,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.4783964876774126e-33,
+"net_moment": 0.0,
 "ions": [
 [
 "Mn",
@@ -8154,7 +8154,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 0.0,
+"net_moment": 3.4623459674377276e-33,
 "ions": [
 [
 "Ce",
@@ -8460,7 +8460,7 @@ null
 "order_class": "multi-domain (8 domains)",
 "n_min": 3,
 "altermagnet": "non-collinear; subsystems: not symmetry-compensated, not symmetry-compensated, not symmetry-compensated",
-"net_moment": 0.0,
+"net_moment": 2.3995121065443887e-34,
 "ions": [
 [
 "Mn",
@@ -8485,7 +8485,7 @@ null
 "order_class": "two-domain",
 "n_min": 3,
 "altermagnet": "altermagnet",
-"net_moment": 0.0,
+"net_moment": 1.8963002529351244e-32,
 "ions": [
 [
 "Co",
@@ -8537,7 +8537,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 9.530374982534776e-33,
+"net_moment": 7.10352210400371e-33,
 "ions": [
 [
 "Mn",
@@ -8716,7 +8716,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.773518222169541e-32,
+"net_moment": 8.867591110847706e-33,
 "ions": [
 [
 "Mn",
@@ -9057,7 +9057,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 0.0,
+"net_moment": 3.5217004697366597e-33,
 "ions": [
 [
 "Gd",
@@ -9082,7 +9082,7 @@ null
 "order_class": "multi-domain (6 domains)",
 "n_min": 1,
 "altermagnet": "non-collinear; subsystems: not symmetry-compensated, not symmetry-compensated, not symmetry-compensated",
-"net_moment": 1.2335811384723961e-17,
+"net_moment": 3.700743415417188e-17,
 "ions": [
 [
 "Mn",
@@ -9431,7 +9431,7 @@ null
 "order_class": "two-domain",
 "n_min": 3,
 "altermagnet": "altermagnet",
-"net_moment": 1.8233656278222354e-32,
+"net_moment": 2.1880387533866824e-32,
 "ions": [
 [
 "Ni",
@@ -9514,7 +9514,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 4.0531861416962346e-33,
+"net_moment": 5.4379198429757246e-33,
 "ions": [
 [
 "Mn",
@@ -9743,7 +9743,7 @@ null
 "order_class": "two-domain",
 "n_min": 1,
 "altermagnet": "non-collinear; subsystems: not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated",
-"net_moment": 0.20768465106982154,
+"net_moment": 0.20768465106982148,
 "ions": [
 [
 "Mn",
@@ -9998,7 +9998,7 @@ null
 "order_class": "two-domain",
 "n_min": 5,
 "altermagnet": "altermagnet",
-"net_moment": 6.0126593385747857e-33,
+"net_moment": 1.2025318677149571e-32,
 "ions": [
 [
 "Mn",
@@ -10825,7 +10825,7 @@ null
 "order_class": "two-domain",
 "n_min": 1,
 "altermagnet": "altermagnet",
-"net_moment": 5.869201341485015e-33,
+"net_moment": 9.280022142604173e-33,
 "ions": [
 [
 "Co",
@@ -11329,7 +11329,7 @@ null
 "order_class": "multi-domain (8 domains)",
 "n_min": 3,
 "altermagnet": "non-collinear; subsystems: not symmetry-compensated, not symmetry-compensated, not symmetry-compensated",
-"net_moment": 0.0,
+"net_moment": 5.696228515638568e-34,
 "ions": [
 [
 "Mn",
@@ -11354,7 +11354,7 @@ null
 "order_class": "multi-domain (8 domains)",
 "n_min": 1,
 "altermagnet": "not symmetry-compensated",
-"net_moment": 0.1746031746031746,
+"net_moment": 0.17460317460317457,
 "ions": [
 [
 "Mn",
@@ -11482,7 +11482,7 @@ null
 "order_class": "multi-domain (6 domains)",
 "n_min": 1,
 "altermagnet": "non-collinear; subsystems: not symmetry-compensated, not symmetry-compensated, not symmetry-compensated",
-"net_moment": 1.2335811384723961e-17,
+"net_moment": 3.700743415417188e-17,
 "ions": [
 [
 "Mn",
@@ -11532,7 +11532,7 @@ null
 "order_class": "multi-domain (6 domains)",
 "n_min": 1,
 "altermagnet": "non-collinear; subsystems: not symmetry-compensated, not symmetry-compensated, not symmetry-compensated",
-"net_moment": 5.697667218914263e-17,
+"net_moment": 0.0,
 "ions": [
 [
 "Mn",
@@ -11607,7 +11607,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM, conventional AFM, conventional AFM, conventional AFM, conventional AFM",
-"net_moment": 4.9272266040529694e-18,
+"net_moment": 9.854453208105939e-18,
 "ions": [
 [
 "U",
@@ -11632,7 +11632,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 0.0,
+"net_moment": 3.3494433815430194e-33,
 "ions": [
 [
 "Os",
@@ -11759,7 +11759,7 @@ null
 "order_class": "two-domain",
 "n_min": 1,
 "altermagnet": "non-collinear; subsystems: not symmetry-compensated, not symmetry-compensated, not symmetry-compensated",
-"net_moment": 0.6327822185373188,
+"net_moment": 0.6327822185373186,
 "ions": [
 [
 "Mn",
@@ -12025,7 +12025,7 @@ null
 "order_class": "two-domain",
 "n_min": 1,
 "altermagnet": "non-collinear; subsystems: not symmetry-compensated, not symmetry-compensated",
-"net_moment": 0.6511889108124689,
+"net_moment": 0.651188910812469,
 "ions": [
 [
 "Fe",
@@ -12389,7 +12389,7 @@ null
 "order_class": "two-domain",
 "n_min": 1,
 "altermagnet": "non-collinear; subsystems: altermagnet, altermagnet, altermagnet",
-"net_moment": 1.4685489743718998e-17,
+"net_moment": 0.0,
 "ions": [
 [
 "Mn",
@@ -12696,7 +12696,7 @@ null
 "order_class": "two-domain",
 "n_min": 7,
 "altermagnet": "non-collinear; subsystems: altermagnet, altermagnet, altermagnet",
-"net_moment": 1.2422239576121213e-17,
+"net_moment": 0.0,
 "ions": [
 [
 "Mn",
@@ -12829,7 +12829,7 @@ null
 "order_class": "multi-domain (6 domains)",
 "n_min": 5,
 "altermagnet": "non-collinear; subsystems: altermagnet, altermagnet",
-"net_moment": 1.8005647461969897e-17,
+"net_moment": 2.0130925851930627e-17,
 "ions": [
 [
 "Yb",
@@ -13040,7 +13040,7 @@ null
 "order_class": "two-domain",
 "n_min": 3,
 "altermagnet": "altermagnet",
-"net_moment": 1.0718218820937661e-32,
+"net_moment": 1.607732823140649e-32,
 "ions": [
 [
 "Fe",
@@ -13067,7 +13067,7 @@ null
 "order_class": "two-domain",
 "n_min": 3,
 "altermagnet": "altermagnet",
-"net_moment": 1.1205410585525737e-32,
+"net_moment": 3.735136861841912e-33,
 "ions": [
 [
 "Co",
@@ -13094,7 +13094,7 @@ null
 "order_class": "two-domain",
 "n_min": 1,
 "altermagnet": "not symmetry-compensated",
-"net_moment": 6.409689712449861e-33,
+"net_moment": 2.8665003823437935e-33,
 "ions": [
 [
 "Mn",
@@ -13119,7 +13119,7 @@ null
 "order_class": "two-domain",
 "n_min": 3,
 "altermagnet": "altermagnet",
-"net_moment": 0.0,
+"net_moment": 7.679720650516082e-33,
 "ions": [
 [
 "Co",
@@ -13227,7 +13227,7 @@ null
 "order_class": "two-domain",
 "n_min": 3,
 "altermagnet": "altermagnet",
-"net_moment": 2.7229642807242217e-32,
+"net_moment": 2.3876668891240028e-32,
 "ions": [
 [
 "Co",
@@ -13281,7 +13281,7 @@ null
 "order_class": "two-domain",
 "n_min": 1,
 "altermagnet": "altermagnet",
-"net_moment": 1.1136594721252729e-32,
+"net_moment": 1.5044711001658266e-32,
 "ions": [
 [
 "Fe",
@@ -13335,7 +13335,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 5.4782007307014706e-33,
+"net_moment": 2.7391003653507353e-33,
 "ions": [
 [
 "Dy",
@@ -13387,7 +13387,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 5.80044783250744e-33,
+"net_moment": 2.90022391625372e-33,
 "ions": [
 [
 "Tb",
@@ -13730,7 +13730,7 @@ null
 "order_class": "multi-domain (4 domains)",
 "n_min": 3,
 "altermagnet": "non-collinear; subsystems: not symmetry-compensated, not symmetry-compensated, not symmetry-compensated",
-"net_moment": 7.702397310302991e-18,
+"net_moment": 3.851198655151495e-17,
 "ions": [
 [
 "Mn",
@@ -13985,7 +13985,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.1695223860951056e-32,
+"net_moment": 3.243671485283766e-33,
 "ions": [
 [
 "Cr",
@@ -14035,7 +14035,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 8.481159388127277e-33,
+"net_moment": 1.1656238661649204e-32,
 "ions": [
 [
 "Cr",
@@ -14351,7 +14351,7 @@ null
 "order_class": "multi-domain (6 domains)",
 "n_min": 1,
 "altermagnet": "non-collinear; subsystems: not symmetry-compensated, not symmetry-compensated, not symmetry-compensated",
-"net_moment": 7.899723779291319e-17,
+"net_moment": 5.585948253837513e-17,
 "ions": [
 [
 "Mn",
@@ -14376,7 +14376,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 0.0,
+"net_moment": 1.1739001565788866e-32,
 "ions": [
 [
 "U",
@@ -14401,7 +14401,7 @@ null
 "order_class": "two-domain",
 "n_min": 1,
 "altermagnet": "altermagnet",
-"net_moment": 1.3354227133345947e-32,
+"net_moment": 6.677113566672974e-33,
 "ions": [
 [
 "Fe",
@@ -14484,7 +14484,7 @@ null
 "order_class": "two-domain",
 "n_min": 3,
 "altermagnet": "non-collinear; subsystems: not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated",
-"net_moment": 2.5081406562699556e-17,
+"net_moment": 2.503331177911215e-17,
 "ions": [
 [
 "Co",
@@ -14686,7 +14686,7 @@ null
 "order_class": "two-domain",
 "n_min": 3,
 "altermagnet": "altermagnet",
-"net_moment": 8.32834570545832e-34,
+"net_moment": 3.331338282183328e-33,
 "ions": [
 [
 "Fe",
@@ -14796,7 +14796,7 @@ null
 "order_class": "two-domain",
 "n_min": 1,
 "altermagnet": "altermagnet",
-"net_moment": 1.1487417454793239e-32,
+"net_moment": 5.7437087273966194e-33,
 "ions": [
 [
 "Fe",
@@ -14823,7 +14823,7 @@ null
 "order_class": "multi-domain (6 domains)",
 "n_min": 1,
 "altermagnet": "non-collinear; subsystems: not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated",
-"net_moment": 0.12111951594682378,
+"net_moment": 0.12111951594682381,
 "ions": [
 [
 "Cu",
@@ -14948,7 +14948,7 @@ null
 "order_class": "two-domain",
 "n_min": 3,
 "altermagnet": "non-collinear; subsystems: altermagnet, altermagnet",
-"net_moment": 0.0,
+"net_moment": 1.5330975363234848e-33,
 "ions": [
 [
 "Ru",
@@ -14975,7 +14975,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.661926064370109e-32,
+"net_moment": 1.1079507095800727e-32,
 "ions": [
 [
 "Fe",
@@ -15187,7 +15187,7 @@ null
 "order_class": "multi-domain (4 domains)",
 "n_min": 3,
 "altermagnet": "altermagnet",
-"net_moment": 1.0827036015037573e-33,
+"net_moment": 1.9518716756756633e-33,
 "ions": [
 [
 "Co",
@@ -15414,7 +15414,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.1851876580844527e-32,
+"net_moment": 0.0,
 "ions": [
 [
 "U",
@@ -15489,7 +15489,7 @@ null
 "order_class": "two-domain",
 "n_min": 3,
 "altermagnet": "altermagnet",
-"net_moment": 2.214242810313469e-32,
+"net_moment": 3.6904046838557816e-33,
 "ions": [
 [
 "Cr",
@@ -16181,7 +16181,7 @@ null
 "order_class": "multi-domain (4 domains)",
 "n_min": 3,
 "altermagnet": "non-collinear; subsystems: not symmetry-compensated, not symmetry-compensated, not symmetry-compensated",
-"net_moment": 0.0,
+"net_moment": 2.355406189030908e-17,
 "ions": [
 [
 "Mn",
@@ -16308,7 +16308,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 3.820009658644402e-33,
+"net_moment": 5.730014487966603e-33,
 "ions": [
 [
 "Yb",
@@ -16420,7 +16420,7 @@ null
 "order_class": "multi-domain (6 domains)",
 "n_min": 5,
 "altermagnet": "altermagnet",
-"net_moment": 3.479099254376942e-33,
+"net_moment": 2.534284998256305e-33,
 "ions": [
 [
 "Ce",
@@ -16570,7 +16570,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.3446492702630885e-32,
+"net_moment": 8.96432846842059e-33,
 "ions": [
 [
 "Dy",
@@ -16645,7 +16645,7 @@ null
 "order_class": "multi-domain (6 domains)",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 2.2410821171051472e-33,
+"net_moment": 4.620109142253684e-33,
 "ions": [
 [
 "Fe",
@@ -16795,7 +16795,7 @@ null
 "order_class": "multi-domain (6 domains)",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 7.14499206939132e-33,
+"net_moment": 9.908321257297677e-33,
 "ions": [
 [
 "Co",
@@ -16820,7 +16820,7 @@ null
 "order_class": "multi-domain (6 domains)",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 0.0,
+"net_moment": 1.661179466856915e-33,
 "ions": [
 [
 "Mn",
@@ -16845,7 +16845,7 @@ null
 "order_class": "multi-domain (6 domains)",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 5.3470944736842014e-33,
+"net_moment": 1.8904833809936058e-33,
 "ions": [
 [
 "Co",
@@ -16970,7 +16970,7 @@ null
 "order_class": "multi-domain (4 domains)",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 6.0126593385747857e-33,
+"net_moment": 1.2025318677149571e-32,
 "ions": [
 [
 "Er",
@@ -17070,7 +17070,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 3.997920766396054e-33,
+"net_moment": 5.3637735613917795e-33,
 "ions": [
 [
 "Mn",
@@ -17145,7 +17145,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.2123899895982873e-32,
+"net_moment": 4.041299965327624e-33,
 "ions": [
 [
 "Mn",
@@ -17432,7 +17432,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.7608502348683302e-32,
+"net_moment": 1.3206376761512477e-32,
 "ions": [
 [
 "U",
@@ -17457,7 +17457,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 0.0,
+"net_moment": 5.359109410468831e-33,
 "ions": [
 [
 "U",
@@ -17536,7 +17536,7 @@ null
 "order_class": "two-domain",
 "n_min": 3,
 "altermagnet": "non-collinear; subsystems: altermagnet, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated",
-"net_moment": 7.658947025171461e-17,
+"net_moment": 0.0,
 "ions": [
 [
 "Mn",
@@ -17567,7 +17567,7 @@ null
 "order_class": "two-domain",
 "n_min": 3,
 "altermagnet": "non-collinear; subsystems: altermagnet, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated",
-"net_moment": 3.960515201691231e-17,
+"net_moment": 0.0,
 "ions": [
 [
 "Mn",
@@ -17827,7 +17827,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.870701296167493e-32,
+"net_moment": 1.5017484390980134e-32,
 "ions": [
 [
 "Mn",
@@ -17927,7 +17927,7 @@ null
 "order_class": "two-domain",
 "n_min": 1,
 "altermagnet": "not symmetry-compensated",
-"net_moment": 0.0,
+"net_moment": 8.6936890195063e-34,
 "ions": [
 [
 "Fe",
@@ -17952,7 +17952,7 @@ null
 "order_class": "two-domain",
 "n_min": 3,
 "altermagnet": "altermagnet",
-"net_moment": 5.602705292762868e-33,
+"net_moment": 0.0,
 "ions": [
 [
 "Fe",
@@ -18004,7 +18004,7 @@ null
 "order_class": "two-domain",
 "n_min": 3,
 "altermagnet": "altermagnet",
-"net_moment": 4.27767557894736e-33,
+"net_moment": 3.0247734095897692e-33,
 "ions": [
 [
 "Fe",
@@ -18217,7 +18217,7 @@ null
 "order_class": "two-domain",
 "n_min": 1,
 "altermagnet": "non-collinear; subsystems: altermagnet, altermagnet",
-"net_moment": 2.5077562741437238e-33,
+"net_moment": 2.1942867398757584e-33,
 "ions": [
 [
 "Mn",
@@ -18252,7 +18252,7 @@ null
 "order_class": "multi-domain (6 domains)",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM, conventional AFM, conventional AFM",
-"net_moment": 1.4532881269109833e-17,
+"net_moment": 2.906576253821966e-17,
 "ions": [
 [
 "Co",
@@ -18302,7 +18302,7 @@ null
 "order_class": "two-domain",
 "n_min": 1,
 "altermagnet": "altermagnet",
-"net_moment": 1.9250454759390355e-32,
+"net_moment": 2.3806919680589534e-32,
 "ions": [
 [
 "Ru",
@@ -18329,7 +18329,7 @@ null
 "order_class": "two-domain",
 "n_min": 1,
 "altermagnet": "altermagnet",
-"net_moment": 1.690802694660948e-33,
+"net_moment": 2.3911561020864878e-33,
 "ions": [
 [
 "Fe",
@@ -18456,7 +18456,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 2.1532551377761244e-32,
+"net_moment": 1.7226041102208997e-32,
 "ions": [
 [
 "Cr",
@@ -18685,7 +18685,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 0.0,
+"net_moment": 7.458554467939835e-33,
 "ions": [
 [
 "Er",
@@ -18710,7 +18710,7 @@ null
 "order_class": "two-domain",
 "n_min": 3,
 "altermagnet": "altermagnet",
-"net_moment": 1.813953088637306e-32,
+"net_moment": 1.0062001342104741e-32,
 "ions": [
 [
 "Cr",
@@ -18841,7 +18841,7 @@ null
 "order_class": "two-domain",
 "n_min": 3,
 "altermagnet": "altermagnet",
-"net_moment": 0.0,
+"net_moment": 1.540743955509789e-33,
 "ions": [
 [
 "Co",
@@ -19574,7 +19574,7 @@ null
 "order_class": "two-domain",
 "n_min": 3,
 "altermagnet": "altermagnet",
-"net_moment": 1.803797801572436e-32,
+"net_moment": 4.2088615370023506e-32,
 "ions": [
 [
 "Fe",
@@ -19601,7 +19601,7 @@ null
 "order_class": "two-domain",
 "n_min": 3,
 "altermagnet": "altermagnet",
-"net_moment": 2.2932003058750346e-32,
+"net_moment": 1.1466001529375173e-32,
 "ions": [
 [
 "Fe",
@@ -19678,7 +19678,7 @@ null
 "order_class": "two-domain",
 "n_min": 1,
 "altermagnet": "altermagnet",
-"net_moment": 5.245085805990771e-33,
+"net_moment": 7.417671482642765e-33,
 "ions": [
 [
 "Fe",
@@ -19730,7 +19730,7 @@ null
 "order_class": "two-domain",
 "n_min": 1,
 "altermagnet": "altermagnet",
-"net_moment": 1.1728368410014635e-32,
+"net_moment": 7.417671482642764e-33,
 "ions": [
 [
 "Fe",
@@ -19882,7 +19882,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 2.241082117105147e-32,
+"net_moment": 0.0,
 "ions": [
 [
 "Tb",
@@ -19932,7 +19932,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 8.804251174341651e-33,
+"net_moment": 1.3206376761512477e-32,
 "ions": [
 [
 "Tb",
@@ -20663,7 +20663,7 @@ null
 "order_class": "two-domain",
 "n_min": 1,
 "altermagnet": "altermagnet",
-"net_moment": 4.740750632337811e-33,
+"net_moment": 0.0,
 "ions": [
 [
 "Cr",
@@ -20840,7 +20840,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 0.0,
+"net_moment": 3.769404172501012e-33,
 "ions": [
 [
 "Mn",
@@ -20865,7 +20865,7 @@ null
 "order_class": "two-domain",
 "n_min": 7,
 "altermagnet": "non-collinear; subsystems: altermagnet, altermagnet, altermagnet",
-"net_moment": 2.5436014370152958e-17,
+"net_moment": 0.0,
 "ions": [
 [
 "Mn",
@@ -20919,7 +20919,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 6.288750838815464e-33,
+"net_moment": 0.0,
 "ions": [
 [
 "Mn",
@@ -20969,7 +20969,7 @@ null
 "order_class": "multi-domain (8 domains)",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 0.0,
+"net_moment": 5.075675502059529e-33,
 "ions": [
 [
 "Mn",
@@ -20994,7 +20994,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 8.322443945995132e-33,
+"net_moment": 2.308230644958485e-33,
 "ions": [
 [
 "Mn",
@@ -21019,7 +21019,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.517780763877367e-32,
+"net_moment": 2.3703753161689055e-33,
 "ions": [
 [
 "Mn",
@@ -21094,7 +21094,7 @@ null
 "order_class": "two-domain",
 "n_min": 3,
 "altermagnet": "altermagnet",
-"net_moment": 1.5407439555097887e-32,
+"net_moment": 3.851859888774472e-33,
 "ions": [
 [
 "Ru",
@@ -21225,7 +21225,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.1251101435851645e-32,
+"net_moment": 6.977636902160605e-33,
 "ions": [
 [
 "Mn",
@@ -21387,7 +21387,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 0.0,
+"net_moment": 2.4050637354299143e-32,
 "ions": [
 [
 "Mn",
@@ -21412,7 +21412,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.0956401461402941e-32,
+"net_moment": 5.4782007307014706e-33,
 "ions": [
 [
 "Mn",
@@ -21437,7 +21437,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 5.072408083982843e-33,
+"net_moment": 1.0144816167965686e-32,
 "ions": [
 [
 "Mn",
@@ -21487,7 +21487,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 5.24508580599077e-33,
+"net_moment": 0.0,
 "ions": [
 [
 "Mn",
@@ -21570,7 +21570,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.0229005513757932e-32,
+"net_moment": 5.114502756878966e-33,
 "ions": [
 [
 "Mn",
@@ -21595,7 +21595,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.0445721732269753e-32,
+"net_moment": 6.963814488179836e-33,
 "ions": [
 [
 "Mn",
@@ -21645,7 +21645,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.3582315861243317e-32,
+"net_moment": 6.791157930621658e-33,
 "ions": [
 [
 "Mn",
@@ -21670,7 +21670,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.3695501826753678e-32,
+"net_moment": 6.847750913376839e-33,
 "ions": [
 [
 "Mn",
@@ -21720,7 +21720,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 6.1476068050265885e-33,
+"net_moment": 0.0,
 "ions": [
 [
 "Mn",
@@ -21799,7 +21799,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.8126399476585748e-32,
+"net_moment": 2.4168532635447665e-32,
 "ions": [
 [
 "Mn",
@@ -21849,7 +21849,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 0.0,
+"net_moment": 6.264121551363178e-33,
 "ions": [
 [
 "Fe",
@@ -21924,7 +21924,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 7.170648493232103e-33,
+"net_moment": 1.4341296986464205e-32,
 "ions": [
 [
 "Fe",
@@ -22456,7 +22456,7 @@ null
 "order_class": "two-domain",
 "n_min": 3,
 "altermagnet": "non-collinear; subsystems: altermagnet, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated",
-"net_moment": 2.796531548174198e-17,
+"net_moment": 0.0,
 "ions": [
 [
 "Fe",
@@ -22491,7 +22491,7 @@ null
 "order_class": "two-domain",
 "n_min": 3,
 "altermagnet": "non-collinear; subsystems: altermagnet, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated",
-"net_moment": 3.9057977999125996e-17,
+"net_moment": 9.764494499781499e-18,
 "ions": [
 [
 "Fe",
@@ -22956,7 +22956,7 @@ null
 "order_class": "two-domain",
 "n_min": 1,
 "altermagnet": "altermagnet",
-"net_moment": 3.1441694663039554e-33,
+"net_moment": 6.288338932607911e-33,
 "ions": [
 [
 "Ru",
@@ -22987,7 +22987,7 @@ null
 "order_class": "two-domain",
 "n_min": 1,
 "altermagnet": "altermagnet",
-"net_moment": 0.0,
+"net_moment": 2.1251640765652263e-33,
 "ions": [
 [
 "Ru",
@@ -23320,7 +23320,7 @@ null
 "order_class": "multi-domain (6 domains)",
 "n_min": 3,
 "altermagnet": "altermagnet",
-"net_moment": 0.0,
+"net_moment": 8.786052411396421e-34,
 "ions": [
 [
 "Ce",
@@ -23603,7 +23603,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 9.258718889919584e-33,
+"net_moment": 1.6442624942004812e-32,
 "ions": [
 [
 "Co",
@@ -24126,7 +24126,7 @@ null
 "order_class": "two-domain",
 "n_min": 3,
 "altermagnet": "altermagnet",
-"net_moment": 4.108650548026103e-33,
+"net_moment": 1.162101865614033e-32,
 "ions": [
 [
 "Cr",
@@ -24471,7 +24471,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.9827268060179586e-32,
+"net_moment": 1.3218178706786391e-32,
 "ions": [
 [
 "Mn",
@@ -24577,7 +24577,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 7.274790442229711e-34,
+"net_moment": 1.4549580884459422e-33,
 "ions": [
 [
 "Yb",
@@ -25029,7 +25029,7 @@ null
 "order_class": "multi-domain (8 domains)",
 "n_min": 3,
 "altermagnet": "non-collinear; subsystems: not symmetry-compensated, not symmetry-compensated, not symmetry-compensated",
-"net_moment": 0.0,
+"net_moment": 4.150363805764404e-34,
 "ions": [
 [
 "Mn",
@@ -25243,7 +25243,7 @@ null
 "order_class": "two-domain",
 "n_min": 1,
 "altermagnet": "altermagnet",
-"net_moment": 3.433412714227941e-33,
+"net_moment": 5.150119071341911e-33,
 "ions": [
 [
 "Co",
@@ -25274,7 +25274,7 @@ null
 "order_class": "two-domain",
 "n_min": 3,
 "altermagnet": "altermagnet",
-"net_moment": 1.4122825746411104e-32,
+"net_moment": 8.293208834975435e-33,
 "ions": [
 [
 "Ni",
@@ -25388,7 +25388,7 @@ null
 "order_class": "multi-domain (8 domains)",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM, conventional AFM, conventional AFM, conventional AFM, conventional AFM",
-"net_moment": 4.301666364727604e-18,
+"net_moment": 4.438557534960242e-18,
 "ions": [
 [
 "Fe",
@@ -25413,7 +25413,7 @@ null
 "order_class": "multi-domain (8 domains)",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM, conventional AFM, conventional AFM, conventional AFM, conventional AFM",
-"net_moment": 4.9528382673835474e-18,
+"net_moment": 4.836626465650776e-18,
 "ions": [
 [
 "Fe",
@@ -25438,7 +25438,7 @@ null
 "order_class": "multi-domain (8 domains)",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM, conventional AFM, conventional AFM, conventional AFM, conventional AFM",
-"net_moment": 1.1028192862807654e-18,
+"net_moment": 1.1028192862807656e-18,
 "ions": [
 [
 "Fe",
@@ -25463,7 +25463,7 @@ null
 "order_class": "multi-domain (8 domains)",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM, conventional AFM, conventional AFM, conventional AFM, conventional AFM",
-"net_moment": 1.5618583660979838e-18,
+"net_moment": 7.352714659033627e-19,
 "ions": [
 [
 "Fe",
@@ -25488,7 +25488,7 @@ null
 "order_class": "two-domain",
 "n_min": 1,
 "altermagnet": "altermagnet",
-"net_moment": 1.7962249550407626e-32,
+"net_moment": 2.3419908094373516e-32,
 "ions": [
 [
 "Mn",
@@ -25703,7 +25703,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM",
-"net_moment": 1.8598987129677294e-33,
+"net_moment": 0.0,
 "ions": [
 [
 "Fe",
@@ -25878,7 +25878,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 6.50617663978797e-33,
+"net_moment": 1.301235327957594e-32,
 "ions": [
 [
 "Mn",
@@ -26536,7 +26536,7 @@ null
 "order_class": "two-domain",
 "n_min": 1,
 "altermagnet": "altermagnet",
-"net_moment": 4.621526075175742e-33,
+"net_moment": 3.0810173834504948e-33,
 "ions": [
 [
 "Ru",
@@ -26567,7 +26567,7 @@ null
 "order_class": "two-domain",
 "n_min": 1,
 "altermagnet": "altermagnet",
-"net_moment": 0.0,
+"net_moment": 3.933814354493077e-33,
 "ions": [
 [
 "Ho",
@@ -26598,7 +26598,7 @@ null
 "order_class": "two-domain",
 "n_min": 1,
 "altermagnet": "altermagnet",
-"net_moment": 1.4194953908727417e-32,
+"net_moment": 1.1829128257272848e-32,
 "ions": [
 [
 "Ho",
@@ -26629,7 +26629,7 @@ null
 "order_class": "two-domain",
 "n_min": 1,
 "altermagnet": "altermagnet",
-"net_moment": 1.0756248934681153e-32,
+"net_moment": 6.327205255694796e-33,
 "ions": [
 [
 "Ho",
@@ -26766,7 +26766,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 0.0,
+"net_moment": 1.4526273320175413e-33,
 "ions": [
 [
 "Co",
@@ -26791,7 +26791,7 @@ null
 "order_class": "multi-domain (4 domains)",
 "n_min": 1,
 "altermagnet": "non-collinear; subsystems: altermagnet, altermagnet, altermagnet",
-"net_moment": 2.3345588622954277e-17,
+"net_moment": 3.984169399000647e-17,
 "ions": [
 [
 "Mn",
@@ -26891,7 +26891,7 @@ null
 "order_class": "two-domain",
 "n_min": 5,
 "altermagnet": "altermagnet",
-"net_moment": 6.403091763157563e-33,
+"net_moment": 1.2806183526315126e-32,
 "ions": [
 [
 "Fe",
@@ -27457,7 +27457,7 @@ null
 "order_class": "two-domain",
 "n_min": 3,
 "altermagnet": "non-collinear; subsystems: not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated",
-"net_moment": 0.0,
+"net_moment": 6.191920036010963e-18,
 "ions": [
 [
 "Nd",
@@ -27663,7 +27663,7 @@ null
 "order_class": "two-domain",
 "n_min": 1,
 "altermagnet": "altermagnet",
-"net_moment": 0.0,
+"net_moment": 1.3339686762584277e-33,
 "ions": [
 [
 "Fe",
@@ -28522,7 +28522,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 0.0,
+"net_moment": 1.3864962479278187e-33,
 "ions": [
 [
 "Mn",
@@ -28649,7 +28649,7 @@ null
 "order_class": "two-domain",
 "n_min": 1,
 "altermagnet": "non-collinear; subsystems: altermagnet, altermagnet",
-"net_moment": 0.0,
+"net_moment": 2.866230741113651e-33,
 "ions": [
 [
 "Ir",
@@ -29477,7 +29477,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.1603616363345693e-32,
+"net_moment": 9.102625579222192e-33,
 "ions": [
 [
 "Mn",
@@ -29736,7 +29736,7 @@ null
 "order_class": "two-domain",
 "n_min": 3,
 "altermagnet": "non-collinear; subsystems: not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated",
-"net_moment": 8.751957859180336e-18,
+"net_moment": 1.515883567780208e-17,
 "ions": [
 [
 "Mn",
@@ -29763,7 +29763,7 @@ null
 "order_class": "two-domain",
 "n_min": 3,
 "altermagnet": "non-collinear; subsystems: not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated",
-"net_moment": 5.404993469802185e-18,
+"net_moment": 1.2085932816420144e-17,
 "ions": [
 [
 "Mn",
@@ -30177,7 +30177,7 @@ null
 "order_class": "multi-domain (4 domains)",
 "n_min": 1,
 "altermagnet": "non-collinear; subsystems: altermagnet, altermagnet",
-"net_moment": 0.0,
+"net_moment": 2.4563678829693577e-33,
 "ions": [
 [
 "Ho",
@@ -30356,7 +30356,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 8.80425117434165e-33,
+"net_moment": 1.1739001565788866e-32,
 "ions": [
 [
 "Mn",
@@ -30481,7 +30481,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 3.6146485759760434e-33,
+"net_moment": 0.0,
 "ions": [
 [
 "Mn",
@@ -30812,7 +30812,7 @@ null
 "order_class": "two-domain",
 "n_min": 1,
 "altermagnet": "altermagnet",
-"net_moment": 0.0,
+"net_moment": 3.386920772159644e-33,
 "ions": [
 [
 "Ni",
@@ -30866,7 +30866,7 @@ null
 "order_class": "two-domain",
 "n_min": 1,
 "altermagnet": "altermagnet",
-"net_moment": 2.1970003702565964e-32,
+"net_moment": 1.6477502776924472e-32,
 "ions": [
 [
 "Co",
@@ -31072,7 +31072,7 @@ null
 "order_class": "multi-domain (8 domains)",
 "n_min": 1,
 "altermagnet": "non-collinear; subsystems: not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated",
-"net_moment": 0.5650684931506852,
+"net_moment": 0.5650684931506851,
 "ions": [
 [
 "Ir",
@@ -31261,7 +31261,7 @@ null
 "order_class": "two-domain",
 "n_min": 3,
 "altermagnet": "non-collinear; subsystems: not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated",
-"net_moment": 3.2738940005366075e-17,
+"net_moment": 0.0,
 "ions": [
 [
 "Er",
@@ -31552,7 +31552,7 @@ null
 "order_class": "two-domain",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 5.839335966850508e-33,
+"net_moment": 9.41564632873178e-33,
 "ions": [
 [
 "Fe",
@@ -32540,7 +32540,7 @@ null
 "order_class": "two-domain",
 "n_min": 1,
 "altermagnet": "altermagnet",
-"net_moment": 2.324203731228066e-33,
+"net_moment": 1.6434602192104416e-33,
 "ions": [
 [
 "Fe",
@@ -32677,7 +32677,7 @@ null
 "order_class": "enlarged",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 2.1251640765652256e-32,
+"net_moment": 1.7001312612521805e-32,
 "ions": [
 [
 "Cr",
@@ -32702,7 +32702,7 @@ null
 "order_class": "enlarged",
 "n_min": 1,
 "altermagnet": "not symmetry-compensated",
-"net_moment": 3.445208220441799e-33,
+"net_moment": 3.0814879110195774e-33,
 "ions": [
 [
 "Ir",
@@ -32806,7 +32806,7 @@ null
 "order_class": "enlarged",
 "n_min": 3,
 "altermagnet": "non-collinear; subsystems: not symmetry-compensated, not symmetry-compensated, not symmetry-compensated",
-"net_moment": 2.342242667985562e-17,
+"net_moment": 2.3422426679855624e-17,
 "ions": [
 [
 "Fe",
@@ -32831,7 +32831,7 @@ null
 "order_class": "enlarged",
 "n_min": 3,
 "altermagnet": "non-collinear; subsystems: not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated",
-"net_moment": 2.1379886095545864e-17,
+"net_moment": 4.898747319118641e-17,
 "ions": [
 [
 "Fe",
@@ -32881,7 +32881,7 @@ null
 "order_class": "enlarged",
 "n_min": 1,
 "altermagnet": "non-collinear; subsystems: not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated",
-"net_moment": 3.1824954729652573e-17,
+"net_moment": 3.280441247021447e-17,
 "ions": [
 [
 "Co",
@@ -33047,7 +33047,7 @@ null
 "order_class": "enlarged",
 "n_min": 1,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM, conventional AFM",
-"net_moment": 1.0500660258132908e-17,
+"net_moment": 5.69478259298735e-18,
 "ions": [
 [
 "Mn",
@@ -33147,7 +33147,7 @@ null
 "order_class": "enlarged",
 "n_min": 3,
 "altermagnet": "altermagnet",
-"net_moment": 2.416853263544767e-33,
+"net_moment": 1.2084266317723834e-33,
 "ions": [
 [
 "Co",
@@ -33172,7 +33172,7 @@ null
 "order_class": "enlarged",
 "n_min": 3,
 "altermagnet": "non-collinear; subsystems: not symmetry-compensated, not symmetry-compensated, not symmetry-compensated",
-"net_moment": 8.887189251702732e-17,
+"net_moment": 6.2841917855672e-17,
 "ions": [
 [
 "Mn",
@@ -33247,7 +33247,7 @@ null
 "order_class": "enlarged",
 "n_min": 1,
 "altermagnet": "non-collinear; subsystems: altermagnet, altermagnet, altermagnet",
-"net_moment": 0.0,
+"net_moment": 8.156892989872022e-33,
 "ions": [
 [
 "Co",
@@ -33322,7 +33322,7 @@ null
 "order_class": "enlarged",
 "n_min": 1,
 "altermagnet": "non-collinear; subsystems: altermagnet, altermagnet, altermagnet",
-"net_moment": 5.349799819876481e-17,
+"net_moment": 3.2186470776418134e-17,
 "ions": [
 [
 "Eu",
@@ -33372,7 +33372,7 @@ null
 "order_class": "enlarged",
 "n_min": 1,
 "altermagnet": "non-collinear; subsystems: altermagnet, altermagnet, altermagnet",
-"net_moment": 4.186913223156733e-17,
+"net_moment": 6.620091075326062e-17,
 "ions": [
 [
 "Ni",
@@ -33422,7 +33422,7 @@ null
 "order_class": "enlarged",
 "n_min": 1,
 "altermagnet": "non-collinear; subsystems: altermagnet, altermagnet, altermagnet",
-"net_moment": 4.5659072115942214e-33,
+"net_moment": 0.0,
 "ions": [
 [
 "Mn",
@@ -33447,7 +33447,7 @@ null
 "order_class": "enlarged",
 "n_min": 1,
 "altermagnet": "non-collinear; subsystems: altermagnet, altermagnet, altermagnet",
-"net_moment": 4.890961847065947e-33,
+"net_moment": 2.4454809235329736e-33,
 "ions": [
 [
 "Mn",
@@ -33472,7 +33472,7 @@ null
 "order_class": "enlarged",
 "n_min": 3,
 "altermagnet": "altermagnet",
-"net_moment": 6.44084792342232e-33,
+"net_moment": 1.010523361403507e-32,
 "ions": [
 [
 "Co",
@@ -33547,7 +33547,7 @@ null
 "order_class": "enlarged",
 "n_min": 3,
 "altermagnet": "non-collinear; subsystems: not symmetry-compensated, not symmetry-compensated, not symmetry-compensated",
-"net_moment": 4.625929269271485e-17,
+"net_moment": 3.469446951953614e-17,
 "ions": [
 [
 "Fe",
@@ -33647,7 +33647,7 @@ null
 "order_class": "unknown",
 "n_min": 1,
 "altermagnet": "non-collinear; subsystems: altermagnet, altermagnet, altermagnet",
-"net_moment": 6.129713958635242e-17,
+"net_moment": 0.0,
 "ions": [
 [
 "Co",
@@ -33672,7 +33672,7 @@ null
 "order_class": "enlarged",
 "n_min": 7,
 "altermagnet": "non-collinear; subsystems: altermagnet, altermagnet, altermagnet",
-"net_moment": 3.0839528461809902e-18,
+"net_moment": 2.2576101715511312e-18,
 "ions": [
 [
 "Co",
@@ -33772,7 +33772,7 @@ null
 "order_class": "enlarged",
 "n_min": 1,
 "altermagnet": "non-collinear; subsystems: altermagnet, altermagnet, altermagnet",
-"net_moment": 9.101704822546746e-18,
+"net_moment": 1.0176015347176094e-17,
 "ions": [
 [
 "Co",
@@ -33851,7 +33851,7 @@ null
 "order_class": "enlarged",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM, conventional AFM",
-"net_moment": 0.0,
+"net_moment": 1.3696315430082478e-19,
 "ions": [
 [
 "Mn",
@@ -33876,7 +33876,7 @@ null
 "order_class": "enlarged",
 "n_min": 3,
 "altermagnet": "non-collinear; subsystems: not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated",
-"net_moment": 1.1151296362799254e-17,
+"net_moment": 7.276434499957725e-18,
 "ions": [
 [
 "Tb",
@@ -34059,7 +34059,7 @@ null
 "order_class": "enlarged",
 "n_min": 1,
 "altermagnet": "non-collinear; subsystems: not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated",
-"net_moment": 3.072173655731039e-17,
+"net_moment": 1.8410396911175518e-17,
 "ions": [
 [
 "Mn",
@@ -34209,7 +34209,7 @@ null
 "order_class": "enlarged",
 "n_min": 3,
 "altermagnet": "non-collinear; subsystems: not symmetry-compensated, not symmetry-compensated, not symmetry-compensated",
-"net_moment": 0.0,
+"net_moment": 1.7879708845965265e-17,
 "ions": [
 [
 "Cr",
@@ -34234,7 +34234,7 @@ null
 "order_class": "enlarged",
 "n_min": 3,
 "altermagnet": "non-collinear; subsystems: not symmetry-compensated, not symmetry-compensated, not symmetry-compensated",
-"net_moment": 1.57568230611567e-17,
+"net_moment": 2.4612944441343523e-17,
 "ions": [
 [
 "Cr",
@@ -34309,7 +34309,7 @@ null
 "order_class": "enlarged",
 "n_min": 3,
 "altermagnet": "altermagnet",
-"net_moment": 3.035948680807465e-33,
+"net_moment": 0.0,
 "ions": [
 [
 "Co",
@@ -38055,7 +38055,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 7.031037184575101e-33,
+"net_moment": 1.547538223416745e-32,
 "ions": [
 [
 "Mn",
@@ -38155,7 +38155,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM",
-"net_moment": 1.1639425246162466e-17,
+"net_moment": 9.891609409531154e-18,
 "ions": [
 [
 "Ir",
@@ -38280,7 +38280,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM, conventional AFM",
-"net_moment": 0.0,
+"net_moment": 1.6370421581423991e-34,
 "ions": [
 [
 "Mn",
@@ -38409,7 +38409,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM, conventional AFM",
-"net_moment": 3.296240024404027e-33,
+"net_moment": 0.0,
 "ions": [
 [
 "Cu",
@@ -38559,7 +38559,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM, conventional AFM",
-"net_moment": 2.1446507839925827e-17,
+"net_moment": 2.144650783992583e-17,
 "ions": [
 [
 "Fe",
@@ -38834,7 +38834,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.821746897297286e-32,
+"net_moment": 1.473078277240305e-32,
 "ions": [
 [
 "Ho",
@@ -38859,7 +38859,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM",
-"net_moment": 3.1590954171079988e-34,
+"net_moment": 5.370462209083598e-33,
 "ions": [
 [
 "Ho",
@@ -38913,7 +38913,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 7.30302553097429e-33,
+"net_moment": 3.651512765487145e-33,
 "ions": [
 [
 "Pr",
@@ -38963,7 +38963,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 3.6252798953171506e-33,
+"net_moment": 2.5634599976780143e-33,
 "ions": [
 [
 "Mn",
@@ -39038,7 +39038,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.9652346371298325e-33,
+"net_moment": 2.7792614770743772e-33,
 "ions": [
 [
 "Cr",
@@ -39217,7 +39217,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM, conventional AFM",
-"net_moment": 0.0,
+"net_moment": 5.869500782894433e-34,
 "ions": [
 [
 "Ce",
@@ -39446,7 +39446,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.1464141624818985e-32,
+"net_moment": 5.126919995356028e-33,
 "ions": [
 [
 "U",
@@ -39471,7 +39471,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM, conventional AFM, conventional AFM",
-"net_moment": 1.0224413425126174e-18,
+"net_moment": 2.024051418382338e-18,
 "ions": [
 [
 "Fe",
@@ -39525,7 +39525,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM, conventional AFM",
-"net_moment": 0.0,
+"net_moment": 2.00582298938601e-18,
 "ions": [
 [
 "Tm",
@@ -39675,7 +39675,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 8.425697749237842e-33,
+"net_moment": 4.212848874618921e-33,
 "ions": [
 [
 "Co",
@@ -40154,7 +40154,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 9.481501264675622e-33,
+"net_moment": 2.120128135656492e-32,
 "ions": [
 [
 "Ru",
@@ -40179,7 +40179,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 5.800447832507441e-33,
+"net_moment": 1.1600895665014882e-32,
 "ions": [
 [
 "Tb",
@@ -40487,7 +40487,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.8523719354332467e-32,
+"net_moment": 1.7107546651580463e-32,
 "ions": [
 [
 "Co",
@@ -40749,7 +40749,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 4.099873186785977e-17,
+"net_moment": 3.667038057912855e-17,
 "ions": [
 [
 "Dy",
@@ -40853,7 +40853,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 3.113924625872415e-32,
+"net_moment": 2.5949371882270124e-32,
 "ions": [
 [
 "Dy",
@@ -40903,7 +40903,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 2.0543252740130517e-32,
+"net_moment": 1.3695501826753678e-32,
 "ions": [
 [
 "Dy",
@@ -40953,7 +40953,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.0602969156196397e-32,
+"net_moment": 5.3014845780981984e-33,
 "ions": [
 [
 "Ho",
@@ -40978,7 +40978,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 7.122084023642829e-17,
+"net_moment": 0.0,
 "ions": [
 [
 "Yb",
@@ -41028,7 +41028,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM",
-"net_moment": 0.0,
+"net_moment": 8.955103549407083e-34,
 "ions": [
 [
 "Nd",
@@ -41057,7 +41057,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM",
-"net_moment": 0.0,
+"net_moment": 6.819057991327272e-34,
 "ions": [
 [
 "Ni",
@@ -41290,7 +41290,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 4.93828190868522e-33,
+"net_moment": 2.9629691452111318e-33,
 "ions": [
 [
 "Mn",
@@ -41340,7 +41340,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM",
-"net_moment": 0.0,
+"net_moment": 1.798598475646684e-33,
 "ions": [
 [
 "Cr",
@@ -41390,7 +41390,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 5.238653172052288e-17,
+"net_moment": 3.90466153441794e-17,
 "ions": [
 [
 "Mo",
@@ -41415,7 +41415,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 0.0,
+"net_moment": 3.204324997097517e-33,
 "ions": [
 [
 "Cu",
@@ -41440,7 +41440,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 6.162975822039155e-33,
+"net_moment": 1.232595164407831e-32,
 "ions": [
 [
 "Ni",
@@ -41540,7 +41540,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM",
-"net_moment": 3.1054715650185594e-17,
+"net_moment": 3.10569899711561e-17,
 "ions": [
 [
 "Ir",
@@ -41744,7 +41744,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.6434602192104412e-32,
+"net_moment": 1.0956401461402941e-32,
 "ions": [
 [
 "Fe",
@@ -41844,7 +41844,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.6024689053196365e-16,
+"net_moment": 1.4444459513666492e-16,
 "ions": [
 [
 "Co",
@@ -41869,7 +41869,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 3.7051304169240145e-17,
+"net_moment": 8.284923477744234e-17,
 "ions": [
 [
 "Co",
@@ -41944,7 +41944,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.2325951644078312e-32,
+"net_moment": 6.162975822039156e-33,
 "ions": [
 [
 "Ni",
@@ -41969,7 +41969,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM, conventional AFM",
-"net_moment": 0.0,
+"net_moment": 2.249931089287166e-17,
 "ions": [
 [
 "Fe",
@@ -41994,7 +41994,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 0.0,
+"net_moment": 7.852039632527249e-33,
 "ions": [
 [
 "Ni",
@@ -42019,7 +42019,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 6.536489508223346e-33,
+"net_moment": 7.470273723683824e-33,
 "ions": [
 [
 "Co",
@@ -42098,7 +42098,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 9.187221921178132e-33,
+"net_moment": 5.810509328070166e-33,
 "ions": [
 [
 "U",
@@ -42477,7 +42477,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 0.0,
+"net_moment": 4.041295621009282e-33,
 "ions": [
 [
 "Fe",
@@ -42502,7 +42502,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 0.0,
+"net_moment": 4.198212412833212e-33,
 "ions": [
 [
 "Fe",
@@ -42531,7 +42531,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 0.0,
+"net_moment": 2.6158840258319357e-33,
 "ions": [
 [
 "Fe",
@@ -42556,7 +42556,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 0.0,
+"net_moment": 6.1170975901133045e-33,
 "ions": [
 [
 "Fe",
@@ -42685,7 +42685,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.2577501677630928e-32,
+"net_moment": 9.433126258223196e-33,
 "ions": [
 [
 "Co",
@@ -42897,7 +42897,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 6.091349802670589e-33,
+"net_moment": 8.121799736894118e-33,
 "ions": [
 [
 "Fe",
@@ -43151,7 +43151,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.4332501911718965e-32,
+"net_moment": 9.555001274479309e-33,
 "ions": [
 [
 "Ce",
@@ -43409,7 +43409,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 6.796400333082438e-34,
+"net_moment": 9.611561526362205e-34,
 "ions": [
 [
 "Co",
@@ -43513,7 +43513,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM, conventional AFM",
-"net_moment": 8.049555969576831e-18,
+"net_moment": 1.2727465508433915e-17,
 "ions": [
 [
 "Dy",
@@ -43663,7 +43663,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 2.622542902995385e-32,
+"net_moment": 3.1470514835944616e-32,
 "ions": [
 [
 "Mn",
@@ -43713,7 +43713,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 0.0,
+"net_moment": 6.1476068050265885e-33,
 "ions": [
 [
 "Mn",
@@ -43842,7 +43842,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.7534304727683807e-32,
+"net_moment": 1.4027443782147045e-32,
 "ions": [
 [
 "Mn",
@@ -43867,7 +43867,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 4.0531861416962346e-33,
+"net_moment": 1.0913537683513923e-32,
 "ions": [
 [
 "Co",
@@ -44050,7 +44050,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 2.907064066999601e-33,
+"net_moment": 0.0,
 "ions": [
 [
 "Fe",
@@ -44075,7 +44075,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM",
-"net_moment": 1.0262480646125785e-32,
+"net_moment": 1.1972894087146749e-32,
 "ions": [
 [
 "Co",
@@ -44270,7 +44270,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 0.0,
+"net_moment": 5.602705292762868e-33,
 "ions": [
 [
 "Er",
@@ -44349,7 +44349,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 0.0,
+"net_moment": 1.065632314868414e-34,
 "ions": [
 [
 "Fe",
@@ -44424,7 +44424,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 9.506849152288915e-33,
+"net_moment": 6.0126593385747857e-33,
 "ions": [
 [
 "Nd",
@@ -44549,7 +44549,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM",
-"net_moment": 1.6611247672267806e-17,
+"net_moment": 3.322249534453561e-17,
 "ions": [
 [
 "Ho",
@@ -44649,7 +44649,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM",
-"net_moment": 8.485801940156519e-17,
+"net_moment": 7.989407314184973e-17,
 "ions": [
 [
 "Co",
@@ -44849,7 +44849,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM",
-"net_moment": 6.404667698169982e-33,
+"net_moment": 6.781412856885864e-33,
 "ions": [
 [
 "Co",
@@ -44903,7 +44903,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM",
-"net_moment": 4.899237392350041e-34,
+"net_moment": 1.4697712177050125e-33,
 "ions": [
 [
 "Ni",
@@ -44982,7 +44982,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 3.1818842060722086e-33,
+"net_moment": 1.1249659495320163e-33,
 "ions": [
 [
 "Dy",
@@ -45082,7 +45082,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM",
-"net_moment": 0.0,
+"net_moment": 8.536497543687803e-34,
 "ions": [
 [
 "Dy",
@@ -45107,7 +45107,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM",
-"net_moment": 0.0,
+"net_moment": 6.254564729036675e-33,
 "ions": [
 [
 "Dy",
@@ -45186,7 +45186,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM, conventional AFM",
-"net_moment": 5.8666422646371e-34,
+"net_moment": 1.75999267939113e-33,
 "ions": [
 [
 "Er",
@@ -45311,7 +45311,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 2.0543252740130517e-32,
+"net_moment": 2.1175500235329388e-32,
 "ions": [
 [
 "Pu",
@@ -45461,7 +45461,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 6.178421876730982e-33,
+"net_moment": 1.2356843753461964e-32,
 "ions": [
 [
 "Mn",
@@ -45486,7 +45486,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.7140168239807658e-17,
+"net_moment": 1.7140167218174123e-17,
 "ions": [
 [
 "Ni",
@@ -46115,7 +46115,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 7.003381615953586e-33,
+"net_moment": 1.0505072423930378e-32,
 "ions": [
 [
 "Co",
@@ -46190,7 +46190,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 0.0,
+"net_moment": 2.180683970394132e-17,
 "ions": [
 [
 "Cu",
@@ -46290,7 +46290,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.0683137180676441e-33,
+"net_moment": 2.9777471378590753e-33,
 "ions": [
 [
 "Nd",
@@ -46315,7 +46315,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 5.197077536584606e-33,
+"net_moment": 4.998389120724484e-33,
 "ions": [
 [
 "Nd",
@@ -46602,7 +46602,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM, conventional AFM, conventional AFM, conventional AFM, conventional AFM",
-"net_moment": 9.775869795071481e-19,
+"net_moment": 9.775869795071475e-19,
 "ions": [
 [
 "Tb",
@@ -46727,7 +46727,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 7.585201011740499e-33,
+"net_moment": 0.0,
 "ions": [
 [
 "Tb",
@@ -46852,7 +46852,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 3.792600505870249e-33,
+"net_moment": 7.585201011740499e-33,
 "ions": [
 [
 "Nd",
@@ -46902,7 +46902,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 3.62527989531715e-33,
+"net_moment": 7.2505597906343e-33,
 "ions": [
 [
 "U",
@@ -46952,7 +46952,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 4.108650548026103e-33,
+"net_moment": 8.217301096052206e-33,
 "ions": [
 [
 "U",
@@ -47002,7 +47002,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.1412918188961396e-32,
+"net_moment": 2.8532295472403495e-32,
 "ions": [
 [
 "Ho",
@@ -47027,7 +47027,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 0.0,
+"net_moment": 5.810509328070165e-33,
 "ions": [
 [
 "U",
@@ -47381,7 +47381,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 2.1680430968887747e-32,
+"net_moment": 1.7344344775110197e-32,
 "ions": [
 [
 "Cr",
@@ -47406,7 +47406,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM, conventional AFM",
-"net_moment": 3.5257841701202126e-18,
+"net_moment": 6.356197805793837e-17,
 "ions": [
 [
 "Fe",
@@ -47485,7 +47485,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM, conventional AFM, conventional AFM",
-"net_moment": 0.0,
+"net_moment": 5.307711212761759e-34,
 "ions": [
 [
 "Er",
@@ -47743,7 +47743,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.824163225756598e-32,
+"net_moment": 2.5222081001934924e-32,
 "ions": [
 [
 "Mn",
@@ -47843,7 +47843,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 3.2280607378167585e-33,
+"net_moment": 0.0,
 "ions": [
 [
 "Nd",
@@ -47976,7 +47976,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 9.385242368587546e-33,
+"net_moment": 1.595184465907522e-32,
 "ions": [
 [
 "Cr",
@@ -48051,7 +48051,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.4501119581268603e-32,
+"net_moment": 7.250559790634301e-33,
 "ions": [
 [
 "U",
@@ -48126,7 +48126,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 0.0,
+"net_moment": 5.602705292762868e-33,
 "ions": [
 [
 "Tb",
@@ -48151,7 +48151,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 7.530509771457485e-33,
+"net_moment": 1.71722043597695e-32,
 "ions": [
 [
 "Mn",
@@ -48176,7 +48176,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 8.366030527654962e-33,
+"net_moment": 3.9437846118123295e-33,
 "ions": [
 [
 "Mn",
@@ -48280,7 +48280,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.0165345271390721e-32,
+"net_moment": 2.6603924482176063e-33,
 "ions": [
 [
 "Fe",
@@ -48788,7 +48788,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.025738987483804e-32,
+"net_moment": 3.2436714852837655e-33,
 "ions": [
 [
 "Mn",
@@ -48813,7 +48813,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 2.4850708959835303e-33,
+"net_moment": 3.514420964558568e-33,
 "ions": [
 [
 "Mn",
@@ -48838,7 +48838,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.5179743404037328e-32,
+"net_moment": 3.0359486808074658e-33,
 "ions": [
 [
 "Mn",
@@ -48863,7 +48863,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.0150542063641809e-32,
+"net_moment": 9.078920825109633e-33,
 "ions": [
 [
 "Mn",
@@ -49013,7 +49013,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM, conventional AFM",
-"net_moment": 0.0,
+"net_moment": 1.6228506792533871e-18,
 "ions": [
 [
 "Fe",
@@ -49063,7 +49063,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 0.0,
+"net_moment": 4.439701315002318e-33,
 "ions": [
 [
 "Ni",
@@ -49163,7 +49163,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 4.515000602226488e-33,
+"net_moment": 9.030001204452976e-33,
 "ions": [
 [
 "Nd",
@@ -49188,7 +49188,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 4.108650548026103e-33,
+"net_moment": 0.0,
 "ions": [
 [
 "Gd",
@@ -49213,7 +49213,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 6.17247925994639e-33,
+"net_moment": 3.828009133824222e-33,
 "ions": [
 [
 "Gd",
@@ -49238,7 +49238,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 2.2010627935854125e-33,
+"net_moment": 8.80425117434165e-33,
 "ions": [
 [
 "Gd",
@@ -49363,7 +49363,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 0.0,
+"net_moment": 4.642542992119891e-33,
 "ions": [
 [
 "Tb",
@@ -49413,7 +49413,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 5.602705292762868e-33,
+"net_moment": 0.0,
 "ions": [
 [
 "Tb",
@@ -49438,7 +49438,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 6.0868897007794124e-33,
+"net_moment": 0.0,
 "ions": [
 [
 "Ho",
@@ -49463,7 +49463,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.5016387789740074e-32,
+"net_moment": 1.0010925193160048e-32,
 "ions": [
 [
 "Ho",
@@ -49488,7 +49488,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 0.0,
+"net_moment": 3.653252518448348e-33,
 "ions": [
 [
 "Er",
@@ -49863,7 +49863,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 0.0,
+"net_moment": 6.487342970567532e-33,
 "ions": [
 [
 "Mn",
@@ -49888,7 +49888,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM",
-"net_moment": 1.4566610238358987e-34,
+"net_moment": 1.942214698447865e-34,
 "ions": [
 [
 "Er",
@@ -49942,7 +49942,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.621835742641883e-32,
+"net_moment": 1.081223828427922e-32,
 "ions": [
 [
 "Pr",
@@ -50017,7 +50017,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 6.286078186525275e-33,
+"net_moment": 2.095359395508425e-33,
 "ions": [
 [
 "Ho",
@@ -50042,7 +50042,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 0.0,
+"net_moment": 2.6795547052344154e-33,
 "ions": [
 [
 "U",
@@ -50092,7 +50092,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.257750167763093e-32,
+"net_moment": 0.0,
 "ions": [
 [
 "U",
@@ -50117,7 +50117,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 2.4685462698596088e-17,
+"net_moment": 4.9370925397192176e-17,
 "ions": [
 [
 "Mn",
@@ -50142,7 +50142,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 6.96001660695313e-33,
+"net_moment": 3.112614051534927e-33,
 "ions": [
 [
 "Mn",
@@ -50196,7 +50196,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 2.139922160430262e-33,
+"net_moment": 3.0263069417032112e-33,
 "ions": [
 [
 "Mn",
@@ -50246,7 +50246,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.167847925402917e-32,
+"net_moment": 5.7597904878870605e-33,
 "ions": [
 [
 "Mn",
@@ -50271,7 +50271,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 9.130334551169119e-33,
+"net_moment": 4.304080983755678e-33,
 "ions": [
 [
 "Mn",
@@ -50296,7 +50296,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.8732449307109892e-33,
+"net_moment": 3.7464898614219784e-33,
 "ions": [
 [
 "Mn",
@@ -50346,7 +50346,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 2.846640102558501e-33,
+"net_moment": 4.025757040233371e-33,
 "ions": [
 [
 "Mn",
@@ -50371,7 +50371,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.7360495273349732e-33,
+"net_moment": 3.4720990546699465e-33,
 "ions": [
 [
 "Mn",
@@ -50471,7 +50471,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.6434602192104412e-32,
+"net_moment": 4.648407462456132e-33,
 "ions": [
 [
 "Mn",
@@ -50496,7 +50496,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 7.138582033249987e-33,
+"net_moment": 1.2133256362308179e-32,
 "ions": [
 [
 "Mn",
@@ -50521,7 +50521,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.5136597458082346e-32,
+"net_moment": 1.9380427113330678e-33,
 "ions": [
 [
 "Mn",
@@ -50546,7 +50546,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 9.175646385169956e-33,
+"net_moment": 9.671980527142568e-33,
 "ions": [
 [
 "Mn",
@@ -50929,7 +50929,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 6.1019562594447076e-33,
+"net_moment": 1.5254890648611769e-33,
 "ions": [
 [
 "Ru",
@@ -50983,7 +50983,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.2232651216989821e-32,
+"net_moment": 4.324895313711687e-33,
 "ions": [
 [
 "Ru",
@@ -51133,7 +51133,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 3.4623459674377276e-33,
+"net_moment": 4.896496624778229e-33,
 "ions": [
 [
 "Nd",
@@ -51383,7 +51383,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 0.0,
+"net_moment": 3.2731741572389286e-34,
 "ions": [
 [
 "Co",
@@ -51570,7 +51570,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.773518222169541e-33,
+"net_moment": 0.0,
 "ions": [
 [
 "Tb",
@@ -51878,7 +51878,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.3780832881767197e-32,
+"net_moment": 8.715763992105246e-33,
 "ions": [
 [
 "Co",
@@ -52503,7 +52503,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM",
-"net_moment": 8.497199247151145e-33,
+"net_moment": 1.0196639096581373e-32,
 "ions": [
 [
 "Co",
@@ -52628,7 +52628,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 6.335564107661508e-17,
+"net_moment": 6.820981021398696e-17,
 "ions": [
 [
 "Ce",
@@ -52682,7 +52682,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.5560112384983852e-32,
+"net_moment": 1.043804070910808e-32,
 "ions": [
 [
 "Fe",
@@ -52907,7 +52907,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.134401798321217e-32,
+"net_moment": 8.253985475945296e-33,
 "ions": [
 [
 "Mn",
@@ -52957,7 +52957,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 8.85865489190558e-33,
+"net_moment": 2.8013526463814342e-33,
 "ions": [
 [
 "Mn",
@@ -53007,7 +53007,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 3.9437846118123295e-33,
+"net_moment": 2.7886768425516537e-33,
 "ions": [
 [
 "Mn",
@@ -53207,7 +53207,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 2.96851076102983e-17,
+"net_moment": 0.0,
 "ions": [
 [
 "Nd",
@@ -53698,7 +53698,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM, conventional AFM",
-"net_moment": 0.0,
+"net_moment": 6.035664426815958e-18,
 "ions": [
 [
 "Co",
@@ -53723,7 +53723,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 5.9259382904222636e-33,
+"net_moment": 0.0,
 "ions": [
 [
 "Tb",
@@ -54027,7 +54027,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 0.0,
+"net_moment": 1.5027179296733186e-33,
 "ions": [
 [
 "Fe",
@@ -54077,7 +54077,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 0.0,
+"net_moment": 1.0288774327277387e-33,
 "ions": [
 [
 "Ir",
@@ -54139,7 +54139,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM, conventional AFM, conventional AFM, conventional AFM",
-"net_moment": 8.731960476627946e-18,
+"net_moment": 8.731960460363401e-18,
 "ions": [
 [
 "Ir",
@@ -54172,7 +54172,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 8.715763992105247e-34,
+"net_moment": 0.0,
 "ions": [
 [
 "Pr",
@@ -54222,7 +54222,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 5.810509328070166e-33,
+"net_moment": 0.0,
 "ions": [
 [
 "U",
@@ -54347,7 +54347,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM, conventional AFM, conventional AFM",
-"net_moment": 0.0,
+"net_moment": 1.3412033065719566e-33,
 "ions": [
 [
 "Cr",
@@ -54376,7 +54376,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.3282275478532662e-32,
+"net_moment": 1.3545316369990597e-32,
 "ions": [
 [
 "Mn",
@@ -54426,7 +54426,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 6.292617754231597e-33,
+"net_moment": 8.899105370864052e-33,
 "ions": [
 [
 "Mn",
@@ -54451,7 +54451,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 3.144375419407732e-33,
+"net_moment": 4.446818363319004e-33,
 "ions": [
 [
 "Mn",
@@ -54476,7 +54476,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 2.763666287909935e-33,
+"net_moment": 3.908414346235537e-33,
 "ions": [
 [
 "Mn",
@@ -54501,7 +54501,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.4006763231907168e-32,
+"net_moment": 1.1885132716507153e-32,
 "ions": [
 [
 "Mn",
@@ -54626,7 +54626,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM, conventional AFM, conventional AFM",
-"net_moment": 7.3980127343130285e-34,
+"net_moment": 3.6990063671565143e-34,
 "ions": [
 [
 "Dy",
@@ -54730,7 +54730,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 0.0,
+"net_moment": 3.8143387273983575e-33,
 "ions": [
 [
 "Ho",
@@ -54930,7 +54930,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 8.605378216813206e-33,
+"net_moment": 1.290806732521981e-32,
 "ions": [
 [
 "Cr",
@@ -55084,7 +55084,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM, conventional AFM",
-"net_moment": 1.1469882810217598e-17,
+"net_moment": 1.813547708775021e-17,
 "ions": [
 [
 "Cr",
@@ -55388,7 +55388,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 6.556357257488462e-33,
+"net_moment": 1.3112714514976925e-32,
 "ions": [
 [
 "Ni",
@@ -55438,7 +55438,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.3024329075771248e-17,
+"net_moment": 9.209591409882969e-18,
 "ions": [
 [
 "Ru",
@@ -55613,7 +55613,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 0.0,
+"net_moment": 2.8480759790221185e-33,
 "ions": [
 [
 "Mn",
@@ -55738,7 +55738,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 8.482495369445496e-33,
+"net_moment": 3.353000701159902e-33,
 "ions": [
 [
 "Ce",
@@ -56017,7 +56017,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM, conventional AFM",
-"net_moment": 1.4802973661668754e-17,
+"net_moment": 3.43504199261106e-18,
 "ions": [
 [
 "Er",
@@ -56042,7 +56042,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM, conventional AFM",
-"net_moment": 9.48908559862506e-18,
+"net_moment": 3.319789956745535e-18,
 "ions": [
 [
 "Tb",
@@ -56600,7 +56600,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM, conventional AFM, conventional AFM",
-"net_moment": 1.6467243092776797e-17,
+"net_moment": 1.6467243092776794e-17,
 "ions": [
 [
 "Ni",
@@ -56675,7 +56675,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 6.456798815967177e-33,
+"net_moment": 3.867743914466982e-33,
 "ions": [
 [
 "Tb",
@@ -57004,7 +57004,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 5.0310006710523706e-33,
+"net_moment": 0.0,
 "ions": [
 [
 "Fe",
@@ -57104,7 +57104,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 2.5199042422284183e-17,
+"net_moment": 2.8173385912064195e-17,
 "ions": [
 [
 "Ru",
@@ -57179,7 +57179,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.6811762578943765e-32,
+"net_moment": 2.2415683438591688e-32,
 "ions": [
 [
 "Ni",
@@ -57533,7 +57533,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 6.850672419663183e-33,
+"net_moment": 3.4253362098315913e-33,
 "ions": [
 [
 "Ni",
@@ -57683,7 +57683,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 4.289627069055123e-17,
+"net_moment": 4.263065655346862e-17,
 "ions": [
 [
 "Cr",
@@ -57758,7 +57758,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.2030272075427328e-32,
+"net_moment": 1.1412918188961396e-32,
 "ions": [
 [
 "Co",
@@ -57783,7 +57783,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.3780832881767197e-32,
+"net_moment": 0.0,
 "ions": [
 [
 "Gd",
@@ -57833,7 +57833,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 6.193945549788095e-33,
+"net_moment": 1.238789109957619e-32,
 "ions": [
 [
 "Co",
@@ -58120,7 +58120,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM",
-"net_moment": 0.0,
+"net_moment": 7.58740489402058e-18,
 "ions": [
 [
 "Yb",
@@ -58195,7 +58195,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM",
-"net_moment": 0.0,
+"net_moment": 5.33695207079204e-34,
 "ions": [
 [
 "Co",
@@ -58249,7 +58249,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 6.809918035402381e-33,
+"net_moment": 1.0214877053103571e-32,
 "ions": [
 [
 "Nd",
@@ -58428,7 +58428,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM, conventional AFM, conventional AFM",
-"net_moment": 1.421871530364807e-18,
+"net_moment": 1.4097723704104248e-18,
 "ions": [
 [
 "Fe",
@@ -58534,7 +58534,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 0.0,
+"net_moment": 7.789629139400829e-17,
 "ions": [
 [
 "Ce",
@@ -58934,7 +58934,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM, conventional AFM, conventional AFM",
-"net_moment": 4.302624433348386e-18,
+"net_moment": 4.408827902193701e-18,
 "ions": [
 [
 "Fe",
@@ -58988,7 +58988,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 5.983471671882676e-33,
+"net_moment": 0.0,
 "ions": [
 [
 "U",
@@ -59038,7 +59038,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM",
-"net_moment": 0.0,
+"net_moment": 7.733878853028241e-18,
 "ions": [
 [
 "Co",
@@ -59188,7 +59188,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 0.0,
+"net_moment": 3.3014257545853213e-34,
 "ions": [
 [
 "V",
@@ -59433,7 +59433,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.806194790333765e-17,
+"net_moment": 2.5656659107049226e-17,
 "ions": [
 [
 "Dy",
@@ -59587,7 +59587,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.292931990637585e-32,
+"net_moment": 8.619546604250567e-33,
 "ions": [
 [
 "U",
@@ -59641,7 +59641,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 9.706111643390096e-33,
+"net_moment": 7.444247808324018e-33,
 "ions": [
 [
 "V",
@@ -59841,7 +59841,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.1092469082143908e-32,
+"net_moment": 9.412272129703291e-33,
 "ions": [
 [
 "Mn",
@@ -59965,7 +59965,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 1.2228126631030069e-32,
+"net_moment": 8.152084420686713e-33,
 "ions": [
 [
 "Fe",
@@ -60169,7 +60169,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 0.0,
+"net_moment": 2.1624476568558436e-33,
 "ions": [
 [
 "V",
@@ -60194,7 +60194,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM, conventional AFM",
-"net_moment": 0.0,
+"net_moment": 4.650592863579841e-19,
 "ions": [
 [
 "Cr",
@@ -60244,7 +60244,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 6.004720209920349e-33,
+"net_moment": 1.0741570060198964e-32,
 "ions": [
 [
 "Ho",
@@ -60444,7 +60444,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 2.7304323262198785e-33,
+"net_moment": 1.1701852826656622e-33,
 "ions": [
 [
 "Cr",
@@ -60743,7 +60743,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM, conventional AFM, conventional AFM",
-"net_moment": 1.678669359444631e-17,
+"net_moment": 1.7390723494241196e-17,
 "ions": [
 [
 "Fe",
@@ -61639,7 +61639,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "conventional AFM",
-"net_moment": 5.187690085891545e-33,
+"net_moment": 2.5938450429457724e-33,
 "ions": [
 [
 "Fe",
@@ -61739,7 +61739,7 @@ null
 "order_class": "enlarged",
 "n_min": 1,
 "altermagnet": "non-collinear; subsystems: altermagnet, not symmetry-compensated, altermagnet",
-"net_moment": 1.172119076794408e-17,
+"net_moment": 1.1721190767944083e-17,
 "ions": [
 [
 "Nd",
@@ -61868,7 +61868,7 @@ null
 "order_class": "enlarged",
 "n_min": 1,
 "altermagnet": "altermagnet",
-"net_moment": 1.0688821081081014e-32,
+"net_moment": 8.643061320542607e-33,
 "ions": [
 [
 "Co",
@@ -62392,7 +62392,7 @@ null
 "order_class": "enlarged",
 "n_min": 1,
 "altermagnet": "non-collinear; subsystems: altermagnet, altermagnet, altermagnet",
-"net_moment": 4.23590955071602e-17,
+"net_moment": 4.2359095507160194e-17,
 "ions": [
 [
 "Cr",
@@ -63823,7 +63823,7 @@ null
 "order_class": "enlarged",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM, conventional AFM, conventional AFM, conventional AFM, conventional AFM, conventional AFM, conventional AFM, conventional AFM, conventional AFM, conventional AFM, conventional AFM",
-"net_moment": 6.480189217548801e-35,
+"net_moment": 8.294642198462465e-34,
 "ions": [
 [
 "Cu",
@@ -63952,7 +63952,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM, conventional AFM, conventional AFM",
-"net_moment": 7.880844732053534e-19,
+"net_moment": 7.880844732053536e-19,
 "ions": [
 [
 "Cu",
@@ -64267,7 +64267,7 @@ null
 "order_class": "enlarged",
 "n_min": 3,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM, conventional AFM",
-"net_moment": 4.6329731794118114e-17,
+"net_moment": 1.2526191030464824e-17,
 "ions": [
 [
 "Tm",
@@ -64467,7 +64467,7 @@ null
 "order_class": "enlarged",
 "n_min": 1,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM, conventional AFM",
-"net_moment": 7.74139567787264e-18,
+"net_moment": 3.87069783893632e-18,
 "ions": [
 [
 "Cu",
@@ -64696,7 +64696,7 @@ null
 "order_class": "enlarged",
 "n_min": 1,
 "altermagnet": "non-collinear; subsystems: not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated",
-"net_moment": 1.6785900091840513e-06,
+"net_moment": 1.6785900091840516e-06,
 "ions": [
 [
 "Co",
@@ -64771,7 +64771,7 @@ null
 "order_class": "type IV",
 "n_min": null,
 "altermagnet": "non-collinear; subsystems: conventional AFM, conventional AFM, conventional AFM, conventional AFM",
-"net_moment": 9.548925911881796e-18,
+"net_moment": 1.1637093787534868e-17,
 "ions": [
 [
 "Ni",
@@ -64796,7 +64796,7 @@ null
 "order_class": "enlarged",
 "n_min": 1,
 "altermagnet": "non-collinear; subsystems: not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated, not symmetry-compensated",
-"net_moment": 3.253066432053098e-17,
+"net_moment": 5.7760854850413805e-18,
 "ions": [
 [
 "Co",
