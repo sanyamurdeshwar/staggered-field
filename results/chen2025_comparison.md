@@ -22,13 +22,9 @@ We find 241 collinear altermagnets; 199 are in their list and 42 are not.
 
 ## Our shortlist
 
-12 shortlisted compounds; with a structure in their list: 0.
+8 shortlisted compounds; with a structure in their list: 0.
 
 - Fe2SiSe4 (0.1168): non-collinear, all 3 subsystems altermagnetic (DAG-type)
-- Fe2RbF6 (0.192): non-collinear, all 2 subsystems altermagnetic (DAG-type)
-- BaCuTe2O6 (0.658): non-collinear, all 6 subsystems altermagnetic (DAG-type)
-- CrHoWO6 (0.715, 0.716): non-collinear, mixed (1 of 5 subsystems altermagnetic)
-- Dy3Ga5O12 (0.740): non-collinear, all 3 subsystems altermagnetic (DAG-type)
 - Er3Ga5O12 (0.741): non-collinear, all 3 subsystems altermagnetic (DAG-type)
 - Ga5Tb3O12 (0.742, 0.746): non-collinear, all 3 subsystems altermagnetic (DAG-type)
 - Al5Ho3O12 (0.743): non-collinear, all 3 subsystems altermagnetic (DAG-type)

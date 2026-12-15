@@ -20,8 +20,9 @@ symmetry-only: it does not estimate λ.
 | The proposal's theorem on real data | Holds for all 1148 collinear compensated MAGNDATA structures: 241 altermagnets (all allowed), 907 conventional (all forbidden). `scripts/check_theorem.py` |
 | Measurement notes (`staggered_field/notes.py`) | Per material: P(H), best and zero field directions, domain-odd magnetization, scaling, confounds. DAG and CoF2 in `results/notes/` |
 | Full MAGNDATA screen (`scripts/screen.py`) | 2535 files → 2360 readable → 1027 allowed → 585 two-domain → 307 compensated, from 239 compounds (121 with a phase of degree 3 or higher). Longlist in `results/screen/longlist.md` |
-| Literature check (`data/literature_check.yaml`, `scripts/shortlist.py`) | Draft, sources not yet spot-checked. All 121 degree-3+ compounds tracked: 12 shortlisted (5 tier 1), 55 already known, 35 set aside, 19 not reviewed yet. Shortlist in `results/shortlist.md` |
+| Literature check (`data/literature_check.yaml`, `scripts/shortlist.py`) | Draft, sources not yet spot-checked. All 121 degree-3+ compounds tracked: 8 shortlisted (5 tier 1), 59 already known, 35 set aside, 19 not reviewed yet. Shortlist in `results/shortlist.md` |
 | Comparison with Chen et al., Nature 2025 (`scripts/compare_chen2025.py`) | Our classification agrees on all 199 of their MAGNDATA altermagnets; we find 42 more collinear ones (40 added to MAGNDATA after their snapshot, 2 slightly canted). Their screen is collinear-only, so none of our shortlist is in it |
+| Comparison with non-collinear studies (`results/noncollinear_literature.md`) | 7 of the 8 shortlisted compounds are listed as spin-split in spin-group tables (Xiao et al. 2024, Luo et al. 2026) but never called altermagnets; BaCuTe2O6, RbFe2F6 and HoCrWO6 are called altermagnets elsewhere and DGG had an induced-staggered-field study in 1980, so those four are now known. No paper screens a database for the field coupling |
 | Incommensurate structures (173 files) | Not supported yet |
 
 ## Quick start
@@ -87,7 +88,7 @@ tests/                   pytest suite (GitHub Actions runs everything that needs
 ## Roadmap
 
 1. ~~Full screen of MAGNDATA~~ (done: `results/screen/`)
-2. Literature check: first pass done (`results/shortlist.md`). Next: spot-check the shortlist's sources; review the 19 compounds not yet checked (the `priority: next` ones first)
+2. Literature check: first pass done (`results/shortlist.md`), including the non-collinear spin-group studies and the 1970s staggered-field papers (`results/noncollinear_literature.md`). Next: spot-check the shortlist's sources; review the 19 compounds not yet checked (the `priority: next` ones first)
 3. Structures for FeF2, DyPO4 and TbScO3 (not in MAGNDATA)
 4. Lab field directions from UCSC into `data/notes_config.yaml`; confirm the scaling predictions with Sergey
 5. Verify database entries against their papers (draft -> verified)

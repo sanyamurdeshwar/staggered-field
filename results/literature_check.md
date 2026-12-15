@@ -2,33 +2,30 @@
 
 Generated from data/literature_check.yaml by scripts/shortlist.py. Grouped by decision.
 
-## Shortlisted (12)
+## Shortlisted (8)
 
 | Compound | MAGNDATA | T_N (K) | Degree | Altermagnet type | Prior AM label | Reason |
 |---|---|---|---|---|---|---|
-| Al5Ho3O12 | 0.743 | 0.85 | 3 | non-collinear, all 3 subsystems altermagnetic (DAG-type) | none found | AFA garnet like DAG; Ising-type Al garnet; single crystals studied; T_N about 0.85-0.95 K needs a 3He stage. |
-| Al5Tb3O12 | 0.744 | 1.35 | 3 | non-collinear, all 3 subsystems altermagnetic (DAG-type) | none found | Same AFA order as DAG at T_N 1.35 K; Al garnets have stronger Ising anisotropy; no altermagnet label found. |
-| BaCuTe2O6 | 0.658 | 6.3 | 3 | non-collinear, all 6 subsystems altermagnetic (DAG-type) | none found | Every subsystem altermagnetic (DAG-type), T_N 6.3 K, large single crystals; no altermagnet label found; S = 1/2 Heisenberg, not Ising. |
-| CrHoWO6 | 0.715, 0.716 | 24.5 | 3 | non-collinear, mixed (1 of 5 subsystems altermagnetic) | none found | Mixed (one altermagnetic subsystem); T_N 24.5 K; no altermagnet label found; powder only, Ho anisotropy not established. |
-| Dy3Ga5O12 | 0.740 | 0.37 | 3 | non-collinear, all 3 subsystems altermagnetic (DAG-type) | none found | DAG-type order but quasi-planar (not Ising) anisotropy; no altermagnet label found; T_N 0.37 K. |
-| Er2O3 | 0.941 | 3.4 | 3 | non-collinear, mixed (3 of 7 subsystems altermagnetic) | none found | Highest T_N of the pure rare-earth candidates (3.4 K, above DAG); single crystals; field effects seen but never detailed; no altermagnet label found. |
-| Er3Ga5O12 | 0.741 | 0.8 | 3 | non-collinear, all 3 subsystems altermagnetic (DAG-type) | none found | DAG-like six-sublattice Ising garnet; Ising along local [100]; no altermagnet label found; T_N 0.8 K needs a 3He stage. |
-| ErLaO3 | 0.949, 0.950 | 2.4 | 3 | non-collinear, mixed (3 of 7 subsystems altermagnetic) | none found | Four Ising Er sublattices, T_N 2.4 K (4He range); T_N shift depends on field direction; no altermagnet label found. |
-| Fe2RbF6 | 0.192 | 16 | 3 | non-collinear, all 2 subsystems altermagnetic (DAG-type) | none found | Every subsystem altermagnetic (DAG-type), T_N 16 K, small single crystals; no altermagnet label found; Fe anisotropy unclear. |
-| Fe2SiSe4 | 0.1168 | 110 | 3 | non-collinear, all 3 subsystems altermagnetic (DAG-type) | none found | Every subsystem altermagnetic (DAG-type) in the 50-110 K phase; single crystals with axis-resolved magnetization; no altermagnet label found. |
-| Ga5Ho3O12 | 0.745 | 0.15 | 3 | non-collinear, all 3 subsystems altermagnetic (DAG-type) | none found | Ising garnet with AFA order; no altermagnet label found; T_N 0.15-0.19 K needs a dilution fridge. |
-| Ga5Tb3O12 | 0.742, 0.746 | 0.24-0.25 | 3 | non-collinear, all 3 subsystems altermagnetic (DAG-type) | none found | AFA garnet with strong easy-axis anisotropy; no altermagnet label found; T_N 0.25 K needs a dilution fridge. |
+| Al5Ho3O12 | 0.743 | 0.85 | 3 | non-collinear, all 3 subsystems altermagnetic (DAG-type) | catalogued | AFA garnet like DAG; Ising-type Al garnet; single crystals studied; catalogued as spin-split, never called an altermagnet; T_N about 0.85-0.95 K needs a 3He stage. |
+| Al5Tb3O12 | 0.744 | 1.35 | 3 | non-collinear, all 3 subsystems altermagnetic (DAG-type) | catalogued | Same AFA order as DAG at T_N 1.35 K; Al garnets have stronger Ising anisotropy; catalogued as spin-split (Xiao 2024, Luo 2026), never called an altermagnet; no field-selection work found. |
+| Er2O3 | 0.941 | 3.4 | 3 | non-collinear, mixed (3 of 7 subsystems altermagnetic) | catalogued | Highest T_N of the pure rare-earth candidates (3.4 K, above DAG); single crystals; field effects seen but never detailed; catalogued as spin-split, never called an altermagnet. |
+| Er3Ga5O12 | 0.741 | 0.8 | 3 | non-collinear, all 3 subsystems altermagnetic (DAG-type) | catalogued | DAG-like six-sublattice Ising garnet (local [100]); spin-split in Xiao 2024 tables but never called an altermagnet; no field-selection work found; T_N 0.8 K needs a 3He stage. |
+| ErLaO3 | 0.949, 0.950 | 2.4 | 3 | non-collinear, mixed (3 of 7 subsystems altermagnetic) | catalogued | Four Ising Er sublattices, T_N 2.4 K (4He range); T_N shift depends on field direction; catalogued as spin-split, never called an altermagnet. |
+| Fe2SiSe4 | 0.1168 | 110 | 3 | non-collinear, all 3 subsystems altermagnetic (DAG-type) | none found | Every subsystem altermagnetic (DAG-type) in the 50-110 K phase; single crystals with axis-resolved magnetization; in none of the spin-group catalogues; no altermagnet label found. |
+| Ga5Ho3O12 | 0.745 | 0.15 | 3 | non-collinear, all 3 subsystems altermagnetic (DAG-type) | catalogued | Ising garnet with AFA order; catalogued as spin-split, never called an altermagnet; T_N 0.15-0.19 K needs a dilution fridge. |
+| Ga5Tb3O12 | 0.742, 0.746 | 0.24-0.25 | 3 | non-collinear, all 3 subsystems altermagnetic (DAG-type) | catalogued | AFA garnet with strong easy-axis anisotropy; catalogued as spin-split, never called an altermagnet; T_N 0.25 K needs a dilution fridge. |
 
-## Already known (55)
+## Already known (59)
 
 | Compound | MAGNDATA | T_N (K) | Degree | Altermagnet type | Prior AM label | Reason |
 |---|---|---|---|---|---|---|
 | Al3Pt6Tb | 0.1176 | 3.5 | 3 | collinear altermagnet | studied | The MAGNDATA source paper itself calls TbPt6Al3 a g-wave altermagnet. |
-| Al5Dy3O12 | 0.127 | 2.49 | 3 | non-collinear, all 3 subsystems altermagnetic (DAG-type) | none found | Reference material: Ising, induced staggered field observed in 1974; already measured at UCSC. |
+| Al5Dy3O12 | 0.127 | 2.49 | 3 | non-collinear, all 3 subsystems altermagnetic (DAG-type) | catalogued | Reference material: Ising, induced staggered field observed in 1974; already measured at UCSC. |
 | Al8CaFe4 | 0.236 | 180 | 3 | non-collinear, no altermagnetic subsystem | named | Ca(Al2Fe)4 is a top candidate in the full-MAGNDATA altermagnet screen. |
 | Ba2MnSi2O7 | 0.229 | 2.95 | 5 | collinear altermagnet | named | Degree-5 example already in Huang et al. Table IV. |
 | Ba3NiRu2O9 | 0.748 | 95 | 3 | collinear altermagnet | named | Band structure shown in 'Altermagnetism in 6H perovskites'. |
 | Ba5Co5O13Cl | 0.118 | 110 | 3 | collinear altermagnet | named | Listed as an altermagnet in the Chen et al. (Nature 2025) catalogue; not otherwise reviewed. |
+| BaCuTe2O6 | 0.658 | 6.3 | 3 | non-collinear, all 6 subsystems altermagnetic (DAG-type) | named | Named a chiral noncollinear altermagnet candidate (Hu et al. 2025) and labeled AM in a forced-collinear screen (Sufyan 2026); S = 1/2 Heisenberg. |
 | Ca2RuO4 | 0.398 | 110 | 3 | non-collinear, all 2 subsystems altermagnetic (DAG-type) | studied | Studied altermagnet candidate (reviews and theory). |
 | Cd2Os2O7 | 0.2, 0.916 | 225-227 | 3 | non-collinear, no altermagnetic subsystem | named | AIAO 5d pyrochlore already in Huang et al. Table IV. |
 | CeFeO3 | 0.758, 0.759 | 220 | 3 | collinear altermagnet | named | Listed as an altermagnet in the Chen et al. (Nature 2025) catalogue; not otherwise reviewed. |
@@ -40,6 +37,7 @@ Generated from data/literature_check.yaml by scripts/shortlist.py. Grouped by de
 | CoNb4Se8 | 0.1112 | 168 | 3 | collinear altermagnet | studied | Studied altermagnet (Nature Communications 2025). |
 | CoNdO3 | 0.784 | 1.2 | 3 | collinear altermagnet | named | Listed as an altermagnet in the Chen et al. (Nature 2025) catalogue; no dedicated study found. |
 | CoTa4Se8 | 0.1036 | 173 | 3 | collinear altermagnet | studied | Studied altermagnet (ARPES, Nature Communications 2026). |
+| CrHoWO6 | 0.715, 0.716 | 24.5 | 3 | non-collinear, mixed (1 of 5 subsystems altermagnetic) | named | Labeled an altermagnet in a forced-collinear screen (Sufyan 2026) and an even-parity magnet (Luo 2026); T_N 24.5 K; powder only. |
 | CrInO3 | 0.308 | 93 | 3 | collinear altermagnet | named | Named in altermagnet catalogues; metastable high-pressure phase, powder only. |
 | CrLaO3 | 0.323, 0.416 | 290-380 | 3 | collinear altermagnet | named | Listed as an altermagnet in the Chen et al. (Nature 2025) catalogue; not otherwise reviewed. |
 | CrNb4S8 | 0.708 | ? | 3 | collinear altermagnet | named | Intercalated TMD family studied as altermagnets. |
@@ -52,11 +50,13 @@ Generated from data/literature_check.yaml by scripts/shortlist.py. Grouped by de
 | CuFePO5 | 0.260 | 195 | 3 | collinear altermagnet | named | Listed as an altermagnet in the Chen et al. (Nature 2025) catalogue; not otherwise reviewed. |
 | CuFeS2 | 0.802 | 823 | 5 | collinear altermagnet | studied | Studied as an altermagnetic semiconductor. |
 | CuSrTe2O6 | 0.440, 0.530 | 4.5-5.25 | 9 | non-collinear, all 6 subsystems altermagnetic (DAG-type) | named | Degree-9 example already in Huang et al. Table IV. |
+| Dy3Ga5O12 | 0.740 | 0.37 | 3 | non-collinear, all 3 subsystems altermagnetic (DAG-type) | catalogued | Induced staggered field already studied experimentally (Steiner et al. 1980); catalogued as spin-split (Xiao 2024, Luo 2026); quasi-planar, not Ising; T_N 0.37 K. |
 | DyFeO3 | 0.840, 0.841 | 73 | 3 | collinear altermagnet | named | Low-temperature (Gamma1, below the Morin transition) phase already in Huang et al. Table IV; also a top candidate in the full-MAGNDATA altermagnet screen. |
 | Eu2Ir2O7 | 0.862 | 120 | 3 | non-collinear, no altermagnetic subsystem | named | AIAO iridates are discussed as non-collinear counterparts of altermagnets. |
 | Fe2LiF6 | 0.501 | 105 | 3 | collinear altermagnet | named | LiFe2F6 is a top candidate in the full-MAGNDATA altermagnet screen. |
 | Fe2Mo3O8 | 0.331 | 59 | 3 | collinear altermagnet | studied | Studied as a (bi-)altermagnet. |
 | Fe2PO5 | 0.263 | 250 | 3 | collinear altermagnet | named | Listed as an altermagnet in the Chen et al. (Nature 2025) catalogue; not otherwise reviewed. |
+| Fe2RbF6 | 0.192 | 16 | 3 | non-collinear, all 2 subsystems altermagnetic (DAG-type) | named | Labeled an altermagnet in a forced-collinear screen (Sufyan 2026) and an even-parity magnet (Luo 2026); T_N 16 K; Fe anisotropy unclear. |
 | Fe4K2O7 | 0.503 | ? | 3 | collinear altermagnet | named | Listed as an altermagnet in the Chen et al. (Nature 2025) catalogue; not otherwise reviewed. |
 | FeCO3 | 0.116 | 38 | 3 | collinear altermagnet | named | Only theory calls it an altermagnet; strong Ising AFM with T_N 38 K and natural and synthetic crystals: a good control next to CoF2. |
 | FeNb4S8 | 0.1007 | 150 | 3 | collinear altermagnet | named | Intercalated M1/4(Nb,Ta)X2 family is studied as altermagnets; Fe site order makes properties sample-dependent. |

@@ -10,7 +10,10 @@ Rules enforced by validate():
     file's `references` section);
   - a "none_found" claim lists what was checked (search queries or documents);
   - a shortlisted compound has no prior altermagnet label, no prior field-selection
-    proposal, and measured bulk magnetic data.
+    proposal, and measured bulk magnetic data. Being "catalogued" (listed in a
+    spin-group table as spin-split / even-parity, without being called an
+    altermagnet or studied on its own) does not block the shortlist, but the
+    shortlist reports it.
 """
 from __future__ import annotations
 
@@ -26,7 +29,7 @@ SCREEN = ROOT / "results" / "screen" / "screen.json"
 
 DECISIONS = ["shortlist", "known", "not_shortlisted", "not_reviewed"]
 VOCAB = {
-    "prior_altermagnet": ["studied", "named", "family", "none_found", "not_checked"],
+    "prior_altermagnet": ["studied", "named", "catalogued", "family", "none_found", "not_checked"],
     "prior_field_selection": ["observed", "proposed", "none_found", "not_checked"],
     "ising": ["yes", "partial", "no", "unknown", "not_checked"],
     "samples": ["single_crystals", "powder_only", "unknown", "not_checked"],
@@ -34,6 +37,8 @@ VOCAB = {
     "structure": ["confirmed", "single_study", "disputed", "unknown", "not_checked"],
 }
 NEEDS_NO_SOURCE = {"none_found", "not_checked", "unknown"}
+# prior_altermagnet statuses a shortlisted compound may have
+SHORTLIST_PRIOR_AM = ("none_found", "family", "catalogued")
 ENTRY_KEYS = {"formula", "name", "decision", "tier", "priority", "reason", "checks"}
 CHECK_KEYS = {"status", "note", "sources", "checked"}
 
@@ -103,7 +108,7 @@ def validate(doc: dict) -> list[str]:
             if st == "none_found" and not c.get("checked"):
                 errs.append(f"{where}/{name}: 'none_found' must list what was checked")
         if d == "shortlist":
-            if check(e, "prior_altermagnet")["status"] not in ("none_found", "family"):
+            if check(e, "prior_altermagnet")["status"] not in SHORTLIST_PRIOR_AM:
                 errs.append(f"{where}: shortlisted but already labeled an altermagnet")
             if check(e, "prior_field_selection")["status"] in ("observed", "proposed"):
                 errs.append(f"{where}: shortlisted but field selection already proposed/observed")

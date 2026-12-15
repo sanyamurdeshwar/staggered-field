@@ -17,7 +17,10 @@
 #   not_reviewed     not checked yet (priority: next = review in the next batch)
 #
 # check statuses:
-#   prior_altermagnet      studied (dedicated papers) | named (in a list, catalogue or theory paper)
+#   prior_altermagnet      studied (dedicated papers) | named (called an altermagnet in a list,
+#                          catalogue or theory paper) | catalogued (listed in a spin-group table as
+#                          spin-split / even-parity, but not called an altermagnet nor studied on
+#                          its own; allowed on the shortlist, and reported there)
 #                          | family (the family is discussed, not this compound) | none_found | not_checked
 #   prior_field_selection  observed | proposed | none_found | not_checked
 #   ising                  yes | partial | no | unknown | not_checked
@@ -31,10 +34,18 @@
 # 2026-12-14: every compound with a structure in the Chen et al. (Nature 2025) catalogue of
 # collinear altermagnets (data/external/chen2025_altermagnets.csv) is marked prior_altermagnet
 # "named"; tests/test_literature.py keeps it that way. This moved NdCoO3 off the shortlist.
+#
+# 2026-12-15: the shortlist (and DAG) was checked against the non-collinear spin-group
+# catalogues (xiao2024 Tables S698-S700, luo2026 Table III, sufyan2026_pub, hu2025) and the
+# 1970s induced-staggered-field literature (alben1975 and the 35 works citing it). Result:
+# BaCuTe2O6, RbFe2F6 and HoCrWO6 are called altermagnets elsewhere (moved to known); DGG
+# already had an experimental induced-staggered-field study (steiner1980; moved to known);
+# seven others are "catalogued". The comparison is written up in
+# results/noncollinear_literature.md.
 
 version: 0.1
 status: draft
-checked_on: "2026-12-14"
+checked_on: "2026-12-15"
 
 references:
   huang2026:
@@ -68,6 +79,33 @@ references:
   h6_perovskites:
     title: Altermagnetism in 6H perovskites
     url: https://arxiv.org/pdf/2507.23232
+  xiao2024:
+    title: Xiao, Zhao, Li, Shindou and Song, Spin Space Groups - Full Classification and Applications, PRX 14, 031037 (2024); Supplementary Tables S698-S700 list MAGNDATA materials with non-zero spin texture (arXiv 2307.10364v3)
+    url: https://doi.org/10.1103/PhysRevX.14.031037
+  luo2026:
+    title: Luo, Hu, Hu and Law, Spin group symmetry criteria for unconventional magnetism, Newton (2026) 100735; Table III lists coplanar (type-II) and non-coplanar (type-III) even-parity-magnet candidates (arXiv 2603.07643v2)
+    url: https://doi.org/10.1016/j.newton.2026.100735
+  hu2025:
+    title: Hu, Janson, Felser, McClarty, van den Brink and Vergniory, Spin Hall and Edelstein effects in chiral non-collinear altermagnets, Nat. Commun. 16, 8529 (2025); lists further chiral noncollinear altermagnet candidates (arXiv 2410.17993v2)
+    url: https://doi.org/10.1038/s41467-025-64271-8
+  sufyan2026_pub:
+    title: Sufyan et al., High-throughput quantification of altermagnetic band splitting, Phys. Rev. Materials 10, 044407 (2026); non-collinear MAGNDATA entries are screened after forcing the moments collinear, and the hits are labeled AM
+    url: https://doi.org/10.1103/mmdm-hrj4
+  alben1975:
+    title: Alben, Blume, Corliss and Hastings, Induced staggered magnetic fields in antiferromagnets, PRB 11, 295 (1975); general symmetry rules for a uniform field coupling to the antiferromagnetic order parameter
+    url: https://doi.org/10.1103/PhysRevB.11.295
+  blume1974:
+    title: Blume, Corliss, Hastings and Schiller, Observation of an antiferromagnet in an induced staggered magnetic field - dysprosium aluminum garnet near the tricritical point, PRL 32, 544 (1974)
+    url: https://doi.org/10.1103/PhysRevLett.32.544
+  mukamel1977:
+    title: Mukamel and Blume, Induced staggered magnetic fields in dysprosium aluminum garnet, PRB 15, 4516 (1977)
+    url: https://doi.org/10.1103/PhysRevB.15.4516
+  steiner1980:
+    title: Steiner, Corliss, Hastings, Blume, Giordano and Wolf, Experimental study of induced staggered magnetic fields in dysprosium gallium garnet (DDG), J. Magn. Magn. Mater. 15-18, 451 (1980)
+    url: https://doi.org/10.1016/0304-8853(80)91126-9
+  chen_gegenwart2026:
+    title: Chen and Gegenwart, Switchable chiral antiferromagnetism through nonlinear magnetic susceptibility (arXiv preprint 2608.28546); leaves a spin-group screen for field-switchable antiferromagnets to future work
+    url: https://arxiv.org/abs/2608.28546
 
 entries:
 
@@ -75,17 +113,27 @@ entries:
   name: erbium gallium garnet (ErGG)
   decision: shortlist
   tier: 1
-  reason: DAG-like six-sublattice Ising garnet; Ising along local [100]; no altermagnet label found; T_N 0.8 K needs a 3He stage.
+  reason: DAG-like six-sublattice Ising garnet (local [100]); spin-split in Xiao 2024 tables but never called an altermagnet; no field-selection work found; T_N 0.8 K needs a 3He stage.
   checks:
     prior_altermagnet:
-      status: none_found
+      status: catalogued
+      note: MAGNDATA 0.741 is in xiao2024 Table S700 (non-coplanar, non-zero spin texture; spin point group m-3m, T2g); not in luo2026 Table III; neither paper calls it an altermagnet
+      sources:
+      - xiao2024
       checked:
       - 'web: dysprosium aluminum garnet altermagnet'
       - 'web: garnet noncollinear altermagnetism rare-earth gallium garnet spin group'
+      - xiao2024 Tables S698-S700
+      - luo2026 Table III
+      - sufyan2026_pub tables
+      - hu2025 candidate list
+      - magnon_catalog (collinear only)
     prior_field_selection:
       status: none_found
       checked:
       - huang2026 Table IV
+      - alben1975 and the 35 works citing it (OpenAlex, 2026-12-15)
+      - chen_gegenwart2026
     ising:
       status: 'yes'
       note: Er3+ ground doublet with strong Ising anisotropy along local [100]; six-sublattice Ising AFM
@@ -112,17 +160,28 @@ entries:
   name: terbium aluminum garnet (TbAG)
   decision: shortlist
   tier: 1
-  reason: Same AFA order as DAG at T_N 1.35 K; Al garnets have stronger Ising anisotropy; no altermagnet label found.
+  reason: Same AFA order as DAG at T_N 1.35 K; Al garnets have stronger Ising anisotropy; catalogued as spin-split (Xiao 2024, Luo 2026), never called an altermagnet; no field-selection work found.
   checks:
     prior_altermagnet:
-      status: none_found
+      status: catalogued
+      note: MAGNDATA 0.744 is in xiao2024 Table S700 (non-coplanar, non-zero spin texture; spin point group m-3m, T2g); listed by luo2026 Table III as a non-coplanar even-parity magnet; neither paper calls it an altermagnet
+      sources:
+      - xiao2024
+      - luo2026
       checked:
       - 'web: dysprosium aluminum garnet altermagnet'
       - 'web: garnet noncollinear altermagnetism rare-earth gallium garnet spin group'
+      - xiao2024 Tables S698-S700
+      - luo2026 Table III
+      - sufyan2026_pub tables
+      - hu2025 candidate list
+      - magnon_catalog (collinear only)
     prior_field_selection:
       status: none_found
       checked:
       - huang2026 Table IV
+      - alben1975 and the 35 works citing it (OpenAlex, 2026-12-15)
+      - chen_gegenwart2026
     ising:
       status: 'yes'
       note: higher T_N of Ln3Al5O12 (Ln = Tb, Dy, Ho) attributed to stronger Ising anisotropy
@@ -145,17 +204,28 @@ entries:
   name: holmium aluminum garnet (HoAG)
   decision: shortlist
   tier: 1
-  reason: AFA garnet like DAG; Ising-type Al garnet; single crystals studied; T_N about 0.85-0.95 K needs a 3He stage.
+  reason: AFA garnet like DAG; Ising-type Al garnet; single crystals studied; catalogued as spin-split, never called an altermagnet; T_N about 0.85-0.95 K needs a 3He stage.
   checks:
     prior_altermagnet:
-      status: none_found
+      status: catalogued
+      note: MAGNDATA 0.743 is in xiao2024 Table S700 (non-coplanar, non-zero spin texture; spin point group m-3m, T2g); listed by luo2026 Table III as a non-coplanar even-parity magnet; neither paper calls it an altermagnet
+      sources:
+      - xiao2024
+      - luo2026
       checked:
       - 'web: dysprosium aluminum garnet altermagnet'
       - 'web: garnet noncollinear altermagnetism rare-earth gallium garnet spin group'
+      - xiao2024 Tables S698-S700
+      - luo2026 Table III
+      - sufyan2026_pub tables
+      - hu2025 candidate list
+      - magnon_catalog (collinear only)
     prior_field_selection:
       status: none_found
       checked:
       - huang2026 Table IV
+      - alben1975 and the 35 works citing it (OpenAlex, 2026-12-15)
+      - chen_gegenwart2026
     ising:
       status: 'yes'
       note: stronger Ising anisotropy in Ln3Al5O12 (Ln = Tb, Dy, Ho)
@@ -181,16 +251,27 @@ entries:
   name: erbium sesquioxide (bixbyite)
   decision: shortlist
   tier: 1
-  reason: Highest T_N of the pure rare-earth candidates (3.4 K, above DAG); single crystals; field effects seen but never detailed; no altermagnet label found.
+  reason: Highest T_N of the pure rare-earth candidates (3.4 K, above DAG); single crystals; field effects seen but never detailed; catalogued as spin-split, never called an altermagnet.
   checks:
     prior_altermagnet:
-      status: none_found
+      status: catalogued
+      note: MAGNDATA 0.941 is in xiao2024 Table S700 (non-coplanar, non-zero spin texture; spin point group m-3, Tg); listed by luo2026 Table III as a non-coplanar even-parity magnet; neither paper calls it an altermagnet
+      sources:
+      - xiao2024
+      - luo2026
       checked:
       - 'web: Er2O3 altermagnet OR altermagnetic bixbyite'
+      - xiao2024 Tables S698-S700
+      - luo2026 Table III
+      - sufyan2026_pub tables
+      - hu2025 candidate list
+      - magnon_catalog (collinear only)
     prior_field_selection:
       status: none_found
       checked:
       - huang2026 Table IV
+      - alben1975 and the 35 works citing it (OpenAlex, 2026-12-15)
+      - chen_gegenwart2026
     ising:
       status: partial
       note: C3i-site moments lie along the local <111> axis; anisotropy of the 24 C2 sites not established in the sources found
@@ -219,16 +300,27 @@ entries:
   name: LaErO3 (ordered perovskite)
   decision: shortlist
   tier: 1
-  reason: Four Ising Er sublattices, T_N 2.4 K (4He range); T_N shift depends on field direction; no altermagnet label found.
+  reason: Four Ising Er sublattices, T_N 2.4 K (4He range); T_N shift depends on field direction; catalogued as spin-split, never called an altermagnet.
   checks:
     prior_altermagnet:
-      status: none_found
+      status: catalogued
+      note: MAGNDATA 0.950 (0.949 is not listed) is in xiao2024 Table S700 (non-coplanar, non-zero spin texture; spin point group mmm); listed by luo2026 Table III as a non-coplanar even-parity magnet; neither paper calls it an altermagnet
+      sources:
+      - xiao2024
+      - luo2026
       checked:
       - 'web: LaErO3 altermagnet'
+      - xiao2024 Tables S698-S700
+      - luo2026 Table III
+      - sufyan2026_pub tables
+      - hu2025 candidate list
+      - magnon_catalog (collinear only)
     prior_field_selection:
       status: none_found
       checked:
       - huang2026 Table IV
+      - alben1975 and the 35 works citing it (OpenAlex, 2026-12-15)
+      - chen_gegenwart2026
     ising:
       status: 'yes'
       note: metamagnetism with four Ising lattices seen by neutron diffraction at 1.3 K
@@ -291,17 +383,28 @@ entries:
   name: terbium gallium garnet (TGG)
   decision: shortlist
   tier: 2
-  reason: AFA garnet with strong easy-axis anisotropy; no altermagnet label found; T_N 0.25 K needs a dilution fridge.
+  reason: AFA garnet with strong easy-axis anisotropy; catalogued as spin-split, never called an altermagnet; T_N 0.25 K needs a dilution fridge.
   checks:
     prior_altermagnet:
-      status: none_found
+      status: catalogued
+      note: MAGNDATA 0.746 (0.742 is not listed) is in xiao2024 Table S700 (non-coplanar, non-zero spin texture; spin point group m-3m, T2g); listed by luo2026 Table III as a non-coplanar even-parity magnet; neither paper calls it an altermagnet
+      sources:
+      - xiao2024
+      - luo2026
       checked:
       - 'web: dysprosium aluminum garnet altermagnet'
       - 'web: garnet noncollinear altermagnetism rare-earth gallium garnet spin group'
+      - xiao2024 Tables S698-S700
+      - luo2026 Table III
+      - sufyan2026_pub tables
+      - hu2025 candidate list
+      - magnon_catalog (collinear only)
     prior_field_selection:
       status: none_found
       checked:
       - huang2026 Table IV
+      - alben1975 and the 35 works citing it (OpenAlex, 2026-12-15)
+      - chen_gegenwart2026
     ising:
       status: 'yes'
       note: strong easy-axis anisotropy along a local two-fold axis (quasidoublet ground state)
@@ -328,17 +431,28 @@ entries:
   name: holmium gallium garnet (HoGG)
   decision: shortlist
   tier: 2
-  reason: Ising garnet with AFA order; no altermagnet label found; T_N 0.15-0.19 K needs a dilution fridge.
+  reason: Ising garnet with AFA order; catalogued as spin-split, never called an altermagnet; T_N 0.15-0.19 K needs a dilution fridge.
   checks:
     prior_altermagnet:
-      status: none_found
+      status: catalogued
+      note: MAGNDATA 0.745 is in xiao2024 Table S700 (non-coplanar, non-zero spin texture; spin point group m-3m, T2g); listed by luo2026 Table III as a non-coplanar even-parity magnet; neither paper calls it an altermagnet
+      sources:
+      - xiao2024
+      - luo2026
       checked:
       - 'web: dysprosium aluminum garnet altermagnet'
       - 'web: garnet noncollinear altermagnetism rare-earth gallium garnet spin group'
+      - xiao2024 Tables S698-S700
+      - luo2026 Table III
+      - sufyan2026_pub tables
+      - hu2025 candidate list
+      - magnon_catalog (collinear only)
     prior_field_selection:
       status: none_found
       checked:
       - huang2026 Table IV
+      - alben1975 and the 35 works citing it (OpenAlex, 2026-12-15)
+      - chen_gegenwart2026
     ising:
       status: 'yes'
       note: isothermal magnetization typical of Ising Ho3+ spins
@@ -359,19 +473,28 @@ entries:
 
 - formula: Dy3Ga5O12
   name: dysprosium gallium garnet (DGG)
-  decision: shortlist
-  tier: 2
-  reason: DAG-type order but quasi-planar (not Ising) anisotropy; no altermagnet label found; T_N 0.37 K.
+  decision: known
+  reason: Induced staggered field already studied experimentally (Steiner et al. 1980); catalogued as spin-split (Xiao 2024, Luo 2026); quasi-planar, not Ising; T_N 0.37 K.
   checks:
     prior_altermagnet:
-      status: none_found
+      status: catalogued
+      note: MAGNDATA 0.740 is in xiao2024 Table S700 (non-coplanar, non-zero spin texture; spin point group m-3m, T2g); listed by luo2026 Table III as a non-coplanar even-parity magnet; neither paper calls it an altermagnet
+      sources:
+      - xiao2024
+      - luo2026
       checked:
       - 'web: dysprosium aluminum garnet altermagnet'
       - 'web: garnet noncollinear altermagnetism rare-earth gallium garnet spin group'
+      - xiao2024 Tables S698-S700
+      - luo2026 Table III
+      - sufyan2026_pub tables
+      - hu2025 candidate list
+      - magnon_catalog (collinear only)
     prior_field_selection:
-      status: none_found
-      checked:
-      - huang2026 Table IV
+      status: proposed
+      note: Steiner, Corliss, Hastings, Blume, Giordano and Wolf report an experimental study of induced staggered fields in DGG (JMMM 1980); only the title and reference list were seen, so whether the field was observed is unconfirmed
+      sources:
+      - steiner1980
     ising:
       status: 'no'
       note: crystal-field studies suggest quasi-planar anisotropy, unlike DAG
@@ -395,14 +518,23 @@ entries:
 
 - formula: Fe2RbF6
   name: RbFe2+Fe3+F6 (charge-ordered pyrochlore-related fluoride)
-  decision: shortlist
-  tier: 2
-  reason: Every subsystem altermagnetic (DAG-type), T_N 16 K, small single crystals; no altermagnet label found; Fe anisotropy unclear.
+  decision: known
+  reason: Labeled an altermagnet in a forced-collinear screen (Sufyan 2026) and an even-parity magnet (Luo 2026); T_N 16 K; Fe anisotropy unclear.
   checks:
     prior_altermagnet:
-      status: none_found
+      status: named
+      note: sufyan2026_pub labels MAGNDATA 0.192 an AM after forcing the moments collinear; luo2026 Table III lists RbFe2F6 as a coplanar (type-II) even-parity magnet; xiao2024 Table S699 (spin point group mmm, B3g+B2g)
+      sources:
+      - sufyan2026_pub
+      - luo2026
+      - xiao2024
       checked:
       - 'web: RbFe2F6 altermagnet'
+      - xiao2024 Tables S698-S700
+      - luo2026 Table III
+      - sufyan2026_pub tables
+      - hu2025 candidate list
+      - magnon_catalog (collinear only)
     prior_field_selection:
       status: none_found
       checked:
@@ -433,16 +565,23 @@ entries:
   name: olivine-type selenide with a sawtooth Fe lattice
   decision: shortlist
   tier: 2
-  reason: Every subsystem altermagnetic (DAG-type) in the 50-110 K phase; single crystals with axis-resolved magnetization; no altermagnet label found.
+  reason: Every subsystem altermagnetic (DAG-type) in the 50-110 K phase; single crystals with axis-resolved magnetization; in none of the spin-group catalogues; no altermagnet label found.
   checks:
     prior_altermagnet:
       status: none_found
       checked:
       - 'web: Fe2SiSe4 altermagnet'
+      - xiao2024 Tables S698-S700 (MAGNDATA 0.1168 is newer than their snapshot)
+      - luo2026 Table III
+      - sufyan2026_pub tables
+      - hu2025 candidate list
+      - 'web: Fe2SiSe4 altermagnet OR spin splitting OR noncollinear'
     prior_field_selection:
       status: none_found
       checked:
       - huang2026 Table IV
+      - alben1975 and the 35 works citing it (OpenAlex, 2026-12-15)
+      - chen_gegenwart2026
     ising:
       status: unknown
       note: low-T transition attributed to spin-orbit manifold on Fe sites
@@ -465,14 +604,23 @@ entries:
 
 - formula: BaCuTe2O6
   name: BaCuTe2O6 (quantum magnet)
-  decision: shortlist
-  tier: 2
-  reason: Every subsystem altermagnetic (DAG-type), T_N 6.3 K, large single crystals; no altermagnet label found; S = 1/2 Heisenberg, not Ising.
+  decision: known
+  reason: Named a chiral noncollinear altermagnet candidate (Hu et al. 2025) and labeled AM in a forced-collinear screen (Sufyan 2026); S = 1/2 Heisenberg.
   checks:
     prior_altermagnet:
-      status: none_found
+      status: named
+      note: hu2025 lists BaCuTe2O6 among further chiral noncollinear altermagnet candidates; sufyan2026_pub labels MAGNDATA 0.658 AM after forcing the moments collinear; xiao2024 Table S700 (spin point group -43m, T2)
+      sources:
+      - hu2025
+      - sufyan2026_pub
+      - xiao2024
       checked:
       - 'web: SrCuTe2O6 OR BaCuTe2O6 magnetic order neutron altermagnet'
+      - xiao2024 Tables S698-S700
+      - luo2026 Table III
+      - sufyan2026_pub tables
+      - hu2025 candidate list
+      - magnon_catalog (collinear only)
     prior_field_selection:
       status: none_found
       checked:
@@ -501,14 +649,23 @@ entries:
 
 - formula: CrHoWO6
   name: HoCrWO6 (polar oxide)
-  decision: shortlist
-  tier: 2
-  reason: Mixed (one altermagnetic subsystem); T_N 24.5 K; no altermagnet label found; powder only, Ho anisotropy not established.
+  decision: known
+  reason: Labeled an altermagnet in a forced-collinear screen (Sufyan 2026) and an even-parity magnet (Luo 2026); T_N 24.5 K; powder only.
   checks:
     prior_altermagnet:
-      status: none_found
+      status: named
+      note: sufyan2026_pub labels MAGNDATA 0.715 and 0.716 AM after forcing the moments collinear; luo2026 Table III lists HoCrWO6 as a coplanar (type-II) even-parity magnet; xiao2024 lists 0.716 in Table S699 (coplanar) and 0.715 in Table S700 (non-coplanar)
+      sources:
+      - sufyan2026_pub
+      - luo2026
+      - xiao2024
       checked:
       - 'web: HoCrWO6 magnetic structure neutron diffraction polar magnet'
+      - xiao2024 Tables S698-S700
+      - luo2026 Table III
+      - sufyan2026_pub tables
+      - hu2025 candidate list
+      - magnon_catalog (collinear only)
     prior_field_selection:
       status: none_found
       checked:
@@ -537,16 +694,25 @@ entries:
   reason: 'Reference material: Ising, induced staggered field observed in 1974; already measured at UCSC.'
   checks:
     prior_altermagnet:
-      status: none_found
-      note: identified as an altermagnet in our own proposal (unpublished)
+      status: catalogued
+      note: MAGNDATA 0.127 is in xiao2024 Table S700 (non-coplanar, non-zero spin texture; spin point group m-3m, T2g); listed by luo2026 Table III as a non-coplanar even-parity magnet; neither paper calls it an altermagnet; identified as an altermagnet in our own proposal (unpublished)
+      sources:
+      - xiao2024
+      - luo2026
       checked:
       - 'web: dysprosium aluminum garnet altermagnet'
+      - xiao2024 Tables S698-S700
+      - luo2026 Table III
+      - sufyan2026_pub tables
+      - hu2025 candidate list
+      - magnon_catalog (collinear only)
     prior_field_selection:
       status: observed
-      note: external field couples linearly to the staggered magnetization (Blume et al., PRL 32, 544 (1974)); induced staggered fields analysed in PRB 15, 4516 (1977)
+      note: external field couples linearly to the staggered magnetization through a term cubic in the field (blume1974); induced order parameters analysed in mukamel1977; general symmetry rules in alben1975
       sources:
-      - https://ui.adsabs.harvard.edu/abs/1974PhRvL..32..544B/abstract
-      - https://inis.iaea.org/records/02e80-bne74
+      - blume1974
+      - mukamel1977
+      - alben1975
     ising:
       status: 'yes'
       note: Kramers doublet about 100 K below excited states; Ising along local axes

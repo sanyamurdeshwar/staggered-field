@@ -104,22 +104,27 @@ def main() -> int:
           f"{dec['not_shortlisted']} set aside, {dec['not_reviewed']} not reviewed yet "
           "(see literature_check.md).", "",
           "Shortlisted means: our pipeline finds an odd field coupling of degree >= 3 and at least one "
-          "altermagnetic (sub)system; no paper calling the compound an altermagnet was found and it is not "
-          "in the Chen et al. (Nature 2025) catalogue of collinear altermagnets; it is not "
-          "among the materials Huang et al. already propose for field selection; and bulk magnetic data "
-          "exist. Tier 1 = Ising and reachable; tier 2 = one of these is weaker. 'No label found' comes "
-          "from web searches and is not proof: large automated catalogues may still list a compound.", "",
+          "altermagnetic (sub)system; no paper calling the compound an altermagnet was found (web "
+          "searches, the Chen et al. Nature 2025 catalogue of collinear altermagnets, and the "
+          "non-collinear spin-group catalogues of Xiao et al. 2024, Luo et al. 2026, Sufyan et al. 2026 "
+          "and Hu et al. 2025); no field-selection or induced-staggered-field work on it was found "
+          "(Huang et al. 2026 Table IV, Alben et al. 1975 and the works citing it, Chen and Gegenwart "
+          "2026); and bulk magnetic data exist. Tier 1 = Ising and reachable; tier 2 = one of these is "
+          "weaker. 'Catalogued' in the table means the compound is listed as spin-split (even parity) in "
+          "a spin-group table without being called an altermagnet or studied on its own; see "
+          "noncollinear_literature.md for that comparison. 'None found' is not proof.", "",
           "Cryostat column: 4He for T_N >= 2 K, 3He for 0.3-2 K, dilution below 0.3 K "
           "(boundaries to confirm with UCSC).", ""]
     head = ["#", "Compound", "MAGNDATA", "T_N (K)", "Cryostat", "Degree", "P(H)", "Altermagnet type",
-            "Ising", "Samples", "Why"]
+            "Spin-group catalogues", "Ising", "Samples", "Why"]
     for tier in (1, 2):
         part = [e for e in by("shortlist") if e["tier"] == tier]
         md += [f"## Tier {tier} ({len(part)})", "", "| " + " | ".join(head) + " |", "|" + "---|" * len(head)]
         for i, e in enumerate(part, 1):
             md.append("| " + " | ".join([str(i), e["formula"], ", ".join(e["labels"][:3]), fmt_tn(e), e["cryostat"],
                                          str(e["n_min"]), f"`{fmt_poly(e['polynomials'])}`", e["am_type"],
-                                         status(e, "ising"), status(e, "samples"), e["reason"]]) + " |")
+                                         status(e, "prior_altermagnet"), status(e, "ising"),
+                                         status(e, "samples"), e["reason"]]) + " |")
         md.append("")
     md += ["## Already known: useful as benchmarks and controls", "",
            "| Compound | T_N (K) | Degree | Why it is not new |", "|---|---|---|---|"]

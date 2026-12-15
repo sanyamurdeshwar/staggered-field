@@ -159,6 +159,7 @@ def build(out: Path) -> None:
     surv = sum(r["dropped_at"] is None for r in rows)
     n_comp = len({r["formula"] for r in rows if r["dropped_at"] is None})
     huang = sum("huang2026" in (L.check(e, "prior_field_selection").get("sources") or []) for e in joined)
+    catalogued = sum(L.check(e, "prior_altermagnet")["status"] == "catalogued" for e in short)
 
     story = [P("Draft shortlist: new altermagnet candidates with field-selectable order", "title"),
              P(f"Staggered-field project · literature check of the full MAGNDATA screen · checked "
@@ -170,16 +171,21 @@ def build(out: Path) -> None:
           f"{cov['screened']} compounds have a phase where a uniform field couples to the antiferromagnetic "
           "order at cubic or higher order, as in DAG.", "bullet", ) ,
         P(f"<b>{dec['shortlist']} of them are new candidates:</b> measured materials that our symmetry analysis "
-          "classifies as altermagnets (or, like DAG, as made of altermagnetic pieces) and that no paper we "
-          "found calls altermagnets.", "bullet"),
+          "classifies as altermagnets (or, like DAG, as made of altermagnetic pieces), that no paper we "
+          "found calls altermagnets, and for which no field-selection work was found.", "bullet"),
+        P(f"<b>New as field-selection candidates, not as symmetry entries.</b> {catalogued} of the "
+          f"{dec['shortlist']} appear in large spin-group tables as spin-split (even-parity) magnets "
+          "(Xiao et al. 2024; Luo et al. 2026), without being called altermagnets or studied on their own. "
+          "The effect itself dates to DAG (observed 1974; symmetry rules by Alben et al. 1975); a "
+          "database-wide screen for it had not been done.", "bullet"),
         P("<b>Strongest group: DAG's own family</b>, TbAG, HoAG and ErGG: Ising, the same six-sublattice "
-          "order as DAG, all pieces altermagnetic, and the same best field direction, [111].", "bullet"),
-        P(f"{dec['known']} compounds are already known: called altermagnets (including every compound in "
-          f"the Chen et al. 2025 catalogue), or with field selection already proposed ({huang} of them by "
-          "Huang et al.). They can serve as benchmarks and controls.", "bullet"),
-        P("Where the two overlap, our classification agrees with Chen et al. on all 199 of their MAGNDATA "
-          "altermagnets. All shortlisted compounds but one were non-collinear, outside their collinear-only "
-          "screen; the collinear one (NdCoO<sub>3</sub>) is in their catalogue and was removed.", "bullet"),
+          "order as DAG, all pieces altermagnetic, and the same field polynomial, H<sub>x</sub>H<sub>y</sub>"
+          "H<sub>z</sub>.", "bullet"),
+        P(f"{dec['known']} compounds are already known: called altermagnets (every compound in the Chen et "
+          "al. 2025 catalogue, plus BaCuTe<sub>2</sub>O<sub>6</sub>, RbFe<sub>2</sub>F<sub>6</sub> and "
+          "HoCrWO<sub>6</sub> from non-collinear screens), or with field selection already proposed or "
+          f"studied ({huang} of them by Huang et al. 2026; DGG in 1980). They can serve as benchmarks.", "bullet"),
+        P("Our classification agrees with Chen et al. on all 199 of their MAGNDATA altermagnets.", "bullet"),
         P(f"<b>Status: draft.</b> Every claim has a source link, but the sources have not yet been checked by "
           f"hand, and {dec['not_reviewed']} compounds are not reviewed yet.", "bullet"),
     ]
@@ -196,9 +202,12 @@ def build(out: Path) -> None:
         "<b>Symmetry allows it.</b> Our pipeline finds an odd coupling between the antiferromagnetic order "
         "and a uniform field of degree 3 or higher, with exactly two domains, in a compensated magnet.",
         "<b>It is an altermagnet, or contains altermagnetic pieces</b> (see the definitions below).",
-        "<b>It is new.</b> No paper calling it an altermagnet was found; it is not in the catalogue of 203 "
-        "collinear altermagnets of Chen et al. (Nature 640, 349 (2025)); and it is not among the materials "
-        "for which Huang et al. (arXiv:2608.20700, Table IV) already propose field selection.",
+        "<b>It is new.</b> No paper calling it an altermagnet was found (web searches; the 203 collinear "
+        "altermagnets of Chen et al., Nature 640, 349 (2025); the non-collinear spin-group studies of Xiao et "
+        "al. 2024, Luo et al. 2026, Sufyan et al. 2026 and Hu et al. 2025). No field-selection or "
+        "induced-staggered-field work on it was found (Huang et al., arXiv:2608.20700, Table IV; Alben et al. "
+        "1975 and the papers citing it; Chen and Gegenwart, arXiv:2608.28546). Being listed as spin-split in a "
+        "spin-group table ('catalogued') is allowed and is shown for each candidate.",
         "<b>It has been measured.</b> Bulk magnetic data (magnetization, susceptibility or heat capacity) exist.",
     ], 1):
         story.append(P(s, "bullet"))

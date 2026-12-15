@@ -39,7 +39,7 @@ def test_shortlist_rules_hold(doc, rows):
     for e in L.join(doc, rows):
         if e["decision"] != "shortlist":
             continue
-        assert L.check(e, "prior_altermagnet")["status"] in ("none_found", "family"), e["formula"]
+        assert L.check(e, "prior_altermagnet")["status"] in ("none_found", "family", "catalogued"), e["formula"]
         assert L.check(e, "prior_field_selection")["status"] == "none_found", e["formula"]
         assert L.check(e, "measurements")["status"] == "yes", e["formula"]
         assert e["n_min"] >= 3 and "altermagnet" in e["am_type"] and "no altermagnetic" not in e["am_type"]
@@ -51,6 +51,29 @@ def test_huang_table_iv_materials_are_marked_known(doc):
     for f in ["MnF2", "CrSb", "Ba2MnSi2O7", "MnTe2", "Cd2Os2O7", "Ho2Ge2O7", "CuSrTe2O6", "DyFeO3", "KMnF3"]:
         assert entries[f]["decision"] == "known", f
         assert L.check(entries[f], "prior_field_selection")["status"] == "proposed", f
+
+
+def test_shortlist_was_checked_against_the_noncollinear_catalogues(doc):
+    """Every shortlisted compound was looked up in the spin-group tables and the staggered-field papers."""
+    for e in doc["entries"]:
+        if e["decision"] != "shortlist":
+            continue
+        pa, pf = L.check(e, "prior_altermagnet"), L.check(e, "prior_field_selection")
+        checked = " ".join(pa.get("checked", []))
+        assert "xiao2024" in checked and "luo2026" in checked and "hu2025" in checked, e["formula"]
+        assert any(c.startswith("alben1975") for c in pf.get("checked", [])), e["formula"]
+        if pa["status"] == "catalogued":
+            assert "xiao2024" in pa["sources"], e["formula"]
+
+
+def test_compounds_called_altermagnets_in_noncollinear_papers_are_known(doc):
+    entries = {e["formula"]: e for e in doc["entries"]}
+    for f in ["BaCuTe2O6", "Fe2RbF6", "CrHoWO6"]:
+        assert entries[f]["decision"] == "known", f
+        assert L.check(entries[f], "prior_altermagnet")["status"] == "named", f
+    dgg = entries["Dy3Ga5O12"]     # induced staggered field studied by Steiner et al. (1980)
+    assert dgg["decision"] == "known"
+    assert L.check(dgg, "prior_field_selection")["sources"] == ["steiner1980"]
 
 
 def _entry(**kw):
@@ -70,8 +93,17 @@ def test_minimal_valid_entry():
     assert L.validate(_doc(_entry())) == []
 
 
+def test_catalogued_compound_may_be_shortlisted_but_needs_a_source():
+    e = _entry()
+    e["checks"]["prior_altermagnet"].update(status="catalogued", sources=["ref1"])
+    assert L.validate(_doc(e)) == []
+    e["checks"]["prior_altermagnet"]["sources"] = []
+    assert any("needs at least one source" in x for x in L.validate(_doc(e)))
+
+
 @pytest.mark.parametrize("mutate, message", [
     (lambda e: e["checks"]["prior_altermagnet"].update(status="studied", sources=["ref1"]), "already labeled"),
+    (lambda e: e["checks"]["prior_altermagnet"].update(status="named", sources=["ref1"]), "already labeled"),
     (lambda e: e["checks"]["prior_field_selection"].update(status="proposed", sources=["ref1"]), "field selection"),
     (lambda e: e["checks"]["measurements"].update(sources=[]), "needs at least one source"),
     (lambda e: e["checks"]["measurements"].update(sources=["ref2"]), "neither an https URL"),
