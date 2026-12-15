@@ -92,7 +92,8 @@ def main() -> int:
     refs = doc.get("references") or {}
     joined = L.join(doc, rows)
     by = lambda d: sorted([e for e in joined if e["decision"] == d],
-                          key=lambda e: (e.get("tier", 9), -(e["T_N"][0] if e["T_N"] else 0)))
+                          key=lambda e: (e.get("tier", 9), L.type_rank(e["am_type"]),
+                                         -(e["T_N"][0] if e["T_N"] else 0)))
     dec = cov["decisions"]
 
     md = ["# Shortlist: new altermagnet candidates with field-selectable order (draft)", "",
@@ -103,7 +104,8 @@ def main() -> int:
           f"{dec['not_shortlisted']} set aside, {dec['not_reviewed']} not reviewed yet "
           "(see literature_check.md).", "",
           "Shortlisted means: our pipeline finds an odd field coupling of degree >= 3 and at least one "
-          "altermagnetic (sub)system; no paper calling the compound an altermagnet was found; it is not "
+          "altermagnetic (sub)system; no paper calling the compound an altermagnet was found and it is not "
+          "in the Chen et al. (Nature 2025) catalogue of collinear altermagnets; it is not "
           "among the materials Huang et al. already propose for field selection; and bulk magnetic data "
           "exist. Tier 1 = Ising and reachable; tier 2 = one of these is weaker. 'No label found' comes "
           "from web searches and is not proof: large automated catalogues may still list a compound.", "",

@@ -17,6 +17,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
+report = ["reportlab>=4"]
 crosscheck = ["amcheck>=1.0", "spinspg>=0.5"]     # standard altermagnet tools, for cross-checks
 dev = ["pytest>=8", "amcheck>=1.0", "spinspg>=0.5"]
 

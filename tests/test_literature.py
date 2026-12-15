@@ -110,3 +110,30 @@ def test_shortlist_script(tmp_path):
     assert "Er3Ga5O12" in text and "| Al5Dy3O12 |" in text          # a shortlisted and a known entry
     full = (tmp_path / "literature_check.md").read_text()
     assert "## Not reviewed yet" in full
+
+
+# ------------------------------------------------------------------ Chen et al. (Nature 2025) catalogue
+def _chen():
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import compare_chen2025
+    return compare_chen2025
+
+
+def test_chen_list_parsed_completely():
+    chen = _chen().load_chen()
+    ids = [c["magndata_id"] for c in chen if c["magndata_id"]]
+    assert len(chen) == 203 and len(ids) == 199 and len(set(ids)) == 199
+
+
+def test_every_chen_altermagnet_is_a_collinear_altermagnet_for_us(rows):
+    m = _chen()
+    c = m.compare(rows, m.load_chen())
+    assert c["theirs_as_ours"] == {"collinear altermagnet": 199}
+
+
+def test_chen_listed_compounds_are_marked_named_and_not_shortlisted(doc, rows):
+    ids = {c["magndata_id"] for c in _chen().load_chen() if c["magndata_id"]}
+    for e in L.join(doc, rows):
+        if any(l in ids for l in e["labels"]):
+            assert e["decision"] != "shortlist", e["formula"]
+            assert L.check(e, "prior_altermagnet")["status"] in ("named", "studied"), e["formula"]

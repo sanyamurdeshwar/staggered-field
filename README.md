@@ -20,7 +20,8 @@ symmetry-only: it does not estimate λ.
 | The proposal's theorem on real data | Holds for all 1148 collinear compensated MAGNDATA structures: 241 altermagnets (all allowed), 907 conventional (all forbidden). `scripts/check_theorem.py` |
 | Measurement notes (`staggered_field/notes.py`) | Per material: P(H), best and zero field directions, domain-odd magnetization, scaling, confounds. DAG and CoF2 in `results/notes/` |
 | Full MAGNDATA screen (`scripts/screen.py`) | 2535 files → 2360 readable → 1027 allowed → 585 two-domain → 307 compensated, from 239 compounds (121 with a phase of degree 3 or higher). Longlist in `results/screen/longlist.md` |
-| Literature check (`data/literature_check.yaml`, `scripts/shortlist.py`) | Draft, sources not yet spot-checked. All 121 degree-3+ compounds tracked: 13 shortlisted (5 tier 1), 39 already known, 35 set aside, 34 not reviewed yet. Shortlist in `results/shortlist.md` |
+| Literature check (`data/literature_check.yaml`, `scripts/shortlist.py`) | Draft, sources not yet spot-checked. All 121 degree-3+ compounds tracked: 12 shortlisted (5 tier 1), 55 already known, 35 set aside, 19 not reviewed yet. Shortlist in `results/shortlist.md` |
+| Comparison with Chen et al., Nature 2025 (`scripts/compare_chen2025.py`) | Our classification agrees on all 199 of their MAGNDATA altermagnets; we find 42 more collinear ones (40 added to MAGNDATA after their snapshot, 2 slightly canted). Their screen is collinear-only, so none of our shortlist is in it |
 | Incommensurate structures (173 files) | Not supported yet |
 
 ## Quick start
@@ -36,6 +37,8 @@ python scripts/make_notes.py    # measurement notes -> results/notes/ (DAG, CoF2
 python scripts/crosscheck_altermagnet.py  # ours vs amcheck vs spinspg (needs .[crosscheck]; ~30 min)
 python scripts/screen.py --notes          # full screen -> results/screen/ (a few minutes)
 python scripts/shortlist.py               # literature check -> results/shortlist.md
+python scripts/shortlist_pdf.py           # same, as a PDF for sharing (needs .[report])
+python scripts/compare_chen2025.py        # comparison with Chen et al. 2025 -> results/chen2025_comparison.md
 ```
 
 To run on real structures, extract the MAGNDATA archive into `data/mcifs/` (see
@@ -84,7 +87,7 @@ tests/                   pytest suite (GitHub Actions runs everything that needs
 ## Roadmap
 
 1. ~~Full screen of MAGNDATA~~ (done: `results/screen/`)
-2. Literature check: first pass done (`results/shortlist.md`). Next: spot-check the shortlist's sources; review the 34 compounds not yet checked (the `priority: next` ones first)
+2. Literature check: first pass done (`results/shortlist.md`). Next: spot-check the shortlist's sources; review the 19 compounds not yet checked (the `priority: next` ones first)
 3. Structures for FeF2, DyPO4 and TbScO3 (not in MAGNDATA)
 4. Lab field directions from UCSC into `data/notes_config.yaml`; confirm the scaling predictions with Sergey
 5. Verify database entries against their papers (draft -> verified)

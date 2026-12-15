@@ -1,10 +1,10 @@
 # Shortlist: new altermagnet candidates with field-selectable order (draft)
 
-Literature check of the 121 compounds with a degree >= 3 phase in the full MAGNDATA screen (checked 2026-12-12). Status: **draft**; every claim below links its source, and none has been spot-checked by a person yet.
+Literature check of the 121 compounds with a degree >= 3 phase in the full MAGNDATA screen (checked 2026-12-14). Status: **draft**; every claim below links its source, and none has been spot-checked by a person yet.
 
-Decisions: 13 shortlisted, 39 already known, 35 set aside, 34 not reviewed yet (see literature_check.md).
+Decisions: 12 shortlisted, 55 already known, 35 set aside, 19 not reviewed yet (see literature_check.md).
 
-Shortlisted means: our pipeline finds an odd field coupling of degree >= 3 and at least one altermagnetic (sub)system; no paper calling the compound an altermagnet was found; it is not among the materials Huang et al. already propose for field selection; and bulk magnetic data exist. Tier 1 = Ising and reachable; tier 2 = one of these is weaker. 'No label found' comes from web searches and is not proof: large automated catalogues may still list a compound.
+Shortlisted means: our pipeline finds an odd field coupling of degree >= 3 and at least one altermagnetic (sub)system; no paper calling the compound an altermagnet was found and it is not in the Chen et al. (Nature 2025) catalogue of collinear altermagnets; it is not among the materials Huang et al. already propose for field selection; and bulk magnetic data exist. Tier 1 = Ising and reachable; tier 2 = one of these is weaker. 'No label found' comes from web searches and is not proof: large automated catalogues may still list a compound.
 
 Cryostat column: 4He for T_N >= 2 K, 3He for 0.3-2 K, dilution below 0.3 K (boundaries to confirm with UCSC).
 
@@ -12,24 +12,23 @@ Cryostat column: 4He for T_N >= 2 K, 3He for 0.3-2 K, dilution below 0.3 K (boun
 
 | # | Compound | MAGNDATA | T_N (K) | Cryostat | Degree | P(H) | Altermagnet type | Ising | Samples | Why |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Er2O3 | 0.941 | 3.4 | 4He | 3 | `HxHyHz` | non-collinear, mixed (3 of 7 subsystems altermagnetic) | partial | single crystals | Highest T_N of the pure rare-earth candidates (3.4 K, above DAG); single crystals; field effects seen but never detailed; no altermagnet label found. |
-| 2 | ErLaO3 | 0.949, 0.950 | 2.4 | 4He | 3 | `HxHyHz` | non-collinear, mixed (3 of 7 subsystems altermagnetic) | yes | powder only | Four Ising Er sublattices, T_N 2.4 K (4He range); T_N shift depends on field direction; no altermagnet label found. |
-| 3 | Al5Tb3O12 | 0.744 | 1.35 | 3He | 3 | `HxHyHz` | non-collinear, all 3 subsystems altermagnetic (DAG-type) | yes | unknown | Same AFA order as DAG at T_N 1.35 K; Al garnets have stronger Ising anisotropy; no altermagnet label found. |
-| 4 | Al5Ho3O12 | 0.743 | 0.85 | 3He | 3 | `HxHyHz` | non-collinear, all 3 subsystems altermagnetic (DAG-type) | yes | single crystals | AFA garnet like DAG; Ising-type Al garnet; single crystals studied; T_N about 0.85-0.95 K needs a 3He stage. |
-| 5 | Er3Ga5O12 | 0.741 | 0.8 | 3He | 3 | `HxHyHz` | non-collinear, all 3 subsystems altermagnetic (DAG-type) | yes | single crystals | DAG-like six-sublattice Ising garnet; Ising along local [100]; no altermagnet label found; T_N 0.8 K needs a 3He stage. |
+| 1 | Al5Tb3O12 | 0.744 | 1.35 | 3He | 3 | `HxHyHz` | non-collinear, all 3 subsystems altermagnetic (DAG-type) | yes | unknown | Same AFA order as DAG at T_N 1.35 K; Al garnets have stronger Ising anisotropy; no altermagnet label found. |
+| 2 | Al5Ho3O12 | 0.743 | 0.85 | 3He | 3 | `HxHyHz` | non-collinear, all 3 subsystems altermagnetic (DAG-type) | yes | single crystals | AFA garnet like DAG; Ising-type Al garnet; single crystals studied; T_N about 0.85-0.95 K needs a 3He stage. |
+| 3 | Er3Ga5O12 | 0.741 | 0.8 | 3He | 3 | `HxHyHz` | non-collinear, all 3 subsystems altermagnetic (DAG-type) | yes | single crystals | DAG-like six-sublattice Ising garnet; Ising along local [100]; no altermagnet label found; T_N 0.8 K needs a 3He stage. |
+| 4 | Er2O3 | 0.941 | 3.4 | 4He | 3 | `HxHyHz` | non-collinear, mixed (3 of 7 subsystems altermagnetic) | partial | single crystals | Highest T_N of the pure rare-earth candidates (3.4 K, above DAG); single crystals; field effects seen but never detailed; no altermagnet label found. |
+| 5 | ErLaO3 | 0.949, 0.950 | 2.4 | 4He | 3 | `HxHyHz` | non-collinear, mixed (3 of 7 subsystems altermagnetic) | yes | powder only | Four Ising Er sublattices, T_N 2.4 K (4He range); T_N shift depends on field direction; no altermagnet label found. |
 
-## Tier 2 (8)
+## Tier 2 (7)
 
 | # | Compound | MAGNDATA | T_N (K) | Cryostat | Degree | P(H) | Altermagnet type | Ising | Samples | Why |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1 | Fe2SiSe4 | 0.1168 | 110 | 4He | 3 | `HxHyHz` | non-collinear, all 3 subsystems altermagnetic (DAG-type) | unknown | single crystals | Every subsystem altermagnetic (DAG-type) in the 50-110 K phase; single crystals with axis-resolved magnetization; no altermagnet label found. |
-| 2 | CrHoWO6 | 0.715, 0.716 | 24.5 | 4He | 3 | `HxHyHz` | non-collinear, mixed (1 of 5 subsystems altermagnetic) | unknown | powder only | Mixed (one altermagnetic subsystem); T_N 24.5 K; no altermagnet label found; powder only, Ho anisotropy not established. |
-| 3 | Fe2RbF6 | 0.192 | 16 | 4He | 3 | `HxHyHz` | non-collinear, all 2 subsystems altermagnetic (DAG-type) | unknown | single crystals | Every subsystem altermagnetic (DAG-type), T_N 16 K, small single crystals; no altermagnet label found; Fe anisotropy unclear. |
-| 4 | BaCuTe2O6 | 0.658 | 6.3 | 4He | 3 | `HxHyHz` | non-collinear, all 6 subsystems altermagnetic (DAG-type) | no | single crystals | Every subsystem altermagnetic (DAG-type), T_N 6.3 K, large single crystals; no altermagnet label found; S = 1/2 Heisenberg, not Ising. |
-| 5 | CoNdO3 | 0.784 | 1.2 | 3He | 3 | `HxHyHz` | collinear altermagnet | unknown | powder only | Collinear altermagnet from Nd order alone (T_N 1.2 K); no altermagnet label found; Nd anisotropy and crystals not established. |
-| 6 | Dy3Ga5O12 | 0.740 | 0.37 | 3He | 3 | `HxHyHz` | non-collinear, all 3 subsystems altermagnetic (DAG-type) | no | single crystals | DAG-type order but quasi-planar (not Ising) anisotropy; no altermagnet label found; T_N 0.37 K. |
-| 7 | Ga5Tb3O12 | 0.742, 0.746 | 0.24-0.25 | dilution | 3 | `HxHyHz` | non-collinear, all 3 subsystems altermagnetic (DAG-type) | yes | single crystals | AFA garnet with strong easy-axis anisotropy; no altermagnet label found; T_N 0.25 K needs a dilution fridge. |
-| 8 | Ga5Ho3O12 | 0.745 | 0.15 | dilution | 3 | `HxHyHz` | non-collinear, all 3 subsystems altermagnetic (DAG-type) | yes | unknown | Ising garnet with AFA order; no altermagnet label found; T_N 0.15-0.19 K needs a dilution fridge. |
+| 2 | Fe2RbF6 | 0.192 | 16 | 4He | 3 | `HxHyHz` | non-collinear, all 2 subsystems altermagnetic (DAG-type) | unknown | single crystals | Every subsystem altermagnetic (DAG-type), T_N 16 K, small single crystals; no altermagnet label found; Fe anisotropy unclear. |
+| 3 | BaCuTe2O6 | 0.658 | 6.3 | 4He | 3 | `HxHyHz` | non-collinear, all 6 subsystems altermagnetic (DAG-type) | no | single crystals | Every subsystem altermagnetic (DAG-type), T_N 6.3 K, large single crystals; no altermagnet label found; S = 1/2 Heisenberg, not Ising. |
+| 4 | Dy3Ga5O12 | 0.740 | 0.37 | 3He | 3 | `HxHyHz` | non-collinear, all 3 subsystems altermagnetic (DAG-type) | no | single crystals | DAG-type order but quasi-planar (not Ising) anisotropy; no altermagnet label found; T_N 0.37 K. |
+| 5 | Ga5Tb3O12 | 0.742, 0.746 | 0.24-0.25 | dilution | 3 | `HxHyHz` | non-collinear, all 3 subsystems altermagnetic (DAG-type) | yes | single crystals | AFA garnet with strong easy-axis anisotropy; no altermagnet label found; T_N 0.25 K needs a dilution fridge. |
+| 6 | Ga5Ho3O12 | 0.745 | 0.15 | dilution | 3 | `HxHyHz` | non-collinear, all 3 subsystems altermagnetic (DAG-type) | yes | unknown | Ising garnet with AFA order; no altermagnet label found; T_N 0.15-0.19 K needs a dilution fridge. |
+| 7 | CrHoWO6 | 0.715, 0.716 | 24.5 | 4He | 3 | `HxHyHz` | non-collinear, mixed (1 of 5 subsystems altermagnetic) | unknown | powder only | Mixed (one altermagnetic subsystem); T_N 24.5 K; no altermagnet label found; powder only, Ho anisotropy not established. |
 
 ## Already known: useful as benchmarks and controls
 
@@ -40,27 +39,40 @@ Cryostat column: 4He for T_N >= 2 K, 3He for 0.3-2 K, dilution below 0.3 K (boun
 | Al8CaFe4 | 180 | 3 | Ca(Al2Fe)4 is a top candidate in the full-MAGNDATA altermagnet screen. |
 | Ba2MnSi2O7 | 2.95 | 5 | Degree-5 example already in Huang et al. Table IV. |
 | Ba3NiRu2O9 | 95 | 3 | Band structure shown in 'Altermagnetism in 6H perovskites'. |
+| Ba5Co5O13Cl | 110 | 3 | Listed as an altermagnet in the Chen et al. (Nature 2025) catalogue; not otherwise reviewed. |
 | Ca2RuO4 | 110 | 3 | Studied altermagnet candidate (reviews and theory). |
 | Cd2Os2O7 | 225-227 | 3 | AIAO 5d pyrochlore already in Huang et al. Table IV. |
+| CeFeO3 | 220 | 3 | Listed as an altermagnet in the Chen et al. (Nature 2025) catalogue; not otherwise reviewed. |
+| CeMn2Ge4O12 | ? | 3 | Listed as an altermagnet in the Chen et al. (Nature 2025) catalogue; not otherwise reviewed. |
 | Co2Mo3O8 | 39-42 | 3 | Called an altermagnet candidate in a 2025 phonon study. |
 | Co7Nb25Se50 | 169 | 3 | Co-intercalated NbSe2: same studied altermagnet family as CoNb4Se8. |
 | CoF2 | 39 | 3 | Studied altermagnet (rutile); already measured at UCSC; piezomagnetism is a confound. |
 | CoF3 | 460 | 3 | Named among trigonal altermagnets (theory). |
 | CoNb4Se8 | 168 | 3 | Studied altermagnet (Nature Communications 2025). |
+| CoNdO3 | 1.2 | 3 | Listed as an altermagnet in the Chen et al. (Nature 2025) catalogue; no dedicated study found. |
 | CoTa4Se8 | 173 | 3 | Studied altermagnet (ARPES, Nature Communications 2026). |
 | CrInO3 | 93 | 3 | Named in altermagnet catalogues; metastable high-pressure phase, powder only. |
+| CrLaO3 | 290-380 | 3 | Listed as an altermagnet in the Chen et al. (Nature 2025) catalogue; not otherwise reviewed. |
 | CrNb4S8 | ? | 3 | Intercalated TMD family studied as altermagnets. |
+| CrNiO4 | ? | 3 | Listed as an altermagnet in the Chen et al. (Nature 2025) catalogue; not otherwise reviewed. |
 | CrSb | ? | 3 | Well-studied room-temperature altermagnet; in Huang et al. Table IV. |
 | CrScO3 | 73 | 3 | Named in the altermagnet magnon catalogue; metastable high-pressure phase, powder only. |
 | CrTlO3 | 89 | 3 | Named in altermagnet catalogues; metastable high-pressure phase, powder only. |
+| Cu2Y2O5 | 13 | 3 | Listed as an altermagnet in the Chen et al. (Nature 2025) catalogue; not otherwise reviewed. |
+| CuC4N3H9O6 | ? | 3 | Listed as an altermagnet in the Chen et al. (Nature 2025) catalogue; not otherwise reviewed. |
+| CuFePO5 | 195 | 3 | Listed as an altermagnet in the Chen et al. (Nature 2025) catalogue; not otherwise reviewed. |
 | CuFeS2 | 823 | 5 | Studied as an altermagnetic semiconductor. |
 | CuSrTe2O6 | 4.5-5.25 | 9 | Degree-9 example already in Huang et al. Table IV. |
 | DyFeO3 | 73 | 3 | Low-temperature (Gamma1, below the Morin transition) phase already in Huang et al. Table IV; also a top candidate in the full-MAGNDATA altermagnet screen. |
 | Eu2Ir2O7 | 120 | 3 | AIAO iridates are discussed as non-collinear counterparts of altermagnets. |
 | Fe2LiF6 | 105 | 3 | LiFe2F6 is a top candidate in the full-MAGNDATA altermagnet screen. |
 | Fe2Mo3O8 | 59 | 3 | Studied as a (bi-)altermagnet. |
+| Fe2PO5 | 250 | 3 | Listed as an altermagnet in the Chen et al. (Nature 2025) catalogue; not otherwise reviewed. |
+| Fe4K2O7 | ? | 3 | Listed as an altermagnet in the Chen et al. (Nature 2025) catalogue; not otherwise reviewed. |
 | FeCO3 | 38 | 3 | Only theory calls it an altermagnet; strong Ising AFM with T_N 38 K and natural and synthetic crystals: a good control next to CoF2. |
 | FeNb4S8 | 150 | 3 | Intercalated M1/4(Nb,Ta)X2 family is studied as altermagnets; Fe site order makes properties sample-dependent. |
+| FeNiPO5 | 178 | 3 | Listed as an altermagnet in the Chen et al. (Nature 2025) catalogue; not otherwise reviewed. |
+| FeZnH4O2F5 | 9 | 3 | Listed as an altermagnet in the Chen et al. (Nature 2025) catalogue; not otherwise reviewed. |
 | Ho2Ge2O7 | 1.6 | 5 | Degree-5 non-collinear example already in Huang et al. Table IV. |
 | Ir2Nd2O7 | 30 | 3 | AIAO iridates are discussed as non-collinear counterparts of altermagnets; no altermagnetic subsystem by our decomposition. |
 | Ir2Yb2O7 | 150 | 3 | Pyrochlore iridate family discussed as non-collinear counterparts of altermagnets. |
@@ -68,40 +80,17 @@ Cryostat column: 4He for T_N >= 2 K, 3He for 0.3-2 K, dilution below 0.3 K (boun
 | IrMn3Si | 210 | 3 | Mn3Ir(Ge,Si) used as an example of altermagnet-like spin textures. |
 | KMnF3 | 86.8 | 5 | Tetragonal AFM phase (degree 5) already in Huang et al. Table IV. |
 | La2Mn2Se2O3 | 163 | 3 | Studied d-wave altermagnet (PRM 2025). |
+| Mn2ZrGe4O12 | 8 | 3 | Listed as an altermagnet in the Chen et al. (Nature 2025) catalogue; not otherwise reviewed. |
 | MnF2 | 67 | 3 | Canonical altermagnet; field selection already worked out by Huang et al. (Table IV). |
+| MnNa2C6H8O10 | 8 | 3 | Listed as an altermagnet in the Chen et al. (Nature 2025) catalogue; not otherwise reviewed. |
 | MnPb2O4 | 18 | 3 | Pb2MnO4 used as an example of altermagnet-like spin textures in non-collinear AFMs. |
 | MnTe2 | 86.5 | 3 | Non-collinear (plaid) spin splitting observed; in Huang et al. Table IV. |
 | MnYO3 | 70 | 7 | h-YMnO3 identified as a non-collinear 'beta-phase' of unconventional magnetism; magnetic structure long debated. |
+| NiPbO3 | ? | 3 | Listed as an altermagnet in the Chen et al. (Nature 2025) catalogue; not otherwise reviewed. |
 | NiS2 | 39 | 3 | Used as the example of an achiral non-collinear altermagnet. |
 | RuO2 | ? | 3 | Studied altermagnet candidate whose magnetism is disputed. |
 
 ## Details and sources for the shortlist
-
-### Er2O3 — erbium sesquioxide (bixbyite)
-
-MAGNDATA 0.941 · T_N 3.4 K · degree 3 · P(H) = `HxHyHz` · non-collinear, mixed (3 of 7 subsystems altermagnetic) · [note](screen/notes/Er2O3_0.941.md)
-
-**Why:** Highest T_N of the pure rare-earth candidates (3.4 K, above DAG); single crystals; field effects seen but never detailed; no altermagnet label found.
-
-- **Already called an altermagnet?** none found — checked: web: Er2O3 altermagnet OR altermagnetic bixbyite
-- **Field selection already proposed?** none found — checked: huang2026 Table IV
-- **Ising-like?** partial: C3i-site moments lie along the local <111> axis; anisotropy of the 24 C2 sites not established in the sources found ([www.scilit.net](https://www.scilit.net/publications/4d928b440a2120f987baea9c04384855), [meetings-archive.aps.org](https://meetings-archive.aps.org/mar/2024/z61/9))
-- **Samples** single crystals: neutron diffraction on single crystals and powders (Moon et al. 1967) ([scilit.com](https://scilit.com/publications/4d928b440a2120f987baea9c04384855))
-- **Bulk magnetic data** yes: T_N 3.36-3.4 K; complex magnetic-field effects observed but not reported in detail ([www.scilit.net](https://www.scilit.net/publications/4d928b440a2120f987baea9c04384855), [arxiv.org](https://arxiv.org/pdf/cond-mat/0403258))
-- **Magnetic structure** single study: noncollinear model from 1967 neutron data; recent work is theory only ([www.scilit.net](https://www.scilit.net/publications/4d928b440a2120f987baea9c04384855), [arxiv.org](https://arxiv.org/abs/2504.07234))
-
-### ErLaO3 — LaErO3 (ordered perovskite)
-
-MAGNDATA 0.949, 0.950 · T_N 2.4 K · degree 3 · P(H) = `HxHyHz` · non-collinear, mixed (3 of 7 subsystems altermagnetic) · [note](screen/notes/ErLaO3_0.949.md)
-
-**Why:** Four Ising Er sublattices, T_N 2.4 K (4He range); T_N shift depends on field direction; no altermagnet label found.
-
-- **Already called an altermagnet?** none found — checked: web: LaErO3 altermagnet
-- **Field selection already proposed?** none found — checked: huang2026 Table IV
-- **Ising-like?** yes: metamagnetism with four Ising lattices seen by neutron diffraction at 1.3 K ([www.bohrium.com](https://www.bohrium.com/scholar/34535298/P._Pataud))
-- **Samples** powder only: only powder neutron studies found; perovskite phase exists in a narrow 45-51 mol% Er2O3 range ([www.pubmed.gov](https://www.pubmed.gov/26796300/), [edisciplinas.usp.br](https://edisciplinas.usp.br/mod/resource/view.php?id=3194599))
-- **Bulk magnetic data** yes: T_N 2.4 K; lowering of T_N in field depends on field direction ([www.bohrium.com](https://www.bohrium.com/scholar/34535298/P._Pataud))
-- **Magnetic structure** confirmed: 1970s neutron work and a 2016 powder-neutron refinement (GxCyAz, 6.78 muB) ([www.pubmed.gov](https://www.pubmed.gov/26796300/), [www.bohrium.com](https://www.bohrium.com/scholar/34535298/P._Pataud))
 
 ### Al5Tb3O12 — terbium aluminum garnet (TbAG)
 
@@ -142,6 +131,32 @@ MAGNDATA 0.741 · T_N 0.8 K · degree 3 · P(H) = `HxHyHz` · non-collinear, all
 - **Bulk magnetic data** yes: susceptibility and heat capacity show long-range order at 0.8 K ([arxiv.org](https://arxiv.org/abs/1905.03687v2))
 - **Magnetic structure** single study: neutron powder diffraction (Cai et al., PRB 100, 184415 (2019)) ([arxiv.org](https://arxiv.org/pdf/1905.03687))
 
+### Er2O3 — erbium sesquioxide (bixbyite)
+
+MAGNDATA 0.941 · T_N 3.4 K · degree 3 · P(H) = `HxHyHz` · non-collinear, mixed (3 of 7 subsystems altermagnetic) · [note](screen/notes/Er2O3_0.941.md)
+
+**Why:** Highest T_N of the pure rare-earth candidates (3.4 K, above DAG); single crystals; field effects seen but never detailed; no altermagnet label found.
+
+- **Already called an altermagnet?** none found — checked: web: Er2O3 altermagnet OR altermagnetic bixbyite
+- **Field selection already proposed?** none found — checked: huang2026 Table IV
+- **Ising-like?** partial: C3i-site moments lie along the local <111> axis; anisotropy of the 24 C2 sites not established in the sources found ([www.scilit.net](https://www.scilit.net/publications/4d928b440a2120f987baea9c04384855), [meetings-archive.aps.org](https://meetings-archive.aps.org/mar/2024/z61/9))
+- **Samples** single crystals: neutron diffraction on single crystals and powders (Moon et al. 1967) ([scilit.com](https://scilit.com/publications/4d928b440a2120f987baea9c04384855))
+- **Bulk magnetic data** yes: T_N 3.36-3.4 K; complex magnetic-field effects observed but not reported in detail ([www.scilit.net](https://www.scilit.net/publications/4d928b440a2120f987baea9c04384855), [arxiv.org](https://arxiv.org/pdf/cond-mat/0403258))
+- **Magnetic structure** single study: noncollinear model from 1967 neutron data; recent work is theory only ([www.scilit.net](https://www.scilit.net/publications/4d928b440a2120f987baea9c04384855), [arxiv.org](https://arxiv.org/abs/2504.07234))
+
+### ErLaO3 — LaErO3 (ordered perovskite)
+
+MAGNDATA 0.949, 0.950 · T_N 2.4 K · degree 3 · P(H) = `HxHyHz` · non-collinear, mixed (3 of 7 subsystems altermagnetic) · [note](screen/notes/ErLaO3_0.949.md)
+
+**Why:** Four Ising Er sublattices, T_N 2.4 K (4He range); T_N shift depends on field direction; no altermagnet label found.
+
+- **Already called an altermagnet?** none found — checked: web: LaErO3 altermagnet
+- **Field selection already proposed?** none found — checked: huang2026 Table IV
+- **Ising-like?** yes: metamagnetism with four Ising lattices seen by neutron diffraction at 1.3 K ([www.bohrium.com](https://www.bohrium.com/scholar/34535298/P._Pataud))
+- **Samples** powder only: only powder neutron studies found; perovskite phase exists in a narrow 45-51 mol% Er2O3 range ([www.pubmed.gov](https://www.pubmed.gov/26796300/), [edisciplinas.usp.br](https://edisciplinas.usp.br/mod/resource/view.php?id=3194599))
+- **Bulk magnetic data** yes: T_N 2.4 K; lowering of T_N in field depends on field direction ([www.bohrium.com](https://www.bohrium.com/scholar/34535298/P._Pataud))
+- **Magnetic structure** confirmed: 1970s neutron work and a 2016 powder-neutron refinement (GxCyAz, 6.78 muB) ([www.pubmed.gov](https://www.pubmed.gov/26796300/), [www.bohrium.com](https://www.bohrium.com/scholar/34535298/P._Pataud))
+
 ### Fe2SiSe4 — olivine-type selenide with a sawtooth Fe lattice
 
 MAGNDATA 0.1168 · T_N 110 K · degree 3 · P(H) = `HxHyHz` · non-collinear, all 3 subsystems altermagnetic (DAG-type) · [note](screen/notes/Fe2SiSe4_0.1168.md)
@@ -154,19 +169,6 @@ MAGNDATA 0.1168 · T_N 110 K · degree 3 · P(H) = `HxHyHz` · non-collinear, al
 - **Samples** single crystals ([arxiv.org](https://arxiv.org/pdf/2303.13224))
 - **Bulk magnetic data** yes: transitions at 110 K (AFM), 50 K (ferrimagnetic-like) and 25 K; the screened structure is the 50-110 K phase only ([arxiv.org](https://arxiv.org/pdf/2303.13224))
 - **Magnetic structure** single study: neutron diffraction, PRB 107, 224423 (2023) ([www.aminer.org](https://www.aminer.org/pub/6524383b939a5f408241428b/multiple-magnetic-transitions-and-complex-magnetic-structures-in-fe-sub-sub-sise))
-
-### CrHoWO6 — HoCrWO6 (polar oxide)
-
-MAGNDATA 0.715, 0.716 · T_N 24.5 K · degree 3 · P(H) = `HxHyHz` · non-collinear, mixed (1 of 5 subsystems altermagnetic) · [note](screen/notes/CrHoWO6_0.715.md)
-
-**Why:** Mixed (one altermagnetic subsystem); T_N 24.5 K; no altermagnet label found; powder only, Ho anisotropy not established.
-
-- **Already called an altermagnet?** none found — checked: web: HoCrWO6 magnetic structure neutron diffraction polar magnet
-- **Field selection already proposed?** none found — checked: huang2026 Table IV
-- **Ising-like?** unknown
-- **Samples** powder only: solid-state synthesis ([digitalcommons.kennesaw.edu](https://digitalcommons.kennesaw.edu/undergradsymposiumksu/spring2020/presentations/153))
-- **Bulk magnetic data** yes: AFM transition at 24.5 K; magnetocaloric entropy change ([ornl.gov](https://ornl.gov/publication/crystal-and-magnetic-structure-polar-oxide-hocrwo6))
-- **Magnetic structure** single study: neutron diffraction: Cr A-type collinear along b, Ho non-coplanar ([ornl.gov](https://ornl.gov/publication/crystal-and-magnetic-structure-polar-oxide-hocrwo6))
 
 ### Fe2RbF6 — RbFe2+Fe3+F6 (charge-ordered pyrochlore-related fluoride)
 
@@ -193,19 +195,6 @@ MAGNDATA 0.658 · T_N 6.3 K · degree 3 · P(H) = `HxHyHz` · non-collinear, all
 - **Samples** single crystals: large single crystal (15.8 mm long) ([web3.arxiv.org](https://web3.arxiv.org/pdf/2102.07490))
 - **Bulk magnetic data** yes: theta_CW about -33 K, long-range order at 6.3 K; signatures of weak spin canting reported (check against the compensated structure) ([web3.arxiv.org](https://web3.arxiv.org/pdf/2102.07490), [web3.arxiv.org](https://web3.arxiv.org/pdf/2102.08046))
 - **Magnetic structure** single study: neutron diffraction, PRB 103, 094417 (2021) ([core.ac.uk](https://core.ac.uk/download/516390385.pdf))
-
-### CoNdO3 — NdCoO3 (Nd order with nonmagnetic low-spin Co3+)
-
-MAGNDATA 0.784 · T_N 1.2 K · degree 3 · P(H) = `HxHyHz` · collinear altermagnet · [note](screen/notes/CoNdO3_0.784.md)
-
-**Why:** Collinear altermagnet from Nd order alone (T_N 1.2 K); no altermagnet label found; Nd anisotropy and crystals not established.
-
-- **Already called an altermagnet?** family: no paper names NdCoO3; orthorhombic perovskites are discussed as altermagnets in general ([perovskite_am](https://libmast.utm.my/Record/doaj.art-6764f648bd9e4f4bbaa13f926821f465)) — checked: web: NdCoO3 altermagnet
-- **Field selection already proposed?** none found — checked: huang2026 Table IV
-- **Ising-like?** unknown
-- **Samples** powder only: only powder work found (neutron below 1 K; synthesis studies) ([zy.taila03991.ts.net](https://zy.taila03991.ts.net/files/pdf/0.783))
-- **Bulk magnetic data** yes: Nd orders at T_N = 1.20 K; Co3+ low-spin diamagnetic ([fmc0.unizar.es](https://fmc0.unizar.es/people/bartolom/documents/bartolome_JAP05b.pdf))
-- **Magnetic structure** single study: powder neutron below 1 K (Physica B 234-236, 632 (1997)); copy found only on an unofficial mirror ([zy.taila03991.ts.net](https://zy.taila03991.ts.net/files/pdf/0.783))
 
 ### Dy3Ga5O12 — dysprosium gallium garnet (DGG)
 
@@ -246,12 +235,25 @@ MAGNDATA 0.745 · T_N 0.15 K · degree 3 · P(H) = `HxHyHz` · non-collinear, al
 - **Bulk magnetic data** yes: bulk magnetic measurements and neutron diffraction; AFA order below 0.19 K ([garnets2017](https://arxiv.org/pdf/1707.06730))
 - **Magnetic structure** single study: MAGNDATA 0.745 from a 1977 study ([garnets2017](https://arxiv.org/pdf/1707.06730))
 
+### CrHoWO6 — HoCrWO6 (polar oxide)
+
+MAGNDATA 0.715, 0.716 · T_N 24.5 K · degree 3 · P(H) = `HxHyHz` · non-collinear, mixed (1 of 5 subsystems altermagnetic) · [note](screen/notes/CrHoWO6_0.715.md)
+
+**Why:** Mixed (one altermagnetic subsystem); T_N 24.5 K; no altermagnet label found; powder only, Ho anisotropy not established.
+
+- **Already called an altermagnet?** none found — checked: web: HoCrWO6 magnetic structure neutron diffraction polar magnet
+- **Field selection already proposed?** none found — checked: huang2026 Table IV
+- **Ising-like?** unknown
+- **Samples** powder only: solid-state synthesis ([digitalcommons.kennesaw.edu](https://digitalcommons.kennesaw.edu/undergradsymposiumksu/spring2020/presentations/153))
+- **Bulk magnetic data** yes: AFM transition at 24.5 K; magnetocaloric entropy change ([ornl.gov](https://ornl.gov/publication/crystal-and-magnetic-structure-polar-oxide-hocrwo6))
+- **Magnetic structure** single study: neutron diffraction: Cr A-type collinear along b, Ho non-coplanar ([ornl.gov](https://ornl.gov/publication/crystal-and-magnetic-structure-polar-oxide-hocrwo6))
+
 ## References used in several entries
 
 - **huang2026**: [Huang et al., Magnetic-Field Selection of Magnetic Order in Altermagnets and Noncollinear Antiferromagnets (Table IV lists the materials they already propose)](https://arxiv.org/abs/2608.20700)
 - **garnets2017**: [Mukherjee et al., Sensitivity of magnetic properties to chemical pressure in lanthanide garnets](https://arxiv.org/pdf/1707.06730)
 - **sufyan2026**: [Sufyan et al., High-throughput quantification of altermagnetic band splitting (screen of all MAGNDATA; Table II top candidates)](https://arxiv.org/html/2509.14729v2)
-- **magnon_catalog**: [Catalog of Unconventional Magnons in Collinear Magnets (per-material supplementary tables)](https://arxiv.org/pdf/2307.12366)
+- **magnon_catalog**: [Chen et al., Unconventional magnons in collinear magnets dictated by spin space groups, Nature 640, 349 (2025); Supplementary Table XXIX lists 203 collinear altermagnets (199 from MAGNDATA), saved in data/external/chen2025_altermagnets.csv](https://doi.org/10.1038/s41586-025-08715-7)
 - **calcite_am**: [Anomalous-Hall Neel textures in altermagnetic materials (calcite-type and trigonal altermagnets)](https://arxiv.org/pdf/2411.10147)
 - **intercalated_tmd_am**: [Altermagnetism, kagome flat band, and Weyl fermion states in magnetically intercalated TMDs](https://arxiv.org/pdf/2510.21968)
 - **radaelli2025**: [Radaelli and Gurung, Color symmetry and altermagnetic-like spin textures in noncollinear antiferromagnets (PRB 2025)](https://journals.aps.org/prb/abstract/10.1103/r34k-xjpx)

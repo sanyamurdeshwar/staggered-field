@@ -131,6 +131,11 @@ def am_type(text: str | None) -> str:
     return "non-collinear, no altermagnetic subsystem"
 
 
+def type_rank(am: str) -> int:
+    """Order for presenting candidates: DAG-type, then collinear, then mixed, then the rest."""
+    return 0 if "DAG-type" in am else 1 if am == "collinear altermagnet" else 2 if "mixed" in am else 3
+
+
 def cryostat(tn: float | None) -> str:
     if tn is None:
         return "?"

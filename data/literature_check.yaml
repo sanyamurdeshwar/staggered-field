@@ -27,1224 +27,1581 @@
 # "none_found" lists what was checked under `checked`; it is an absence of evidence from
 # web searches, not proof. Large automated catalogues (e.g. the full-MAGNDATA screens)
 # may still list a compound without it showing up in a search.
+#
+# 2026-12-14: every compound with a structure in the Chen et al. (Nature 2025) catalogue of
+# collinear altermagnets (data/external/chen2025_altermagnets.csv) is marked prior_altermagnet
+# "named"; tests/test_literature.py keeps it that way. This moved NdCoO3 off the shortlist.
 
 version: 0.1
 status: draft
-checked_on: "2026-12-12"
+checked_on: "2026-12-14"
 
 references:
   huang2026:
-    title: "Huang et al., Magnetic-Field Selection of Magnetic Order in Altermagnets and Noncollinear Antiferromagnets (Table IV lists the materials they already propose)"
-    url: "https://arxiv.org/abs/2608.20700"
+    title: Huang et al., Magnetic-Field Selection of Magnetic Order in Altermagnets and Noncollinear Antiferromagnets (Table IV lists the materials they already propose)
+    url: https://arxiv.org/abs/2608.20700
   garnets2017:
-    title: "Mukherjee et al., Sensitivity of magnetic properties to chemical pressure in lanthanide garnets"
-    url: "https://arxiv.org/pdf/1707.06730"
+    title: Mukherjee et al., Sensitivity of magnetic properties to chemical pressure in lanthanide garnets
+    url: https://arxiv.org/pdf/1707.06730
   sufyan2026:
-    title: "Sufyan et al., High-throughput quantification of altermagnetic band splitting (screen of all MAGNDATA; Table II top candidates)"
-    url: "https://arxiv.org/html/2509.14729v2"
+    title: Sufyan et al., High-throughput quantification of altermagnetic band splitting (screen of all MAGNDATA; Table II top candidates)
+    url: https://arxiv.org/html/2509.14729v2
   magnon_catalog:
-    title: "Catalog of Unconventional Magnons in Collinear Magnets (per-material supplementary tables)"
-    url: "https://arxiv.org/pdf/2307.12366"
+    title: Chen et al., Unconventional magnons in collinear magnets dictated by spin space groups, Nature 640, 349 (2025); Supplementary Table XXIX lists 203 collinear altermagnets (199 from MAGNDATA),
+      saved in data/external/chen2025_altermagnets.csv
+    url: https://doi.org/10.1038/s41586-025-08715-7
   calcite_am:
-    title: "Anomalous-Hall Neel textures in altermagnetic materials (calcite-type and trigonal altermagnets)"
-    url: "https://arxiv.org/pdf/2411.10147"
+    title: Anomalous-Hall Neel textures in altermagnetic materials (calcite-type and trigonal altermagnets)
+    url: https://arxiv.org/pdf/2411.10147
   intercalated_tmd_am:
-    title: "Altermagnetism, kagome flat band, and Weyl fermion states in magnetically intercalated TMDs"
-    url: "https://arxiv.org/pdf/2510.21968"
+    title: Altermagnetism, kagome flat band, and Weyl fermion states in magnetically intercalated TMDs
+    url: https://arxiv.org/pdf/2510.21968
   radaelli2025:
-    title: "Radaelli and Gurung, Color symmetry and altermagnetic-like spin textures in noncollinear antiferromagnets (PRB 2025)"
-    url: "https://journals.aps.org/prb/abstract/10.1103/r34k-xjpx"
+    title: Radaelli and Gurung, Color symmetry and altermagnetic-like spin textures in noncollinear antiferromagnets (PRB 2025)
+    url: https://journals.aps.org/prb/abstract/10.1103/r34k-xjpx
   aiao_iridates:
-    title: "All-in-all-out pyrochlore iridates as noncollinear spin-orbit coupled counterparts of altermagnets (PRB)"
-    url: "https://journals.aps.org/prb/abstract/10.1103/czkz-qrkm"
+    title: All-in-all-out pyrochlore iridates as noncollinear spin-orbit coupled counterparts of altermagnets (PRB)
+    url: https://journals.aps.org/prb/abstract/10.1103/czkz-qrkm
   perovskite_am:
-    title: "Naka, Motome and Seo, Altermagnetic perovskites (npj Spintronics 2025)"
-    url: "https://libmast.utm.my/Record/doaj.art-6764f648bd9e4f4bbaa13f926821f465"
+    title: Naka, Motome and Seo, Altermagnetic perovskites (npj Spintronics 2025)
+    url: https://libmast.utm.my/Record/doaj.art-6764f648bd9e4f4bbaa13f926821f465
   h6_perovskites:
-    title: "Altermagnetism in 6H perovskites"
-    url: "https://arxiv.org/pdf/2507.23232"
+    title: Altermagnetism in 6H perovskites
+    url: https://arxiv.org/pdf/2507.23232
 
 entries:
-  - formula: Er3Ga5O12
-    name: "erbium gallium garnet (ErGG)"
-    decision: shortlist
-    tier: 1
-    reason: "DAG-like six-sublattice Ising garnet; Ising along local [100]; no altermagnet label found; T_N 0.8 K needs a 3He stage."
-    checks:
-      prior_altermagnet:
-        status: none_found
-        checked: ["web: dysprosium aluminum garnet altermagnet", "web: garnet noncollinear altermagnetism rare-earth gallium garnet spin group"]
-      prior_field_selection:
-        status: none_found
-        checked: ["huang2026 Table IV"]
-      ising:
-        status: "yes"
-        note: "Er3+ ground doublet with strong Ising anisotropy along local [100]; six-sublattice Ising AFM"
-        sources: ["https://ornl.gov/publication/crystal-fields-and-magnetic-structure-ising-antiferromagnet-er3ga5o12", "https://arxiv.org/pdf/1905.03687"]
-      samples:
-        status: single_crystals
-        note: "Er3+xGa5-xO12 series reported as polycrystals and single crystals"
-        sources: ["https://pdf.arxiv.org/pdf/2306.11854"]
-      measurements:
-        status: "yes"
-        note: "susceptibility and heat capacity show long-range order at 0.8 K"
-        sources: ["https://arxiv.org/abs/1905.03687v2"]
-      structure:
-        status: single_study
-        note: "neutron powder diffraction (Cai et al., PRB 100, 184415 (2019))"
-        sources: ["https://arxiv.org/pdf/1905.03687"]
-
-  - formula: Al5Tb3O12
-    name: "terbium aluminum garnet (TbAG)"
-    decision: shortlist
-    tier: 1
-    reason: "Same AFA order as DAG at T_N 1.35 K; Al garnets have stronger Ising anisotropy; no altermagnet label found."
-    checks:
-      prior_altermagnet:
-        status: none_found
-        checked: ["web: dysprosium aluminum garnet altermagnet", "web: garnet noncollinear altermagnetism rare-earth gallium garnet spin group"]
-      prior_field_selection:
-        status: none_found
-        checked: ["huang2026 Table IV"]
-      ising:
-        status: "yes"
-        note: "higher T_N of Ln3Al5O12 (Ln = Tb, Dy, Ho) attributed to stronger Ising anisotropy"
-        sources: [garnets2017]
-      samples:
-        status: unknown
-      measurements:
-        status: "yes"
-        note: "AFA ordering at T_N = 1.35 K from earlier magnetic and neutron studies (reviewed in garnets2017)"
-        sources: [garnets2017]
-      structure:
-        status: single_study
-        note: "MAGNDATA 0.744 from a 1969 neutron study (Acta Cryst. B, doi 10.1107/S0567740869004833)"
-        sources: [garnets2017]
-
-  - formula: Al5Ho3O12
-    name: "holmium aluminum garnet (HoAG)"
-    decision: shortlist
-    tier: 1
-    reason: "AFA garnet like DAG; Ising-type Al garnet; single crystals studied; T_N about 0.85-0.95 K needs a 3He stage."
-    checks:
-      prior_altermagnet:
-        status: none_found
-        checked: ["web: dysprosium aluminum garnet altermagnet", "web: garnet noncollinear altermagnetism rare-earth gallium garnet spin group"]
-      prior_field_selection:
-        status: none_found
-        checked: ["huang2026 Table IV"]
-      ising:
-        status: "yes"
-        note: "stronger Ising anisotropy in Ln3Al5O12 (Ln = Tb, Dy, Ho)"
-        sources: [garnets2017]
-      samples:
-        status: single_crystals
-        note: "specific heat of single crystals"
-        sources: ["https://peeref.com/works/73869839"]
-      measurements:
-        status: "yes"
-        note: "specific-heat peaks at 0.839 K (AFM) and 0.220 K (possible quadrupole order)"
-        sources: ["https://peeref.com/works/73869839"]
-      structure:
-        status: single_study
-        note: "MAGNDATA 0.743 from a 1969 neutron study; second transition at 0.22 K may complicate the low-T state"
-        sources: ["https://peeref.com/works/73869839"]
-
-  - formula: Er2O3
-    name: "erbium sesquioxide (bixbyite)"
-    decision: shortlist
-    tier: 1
-    reason: "Highest T_N of the pure rare-earth candidates (3.4 K, above DAG); single crystals; field effects seen but never detailed; no altermagnet label found."
-    checks:
-      prior_altermagnet:
-        status: none_found
-        checked: ["web: Er2O3 altermagnet OR altermagnetic bixbyite"]
-      prior_field_selection:
-        status: none_found
-        checked: ["huang2026 Table IV"]
-      ising:
-        status: partial
-        note: "C3i-site moments lie along the local <111> axis; anisotropy of the 24 C2 sites not established in the sources found"
-        sources: ["https://www.scilit.net/publications/4d928b440a2120f987baea9c04384855", "https://meetings-archive.aps.org/mar/2024/z61/9"]
-      samples:
-        status: single_crystals
-        note: "neutron diffraction on single crystals and powders (Moon et al. 1967)"
-        sources: ["https://scilit.com/publications/4d928b440a2120f987baea9c04384855"]
-      measurements:
-        status: "yes"
-        note: "T_N 3.36-3.4 K; complex magnetic-field effects observed but not reported in detail"
-        sources: ["https://www.scilit.net/publications/4d928b440a2120f987baea9c04384855", "https://arxiv.org/pdf/cond-mat/0403258"]
-      structure:
-        status: single_study
-        note: "noncollinear model from 1967 neutron data; recent work is theory only"
-        sources: ["https://www.scilit.net/publications/4d928b440a2120f987baea9c04384855", "https://arxiv.org/abs/2504.07234"]
-
-  - formula: ErLaO3
-    name: "LaErO3 (ordered perovskite)"
-    decision: shortlist
-    tier: 1
-    reason: "Four Ising Er sublattices, T_N 2.4 K (4He range); T_N shift depends on field direction; no altermagnet label found."
-    checks:
-      prior_altermagnet:
-        status: none_found
-        checked: ["web: LaErO3 altermagnet"]
-      prior_field_selection:
-        status: none_found
-        checked: ["huang2026 Table IV"]
-      ising:
-        status: "yes"
-        note: "metamagnetism with four Ising lattices seen by neutron diffraction at 1.3 K"
-        sources: ["https://www.bohrium.com/scholar/34535298/P._Pataud"]
-      samples:
-        status: powder_only
-        note: "only powder neutron studies found; perovskite phase exists in a narrow 45-51 mol% Er2O3 range"
-        sources: ["https://www.pubmed.gov/26796300/", "https://edisciplinas.usp.br/mod/resource/view.php?id=3194599"]
-      measurements:
-        status: "yes"
-        note: "T_N 2.4 K; lowering of T_N in field depends on field direction"
-        sources: ["https://www.bohrium.com/scholar/34535298/P._Pataud"]
-      structure:
-        status: confirmed
-        note: "1970s neutron work and a 2016 powder-neutron refinement (GxCyAz, 6.78 muB)"
-        sources: ["https://www.pubmed.gov/26796300/", "https://www.bohrium.com/scholar/34535298/P._Pataud"]
-
-  - formula: CoNdO3
-    name: "NdCoO3 (Nd order with nonmagnetic low-spin Co3+)"
-    decision: shortlist
-    tier: 2
-    reason: "Collinear altermagnet from Nd order alone (T_N 1.2 K); no altermagnet label found; Nd anisotropy and crystals not established."
-    checks:
-      prior_altermagnet:
-        status: family
-        note: "no paper names NdCoO3; orthorhombic perovskites are discussed as altermagnets in general"
-        sources: [perovskite_am]
-        checked: ["web: NdCoO3 altermagnet"]
-      prior_field_selection:
-        status: none_found
-        checked: ["huang2026 Table IV"]
-      ising:
-        status: unknown
-      samples:
-        status: powder_only
-        note: "only powder work found (neutron below 1 K; synthesis studies)"
-        sources: ["https://zy.taila03991.ts.net/files/pdf/0.783"]
-      measurements:
-        status: "yes"
-        note: "Nd orders at T_N = 1.20 K; Co3+ low-spin diamagnetic"
-        sources: ["https://fmc0.unizar.es/people/bartolom/documents/bartolome_JAP05b.pdf"]
-      structure:
-        status: single_study
-        note: "powder neutron below 1 K (Physica B 234-236, 632 (1997)); copy found only on an unofficial mirror"
-        sources: ["https://zy.taila03991.ts.net/files/pdf/0.783"]
-
-  - formula: Ga5Tb3O12
-    name: "terbium gallium garnet (TGG)"
-    decision: shortlist
-    tier: 2
-    reason: "AFA garnet with strong easy-axis anisotropy; no altermagnet label found; T_N 0.25 K needs a dilution fridge."
-    checks:
-      prior_altermagnet:
-        status: none_found
-        checked: ["web: dysprosium aluminum garnet altermagnet", "web: garnet noncollinear altermagnetism rare-earth gallium garnet spin group"]
-      prior_field_selection:
-        status: none_found
-        checked: ["huang2026 Table IV"]
-      ising:
-        status: "yes"
-        note: "strong easy-axis anisotropy along a local two-fold axis (quasidoublet ground state)"
-        sources: ["https://arxiv.org/pdf/1910.08570"]
-      samples:
-        status: single_crystals
-        note: "single crystals used in ADR studies"
-        sources: ["https://pdf.arxiv.org/pdf/2204.01752"]
-      measurements:
-        status: "yes"
-        note: "susceptibility and magnetization; AFA order below 0.25 K"
-        sources: ["https://arxiv.org/abs/1910.08570", garnets2017]
-      structure:
-        status: confirmed
-        note: "two MAGNDATA entries (0.742, 0.746) from independent studies"
-        sources: ["https://arxiv.org/abs/1910.08570"]
-
-  - formula: Ga5Ho3O12
-    name: "holmium gallium garnet (HoGG)"
-    decision: shortlist
-    tier: 2
-    reason: "Ising garnet with AFA order; no altermagnet label found; T_N 0.15-0.19 K needs a dilution fridge."
-    checks:
-      prior_altermagnet:
-        status: none_found
-        checked: ["web: dysprosium aluminum garnet altermagnet", "web: garnet noncollinear altermagnetism rare-earth gallium garnet spin group"]
-      prior_field_selection:
-        status: none_found
-        checked: ["huang2026 Table IV"]
-      ising:
-        status: "yes"
-        note: "isothermal magnetization typical of Ising Ho3+ spins"
-        sources: ["https://arxiv.org/pdf/1710.05083"]
-      samples:
-        status: unknown
-      measurements:
-        status: "yes"
-        note: "bulk magnetic measurements and neutron diffraction; AFA order below 0.19 K"
-        sources: [garnets2017]
-      structure:
-        status: single_study
-        note: "MAGNDATA 0.745 from a 1977 study"
-        sources: [garnets2017]
-
-  - formula: Dy3Ga5O12
-    name: "dysprosium gallium garnet (DGG)"
-    decision: shortlist
-    tier: 2
-    reason: "DAG-type order but quasi-planar (not Ising) anisotropy; no altermagnet label found; T_N 0.37 K."
-    checks:
-      prior_altermagnet:
-        status: none_found
-        checked: ["web: dysprosium aluminum garnet altermagnet", "web: garnet noncollinear altermagnetism rare-earth gallium garnet spin group"]
-      prior_field_selection:
-        status: none_found
-        checked: ["huang2026 Table IV"]
-      ising:
-        status: "no"
-        note: "crystal-field studies suggest quasi-planar anisotropy, unlike DAG"
-        sources: [garnets2017]
-      samples:
-        status: single_crystals
-        note: "single crystals used in ADR studies"
-        sources: ["https://pdf.arxiv.org/pdf/2204.01752"]
-      measurements:
-        status: "yes"
-        note: "sharp heat-capacity transition at 0.373 K"
-        sources: [garnets2017]
-      structure:
-        status: single_study
-        note: "neutron diffraction at 0.07 K"
-        sources: [garnets2017]
-
-  - formula: Fe2RbF6
-    name: "RbFe2+Fe3+F6 (charge-ordered pyrochlore-related fluoride)"
-    decision: shortlist
-    tier: 2
-    reason: "Every subsystem altermagnetic (DAG-type), T_N 16 K, small single crystals; no altermagnet label found; Fe anisotropy unclear."
-    checks:
-      prior_altermagnet:
-        status: none_found
-        checked: ["web: RbFe2F6 altermagnet"]
-      prior_field_selection:
-        status: none_found
-        checked: ["huang2026 Table IV"]
-      ising:
-        status: unknown
-        note: "Fe2+ (S = 2) and Fe3+ (S = 5/2); Fe3+ is an S-state ion"
-        sources: ["https://arxiv.org/pdf/1807.09605"]
-      samples:
-        status: single_crystals
-        note: "small hydrothermal single crystals, co-aligned for neutron spectroscopy"
-        sources: ["https://arxiv.org/pdf/1807.09605"]
-      measurements:
-        status: "yes"
-        note: "magnetometry: theta_CW = -270 K, frustrated, orders at 16 K"
-        sources: ["https://pubs.rsc.org/en/Content/ArticleLanding/2012/SC/C2SC00765G"]
-      structure:
-        status: confirmed
-        note: "powder neutron (2012) and single-crystal neutron spectroscopy (2018) agree on the ordered moments"
-        sources: ["https://pubs.rsc.org/en/Content/ArticleLanding/2012/SC/C2SC00765G", "https://arxiv.org/pdf/1807.09605"]
-
-  - formula: Fe2SiSe4
-    name: "olivine-type selenide with a sawtooth Fe lattice"
-    decision: shortlist
-    tier: 2
-    reason: "Every subsystem altermagnetic (DAG-type) in the 50-110 K phase; single crystals with axis-resolved magnetization; no altermagnet label found."
-    checks:
-      prior_altermagnet:
-        status: none_found
-        checked: ["web: Fe2SiSe4 altermagnet"]
-      prior_field_selection:
-        status: none_found
-        checked: ["huang2026 Table IV"]
-      ising:
-        status: unknown
-        note: "low-T transition attributed to spin-orbit manifold on Fe sites"
-        sources: ["https://www.aminer.org/pub/6524383b939a5f408241428b/multiple-magnetic-transitions-and-complex-magnetic-structures-in-fe-sub-sub-sise"]
-      samples:
-        status: single_crystals
-        sources: ["https://arxiv.org/pdf/2303.13224"]
-      measurements:
-        status: "yes"
-        note: "transitions at 110 K (AFM), 50 K (ferrimagnetic-like) and 25 K; the screened structure is the 50-110 K phase only"
-        sources: ["https://arxiv.org/pdf/2303.13224"]
-      structure:
-        status: single_study
-        note: "neutron diffraction, PRB 107, 224423 (2023)"
-        sources: ["https://www.aminer.org/pub/6524383b939a5f408241428b/multiple-magnetic-transitions-and-complex-magnetic-structures-in-fe-sub-sub-sise"]
-
-  - formula: BaCuTe2O6
-    name: "BaCuTe2O6 (quantum magnet)"
-    decision: shortlist
-    tier: 2
-    reason: "Every subsystem altermagnetic (DAG-type), T_N 6.3 K, large single crystals; no altermagnet label found; S = 1/2 Heisenberg, not Ising."
-    checks:
-      prior_altermagnet:
-        status: none_found
-        checked: ["web: SrCuTe2O6 OR BaCuTe2O6 magnetic order neutron altermagnet"]
-      prior_field_selection:
-        status: none_found
-        checked: ["huang2026 Table IV (lists the Sr analogue only)"]
-      ising:
-        status: "no"
-        note: "Cu2+ S = 1/2 chains (Heisenberg)"
-        sources: ["https://web3.arxiv.org/pdf/2102.07490"]
-      samples:
-        status: single_crystals
-        note: "large single crystal (15.8 mm long)"
-        sources: ["https://web3.arxiv.org/pdf/2102.07490"]
-      measurements:
-        status: "yes"
-        note: "theta_CW about -33 K, long-range order at 6.3 K; signatures of weak spin canting reported (check against the compensated structure)"
-        sources: ["https://web3.arxiv.org/pdf/2102.07490", "https://web3.arxiv.org/pdf/2102.08046"]
-      structure:
-        status: single_study
-        note: "neutron diffraction, PRB 103, 094417 (2021)"
-        sources: ["https://core.ac.uk/download/516390385.pdf"]
-
-  - formula: CrHoWO6
-    name: "HoCrWO6 (polar oxide)"
-    decision: shortlist
-    tier: 2
-    reason: "Mixed (one altermagnetic subsystem); T_N 24.5 K; no altermagnet label found; powder only, Ho anisotropy not established."
-    checks:
-      prior_altermagnet:
-        status: none_found
-        checked: ["web: HoCrWO6 magnetic structure neutron diffraction polar magnet"]
-      prior_field_selection:
-        status: none_found
-        checked: ["huang2026 Table IV"]
-      ising:
-        status: unknown
-      samples:
-        status: powder_only
-        note: "solid-state synthesis"
-        sources: ["https://digitalcommons.kennesaw.edu/undergradsymposiumksu/spring2020/presentations/153"]
-      measurements:
-        status: "yes"
-        note: "AFM transition at 24.5 K; magnetocaloric entropy change"
-        sources: ["https://ornl.gov/publication/crystal-and-magnetic-structure-polar-oxide-hocrwo6"]
-      structure:
-        status: single_study
-        note: "neutron diffraction: Cr A-type collinear along b, Ho non-coplanar"
-        sources: ["https://ornl.gov/publication/crystal-and-magnetic-structure-polar-oxide-hocrwo6"]
-
-  - formula: Al5Dy3O12
-    name: "dysprosium aluminum garnet (DAG)"
-    decision: known
-    reason: "Reference material: Ising, induced staggered field observed in 1974; already measured at UCSC."
-    checks:
-      prior_altermagnet:
-        status: none_found
-        note: "identified as an altermagnet in our own proposal (unpublished)"
-        checked: ["web: dysprosium aluminum garnet altermagnet"]
-      prior_field_selection:
-        status: observed
-        note: "external field couples linearly to the staggered magnetization (Blume et al., PRL 32, 544 (1974)); induced staggered fields analysed in PRB 15, 4516 (1977)"
-        sources: ["https://ui.adsabs.harvard.edu/abs/1974PhRvL..32..544B/abstract", "https://inis.iaea.org/records/02e80-bne74"]
-      ising:
-        status: "yes"
-        note: "Kramers doublet about 100 K below excited states; Ising along local axes"
-        sources: ["https://arxiv.org/pdf/1411.0384"]
-      samples:
-        status: single_crystals
-        note: "measured at UCSC"
-      measurements:
-        status: "yes"
-        sources: ["https://scilit.com/publications/0ffa21e1b732a2d126fff60f35bb5591"]
-      structure:
-        status: confirmed
-        sources: ["https://ui.adsabs.harvard.edu/abs/1965PhRv..138..176H/abstract", garnets2017]
-
-  - formula: CoF2
-    decision: known
-    reason: "Studied altermagnet (rutile); already measured at UCSC; piezomagnetism is a confound."
-    checks:
-      prior_altermagnet:
-        status: studied
-        sources: ["https://journal.hep.com.cn/fop/EN/10.15302/frontphys.2025.064204", "https://arxiv.org/pdf/2608.24227"]
-      prior_field_selection:
-        status: none_found
-        checked: ["huang2026 Table IV (lists MnF2, not CoF2)"]
-
-  - formula: MnF2
-    decision: known
-    reason: "Canonical altermagnet; field selection already worked out by Huang et al. (Table IV)."
-    checks:
-      prior_altermagnet:
-        status: studied
-        sources: ["https://arxiv.org/pdf/2601.19343", "https://arxiv.org/pdf/2610.37770"]
-      prior_field_selection:
-        status: proposed
-        sources: [huang2026]
-
-  - formula: CrSb
-    decision: known
-    reason: "Well-studied room-temperature altermagnet; in Huang et al. Table IV."
-    checks:
-      prior_altermagnet:
-        status: studied
-        sources: ["https://www.nature.com/articles/s41467-024-46476-5"]
-      prior_field_selection:
-        status: proposed
-        sources: [huang2026]
-
-  - formula: RuO2
-    decision: known
-    reason: "Studied altermagnet candidate whose magnetism is disputed."
-    checks:
-      prior_altermagnet:
-        status: studied
-        sources: ["https://journal.hep.com.cn/fop/EN/10.15302/frontphys.2025.064204"]
-      structure:
-        status: disputed
-        note: "later studies found RuO2 non-magnetic"
-        sources: ["https://en.wikipedia.org/wiki/Altermagnetism"]
-
-  - formula: MnTe2
-    decision: known
-    reason: "Non-collinear (plaid) spin splitting observed; in Huang et al. Table IV."
-    checks:
-      prior_altermagnet:
-        status: studied
-        sources: ["https://www.nature.com/articles/s41586-024-07023-w", "https://arxiv.org/pdf/2607.02114"]
-      prior_field_selection:
-        status: proposed
-        sources: [huang2026]
-
-  - formula: Ba2MnSi2O7
-    decision: known
-    reason: "Degree-5 example already in Huang et al. Table IV."
-    checks:
-      prior_altermagnet:
-        status: named
-        sources: [huang2026]
-      prior_field_selection:
-        status: proposed
-        sources: [huang2026]
-
-  - formula: Ho2Ge2O7
-    decision: known
-    reason: "Degree-5 non-collinear example already in Huang et al. Table IV."
-    checks:
-      prior_altermagnet:
-        status: named
-        note: "listed as a non-collinear AFM by Huang et al."
-        sources: [huang2026]
-      prior_field_selection:
-        status: proposed
-        sources: [huang2026]
-
-  - formula: CuSrTe2O6
-    decision: known
-    reason: "Degree-9 example already in Huang et al. Table IV."
-    checks:
-      prior_altermagnet:
-        status: named
-        sources: [huang2026]
-      prior_field_selection:
-        status: proposed
-        sources: [huang2026]
-      samples:
-        status: single_crystals
-        sources: ["https://arxiv.org/pdf/2007.03268v1"]
-
-  - formula: Cd2Os2O7
-    decision: known
-    reason: "AIAO 5d pyrochlore already in Huang et al. Table IV."
-    checks:
-      prior_altermagnet:
-        status: named
-        sources: [huang2026, aiao_iridates]
-      prior_field_selection:
-        status: proposed
-        sources: [huang2026]
-
-  - formula: Al3Pt6Tb
-    decision: known
-    reason: "The MAGNDATA source paper itself calls TbPt6Al3 a g-wave altermagnet."
-    checks:
-      prior_altermagnet:
-        status: studied
-        sources: ["https://journals.aps.org/prb/abstract/10.1103/z1dg-d5fx"]
-      samples:
-        status: single_crystals
-        sources: ["https://journals.aps.org/prb/abstract/10.1103/z1dg-d5fx"]
-
-  - formula: CoNb4Se8
-    decision: known
-    reason: "Studied altermagnet (Nature Communications 2025)."
-    checks:
-      prior_altermagnet:
-        status: studied
-        sources: ["https://www.ornl.gov/publication/altermagnetism-layered-intercalated-transition-metal-dichalcogenide-conb4se8"]
-
-  - formula: CoTa4Se8
-    decision: known
-    reason: "Studied altermagnet (ARPES, Nature Communications 2026)."
-    checks:
-      prior_altermagnet:
-        status: studied
-        sources: ["https://mason.gmu.edu/~imazin2/list/Milo", intercalated_tmd_am]
-
-  - formula: FeNb4S8
-    decision: known
-    reason: "Intercalated M1/4(Nb,Ta)X2 family is studied as altermagnets; Fe site order makes properties sample-dependent."
-    checks:
-      prior_altermagnet:
-        status: family
-        sources: [intercalated_tmd_am]
-      structure:
-        status: single_study
-        note: "magnetic properties sensitive to Fe site order"
-        sources: ["https://my.eng.utah.edu/~fliu/pdfs/Inorg Chem 2023 62 18179.pdf"]
-
-  - formula: Co7Nb25Se50
-    decision: known
-    reason: "Co-intercalated NbSe2: same studied altermagnet family as CoNb4Se8."
-    checks:
-      prior_altermagnet:
-        status: family
-        sources: [intercalated_tmd_am, "https://www.ornl.gov/publication/altermagnetism-layered-intercalated-transition-metal-dichalcogenide-conb4se8"]
-
-  - formula: CrNb4S8
-    decision: known
-    reason: "Intercalated TMD family studied as altermagnets."
-    checks:
-      prior_altermagnet:
-        status: family
-        sources: [intercalated_tmd_am]
-
-  - formula: Fe2Mo3O8
-    decision: known
-    reason: "Studied as a (bi-)altermagnet."
-    checks:
-      prior_altermagnet:
-        status: studied
-        sources: ["https://journals.aps.org/prb/abstract/10.1103/dqg4-6l7n", "https://arxiv.org/html/2512.00737v1"]
-
-  - formula: Co2Mo3O8
-    decision: known
-    reason: "Called an altermagnet candidate in a 2025 phonon study."
-    checks:
-      prior_altermagnet:
-        status: named
-        sources: ["https://opus.bibliothek.uni-augsburg.de/opus4/files/129046/129046.pdf"]
-
-  - formula: Ca2RuO4
-    decision: known
-    reason: "Studied altermagnet candidate (reviews and theory)."
-    checks:
-      prior_altermagnet:
-        status: studied
-        sources: ["https://iris.cnr.it/retrieve/f5c7bacd-4b3f-4046-9c7c-8dc307571f43/Cuono_2025_J._Phys.__Condens._Matter_37_053002.pdf", "https://pubs.rsc.org/en/content/articlehtml/2025/nr/d4nr04053h"]
-
-  - formula: CuFeS2
-    decision: known
-    reason: "Studied as an altermagnetic semiconductor."
-    checks:
-      prior_altermagnet:
-        status: studied
-        sources: ["https://arxiv.org/html/2503.21637v2"]
-
-  - formula: NiS2
-    decision: known
-    reason: "Used as the example of an achiral non-collinear altermagnet."
-    checks:
-      prior_altermagnet:
-        status: studied
-        sources: ["https://arxiv.org/html/2603.01329v1"]
-
-  - formula: La2Mn2Se2O3
-    decision: known
-    reason: "Studied d-wave altermagnet (PRM 2025)."
-    checks:
-      prior_altermagnet:
-        status: studied
-        sources: ["https://par.nsf.gov/servlets/purl/10574234"]
-
-  - formula: FeCO3
-    name: "siderite"
-    decision: known
-    reason: "Only theory calls it an altermagnet; strong Ising AFM with T_N 38 K and natural and synthetic crystals: a good control next to CoF2."
-    checks:
-      prior_altermagnet:
-        status: named
-        note: "theory only (DFT+DMFT, symmetry catalogues); no experiment on it as an altermagnet found"
-        sources: ["https://arxiv.org/pdf/2401.11065.pdf", calcite_am]
-      prior_field_selection:
-        status: none_found
-        checked: ["huang2026 Table IV"]
-      ising:
-        status: "yes"
-        note: "order parameter consistent with a highly anisotropic Ising-type system; classic Ising metamagnet"
-        sources: ["https://data.zhenzhi.com/details/1/1009855584", "https://scilit.com/publications/21612f9844c6c3c8ab6fb0ee993ced0e"]
-      samples:
-        status: single_crystals
-        note: "natural single crystals; impurity-free synthetic crystals grown (2018)"
-        sources: ["https://scilit.com/publications/21612f9844c6c3c8ab6fb0ee993ced0e", "https://zh.mindat.org/reference.php?id=154281"]
-      measurements:
-        status: "yes"
-        note: "T_N = 38.4 K; metamagnetism of siderite (J. Appl. Phys. 1963)"
-        sources: ["https://data.zhenzhi.com/details/1/1009855584", "https://scilit.com/publications/d6bee385d90533502fb6c79cb7670e81"]
-
-  - formula: CoF3
-    decision: known
-    reason: "Named among trigonal altermagnets (theory)."
-    checks:
-      prior_altermagnet:
-        status: named
-        sources: [calcite_am]
-
-  - formula: Fe2LiF6
-    decision: known
-    reason: "LiFe2F6 is a top candidate in the full-MAGNDATA altermagnet screen."
-    checks:
-      prior_altermagnet:
-        status: named
-        sources: [sufyan2026]
-
-  - formula: Al8CaFe4
-    decision: known
-    reason: "Ca(Al2Fe)4 is a top candidate in the full-MAGNDATA altermagnet screen."
-    checks:
-      prior_altermagnet:
-        status: named
-        sources: [sufyan2026]
-
-  - formula: CrTlO3
-    decision: known
-    reason: "Named in altermagnet catalogues; metastable high-pressure phase, powder only."
-    checks:
-      prior_altermagnet:
-        status: named
-        sources: [sufyan2026, "https://arxiv.org/pdf/2609.02767"]
-      samples:
-        status: powder_only
-        sources: ["https://arxiv.org/pdf/1702.04523"]
-
-  - formula: CrScO3
-    decision: known
-    reason: "Named in the altermagnet magnon catalogue; metastable high-pressure phase, powder only."
-    checks:
-      prior_altermagnet:
-        status: named
-        sources: [magnon_catalog]
-      samples:
-        status: powder_only
-        sources: ["https://arxiv.org/pdf/1702.04523"]
-
-  - formula: CrInO3
-    decision: known
-    reason: "Named in altermagnet catalogues; metastable high-pressure phase, powder only."
-    checks:
-      prior_altermagnet:
-        status: named
-        sources: [magnon_catalog, "https://arxiv.org/pdf/2609.02767"]
-      samples:
-        status: powder_only
-        sources: ["https://arxiv.org/pdf/1702.04523"]
-
-  - formula: Ba3NiRu2O9
-    decision: known
-    reason: "Band structure shown in 'Altermagnetism in 6H perovskites'."
-    checks:
-      prior_altermagnet:
-        status: named
-        sources: [h6_perovskites]
-
-  - formula: Ba3Ru2TbO9
-    decision: not_shortlisted
-    reason: "Tb4+ is an S-state ion (not Ising) and published magnetic structures disagree; 6H-perovskite family discussed as altermagnets."
-    checks:
-      prior_altermagnet:
-        status: family
-        sources: [h6_perovskites]
-      ising:
-        status: "no"
-        note: "Tb4+ 4f7, L = 0, S = 7/2"
-        sources: ["https://pubs.rsc.org/en/content/articlelanding/2025/tc/d5tc01652e"]
-      structure:
-        status: disputed
-        note: "moment directions differ between reports; the 2025 PRB says an earlier magnetic space group was inconsistent with the reported structure"
-        sources: ["https://journals.aps.org/prb/pdf/10.1103/pbtn-g5wz", "https://pubs.rsc.org/en/Content/ArticleLanding/2001/JM/B105134M"]
-
-  - formula: Ir2Nd2O7
-    decision: known
-    reason: "AIAO iridates are discussed as non-collinear counterparts of altermagnets; no altermagnetic subsystem by our decomposition."
-    checks:
-      prior_altermagnet:
-        status: named
-        sources: [aiao_iridates]
-
-  - formula: Eu2Ir2O7
-    decision: known
-    reason: "AIAO iridates are discussed as non-collinear counterparts of altermagnets."
-    checks:
-      prior_altermagnet:
-        status: named
-        sources: [aiao_iridates]
-
-  - formula: Ir2Yb2O7
-    decision: known
-    reason: "Pyrochlore iridate family discussed as non-collinear counterparts of altermagnets."
-    checks:
-      prior_altermagnet:
-        status: family
-        sources: [aiao_iridates]
-
-  - formula: MnYO3
-    decision: known
-    reason: "h-YMnO3 identified as a non-collinear 'beta-phase' of unconventional magnetism; magnetic structure long debated."
-    checks:
-      prior_altermagnet:
-        status: named
-        sources: ["https://arxiv.org/html/2601.01499v1"]
-      structure:
-        status: disputed
-        sources: ["https://journals.aps.org/prb/abstract/10.1103/n3q4-sjmq"]
-
-  - formula: MnPb2O4
-    decision: known
-    reason: "Pb2MnO4 used as an example of altermagnet-like spin textures in non-collinear AFMs."
-    checks:
-      prior_altermagnet:
-        status: named
-        sources: [radaelli2025]
-
-  - formula: IrMn3Ge
-    decision: known
-    reason: "Mn3Ir(Ge,Si) used as an example of altermagnet-like spin textures; no altermagnetic subsystem by our decomposition."
-    checks:
-      prior_altermagnet:
-        status: named
-        sources: [radaelli2025]
-
-  - formula: IrMn3Si
-    decision: known
-    reason: "Mn3Ir(Ge,Si) used as an example of altermagnet-like spin textures."
-    checks:
-      prior_altermagnet:
-        status: named
-        sources: [radaelli2025]
-
-  - formula: Nd2Zr2O7
-    decision: not_shortlisted
-    reason: "AIAO Ising pyrochlore with no altermagnetic subsystem; field control of AIAO domains along [111] already reported."
-    checks:
-      prior_field_selection:
-        status: observed
-        note: "AIAO domain structure controlled by a field along [111]"
-        sources: ["https://arxiv.org/pdf/1704.07600"]
-      ising:
-        status: "yes"
-        sources: ["https://arxiv.org/html/2401.15027v2"]
-
-  - formula: Nd2Sn2O7
-    decision: not_shortlisted
-    reason: "AIAO Ising pyrochlore (no altermagnetic subsystem); same physics as Nd2Zr2O7, where field selection is already seen."
-    checks:
-      ising:
-        status: "yes"
-        sources: ["https://arxiv.org/html/2401.15027v2"]
-
-  - formula: Hf2Nd2O7
-    decision: not_shortlisted
-    reason: "AIAO Ising pyrochlore (no altermagnetic subsystem); same physics as Nd2Zr2O7, where field selection is already seen."
-    checks:
-      ising:
-        status: "yes"
-        sources: ["https://arxiv.org/html/2401.15027v2"]
-
-  - formula: Sm2Ti2O7
-    decision: not_shortlisted
-    reason: "AIAO Ising pyrochlore (no altermagnetic subsystem); T_N 0.35 K; isotopically enriched crystal exists."
-    checks:
-      ising:
-        status: "yes"
-        sources: ["https://ornl.gov/publication/dipolar-octupolar-ising-antiferromagnetism-sm2ti2o7-moment-fragmentation-candidate"]
-      samples:
-        status: single_crystals
-        sources: ["https://ornl.gov/publication/dipolar-octupolar-ising-antiferromagnetism-sm2ti2o7-moment-fragmentation-candidate"]
-
-  - formula: Er2Ge2O7
-    decision: not_shortlisted
-    reason: "Local-Ising pyrogermanate (T_N 1.15 K) but no altermagnetic subsystem; a field-selection candidate outside the altermagnet question."
-    checks:
-      ising:
-        status: "yes"
-        sources: ["https://arxiv.org/pdf/1810.00446"]
-      measurements:
-        status: "yes"
-        note: "metamagnetic transition below 1 T; single-crystal neutron"
-        sources: ["https://arxiv.org/pdf/1810.00446"]
-
-  - formula: MnYbO3
-    decision: not_shortlisted
-    reason: "No altermagnetic subsystem by our decomposition; hexagonal manganite with Mn3+ (not Ising)."
-    checks:
-      samples:
-        status: single_crystals
-        sources: ["https://arxiv.org/pdf/1809.09370"]
-
-  - formula: Fe2Rb2As2O9
-    decision: not_shortlisted
-    reason: "Magnetization shows an uncompensated moment / weak ferromagnetism, at odds with the compensated structure."
-    checks:
-      prior_altermagnet:
-        status: none_found
-        checked: ["web: Fe2Rb2As2O9 OR Rb2Fe2O(AsO4)2 magnetic"]
-      measurements:
-        status: "yes"
-        note: "uncompensated magnetization at low field; earlier report of a weak ferromagnetic state near 25 K"
-        sources: ["https://www.ornl.gov/publication/complex-magnetic-behavior-sawtooth-fe-chains-rb2fe2oaso42", "https://sigmaaldrich.com/PR/en/tech-docs/paper/70806"]
-      samples:
-        status: single_crystals
-        sources: ["https://arxiv.org/pdf/1401.1539"]
-
-  - formula: Cu2Er2O5
-    decision: not_shortlisted
-    reason: "Mixed (one altermagnetic subsystem); only the 1991 magnetic study found, too little to judge."
-    checks:
-      prior_altermagnet:
-        status: none_found
-        checked: ["web: Er2Cu2O5 magnetic structure neutron Er Cu antiferromagnetic 28 K"]
-      structure:
-        status: single_study
-        sources: ["https://cod.psdi.ac.uk/1006085.cif@14"]
-
-  - formula: Tb3Ge5
-    decision: not_shortlisted
-    reason: "Mixed (one altermagnetic subsystem); only the 1989 structure paper, no other literature found."
-    checks:
-      prior_altermagnet:
-        status: none_found
-        checked: ["web: Tb3Ge5 antiferromagnet magnetic structure"]
-
-  - formula: ErGe2
-    decision: not_shortlisted
-    reason: "Actually ErGe1.83 (Ge-deficient, disordered); one 1997 powder study."
-    checks:
-      structure:
-        status: single_study
-        note: "ErGe2-x with x = 0.17, Cmc21"
-        sources: ["https://eprints.soton.ac.uk/256321/1/oleksyn53.pdf"]
-
-  - formula: HoTm4
-    decision: not_shortlisted
-    reason: "Random Ho-Tm alloy (MAGNDATA entry is an ordered model) with competing Ho/Tm anisotropies."
-    checks:
-      structure:
-        status: single_study
-        note: "Ho favours the basal plane, Tm the c axis"
-        sources: ["https://www.fys.ku.dk/~jjensen/Book/HoTmalloys.pdf", "https://orbit.dtu.dk/en/publications/magnetic-phase-diagram-of-hosubxsubtmsub1subsub-subsubxsub-alloys/"]
-
-  - formula: BaMn2NdO6
-    decision: not_shortlisted
-    reason: "Mn moments (not Ising), T_N 235 K, crystal structure controversial."
-    checks:
-      prior_altermagnet:
-        status: none_found
-        checked: ["web: NdBaMn2O6 magnetic structure Physical Review B 2025 altermagnet"]
-      structure:
-        status: disputed
-        sources: ["https://zaguan.unizar.es/record/145613/files/texto_completo.pdf", "https://journals.aps.org/prb/abstract/10.1103/y4sd-sl69"]
-
-  - formula: Mn2O3
-    decision: not_shortlisted
-    reason: "Magnetic structure described as not completely solved; Mn3+ not Ising."
-    checks:
-      prior_altermagnet:
-        status: none_found
-        checked: ["web: Mn2O3 bixbyite altermagnet"]
-      structure:
-        status: disputed
-        sources: ["https://ar5iv.labs.arxiv.org/html/1211.6960"]
-
-  - formula: Bi2NiO2F4
-    decision: not_shortlisted
-    reason: "Ni2+ (not Ising), T_N 45 K, powder Aurivillius oxyfluoride; little magnetic data found."
-    checks:
-      prior_altermagnet:
-        status: none_found
-        checked: ["web: Bi2NiO2F4 magnetic structure antiferromagnet"]
-
-  - formula: Fe2SiO4
-    decision: not_reviewed
-    priority: next
-    reason: "Fayalite: collinear below 65 K, canted below 23 K; Fe2+ anisotropy and altermagnet label not checked yet."
-    checks:
-      structure:
-        status: confirmed
-        note: "recent high-resolution neutron agrees with previous studies"
-        sources: ["https://epubs.stfc.ac.uk/work/54374102"]
-
-  # ---- not reviewed yet, or set aside on pipeline facts alone ----
-
-  - formula: Ba5Co5O13Cl
-    decision: not_reviewed
-    priority: next
-    reason: Co or Fe compound that may be strongly anisotropic; review in the next batch.
-
-  - formula: CaCo2TeO6
-    decision: not_reviewed
-    priority: next
-    reason: Co or Fe compound that may be strongly anisotropic; review in the next batch.
-
-  - formula: Co2SiO4
-    decision: not_reviewed
-    priority: next
-    reason: Co or Fe compound that may be strongly anisotropic; review in the next batch.
-
-  - formula: Co6Te4H3O19
-    decision: not_reviewed
-    priority: next
-    reason: Co or Fe compound that may be strongly anisotropic; review in the next batch.
-
-  - formula: CoNa3C2O6Cl
-    decision: not_reviewed
-    priority: next
-    reason: Co or Fe compound that may be strongly anisotropic; review in the next batch.
-
-  - formula: CoSO4
-    decision: not_reviewed
-    priority: next
-    reason: Co or Fe compound that may be strongly anisotropic; review in the next batch.
-
-  - formula: CoSrVHO5
-    decision: not_reviewed
-    priority: next
-    reason: Co or Fe compound that may be strongly anisotropic; review in the next batch.
-
-  - formula: Cs2Fe2Mo3O12
-    decision: not_reviewed
-    priority: next
-    reason: Co or Fe compound that may be strongly anisotropic; review in the next batch.
-
-  - formula: CuFePO5
-    decision: not_reviewed
-    priority: next
-    reason: Co or Fe compound that may be strongly anisotropic; review in the next batch.
-
-  - formula: Fe2NH4F6
-    decision: not_reviewed
-    priority: next
-    reason: Co or Fe compound that may be strongly anisotropic; review in the next batch.
-
-  - formula: Fe2PO5
-    decision: not_reviewed
-    priority: next
-    reason: Co or Fe compound that may be strongly anisotropic; review in the next batch.
-
-  - formula: Fe2SiS4
-    decision: not_reviewed
-    priority: next
-    reason: Co or Fe compound that may be strongly anisotropic; review in the next batch.
-
-  - formula: Fe4K2O7
-    decision: not_reviewed
-    priority: next
-    reason: Co or Fe compound that may be strongly anisotropic; review in the next batch.
-
-  - formula: FeNiPO5
-    decision: not_reviewed
-    priority: next
-    reason: Co or Fe compound that may be strongly anisotropic; review in the next batch.
-
-  - formula: FeZnH4O2F5
-    decision: not_reviewed
-    priority: next
-    reason: Co or Fe compound that may be strongly anisotropic; review in the next batch.
-
-  - formula: CeMn2Ge4O12
-    decision: not_reviewed
-    reason: 3d or 4d/5d ion not expected to be Ising; lower priority, not reviewed yet.
-
-  - formula: CoMn3Ge
-    decision: not_reviewed
-    reason: 3d or 4d/5d ion not expected to be Ising; lower priority, not reviewed yet.
-
-  - formula: CrLuWO6
-    decision: not_reviewed
-    reason: 3d or 4d/5d ion not expected to be Ising; lower priority, not reviewed yet.
-
-  - formula: CrNiO4
-    decision: not_reviewed
-    reason: 3d or 4d/5d ion not expected to be Ising; lower priority, not reviewed yet.
-
-  - formula: Cu2Y2O5
-    decision: not_reviewed
-    reason: 3d or 4d/5d ion not expected to be Ising; lower priority, not reviewed yet.
-
-  - formula: Mn2ZrGe4O12
-    decision: not_reviewed
-    reason: 3d or 4d/5d ion not expected to be Ising; lower priority, not reviewed yet.
-
-  - formula: Mn3RhGe
-    decision: not_reviewed
-    reason: 3d or 4d/5d ion not expected to be Ising; lower priority, not reviewed yet.
-
-  - formula: MnNa2C6H8O10
-    decision: not_reviewed
-    reason: 3d or 4d/5d ion not expected to be Ising; lower priority, not reviewed yet.
-
-  - formula: NiPbO3
-    decision: not_reviewed
-    reason: 3d or 4d/5d ion not expected to be Ising; lower priority, not reviewed yet.
-
-  - formula: NiTe2O5
-    decision: not_reviewed
-    reason: 3d or 4d/5d ion not expected to be Ising; lower priority, not reviewed yet.
-
-  - formula: Cr10Nd9SrO30
-    decision: not_shortlisted
-    reason: 'Doped or mixed-site structure: disorder broadens the transition, which confounds the broadening measurement.'
-
-  - formula: Cr20Nd17Sr3O60
-    decision: not_shortlisted
-    reason: 'Doped or mixed-site structure: disorder broadens the transition, which confounds the broadening measurement.'
-
-  - formula: Cr20Nd19SrO60
-    decision: not_shortlisted
-    reason: 'Doped or mixed-site structure: disorder broadens the transition, which confounds the broadening measurement.'
-
-  - formula: FeHo100Mn99O300
-    decision: not_shortlisted
-    reason: 'Doped or mixed-site structure: disorder broadens the transition, which confounds the broadening measurement.'
-
-  - formula: FeHo20Mn19O60
-    decision: not_shortlisted
-    reason: 'Doped or mixed-site structure: disorder broadens the transition, which confounds the broadening measurement.'
-
-  - formula: NbNd2ScO7
-    decision: not_shortlisted
-    reason: 'Doped or mixed-site structure: disorder broadens the transition, which confounds the broadening measurement.'
-
-  - formula: Bi19Fe20HoO60
-    decision: not_shortlisted
-    reason: 'Doped or mixed-site structure: disorder broadens the transition, which confounds the broadening measurement.'
-
-  - formula: Bi256Cr523Fe477La744O3000
-    decision: not_shortlisted
-    reason: 'Doped or mixed-site structure: disorder broadens the transition, which confounds the broadening measurement.'
-
-  - formula: Bi9Fe10HoO30
-    decision: not_shortlisted
-    reason: 'Doped or mixed-site structure: disorder broadens the transition, which confounds the broadening measurement.'
-
-  - formula: Co10Er3Sr7O30
-    decision: not_shortlisted
-    reason: 'Doped or mixed-site structure: disorder broadens the transition, which confounds the broadening measurement.'
-
-  - formula: Co10Ho3Sr7O30
-    decision: not_shortlisted
-    reason: 'Doped or mixed-site structure: disorder broadens the transition, which confounds the broadening measurement.'
-
-  - formula: Co10Sr7Tb3O30
-    decision: not_shortlisted
-    reason: 'Doped or mixed-site structure: disorder broadens the transition, which confounds the broadening measurement.'
-
-  - formula: Fe151Mn149B100O500
-    decision: not_shortlisted
-    reason: 'Doped or mixed-site structure: disorder broadens the transition, which confounds the broadening measurement.'
-
-  - formula: Fe30La5Sr35O75F26
-    decision: not_shortlisted
-    reason: 'Doped or mixed-site structure: disorder broadens the transition, which confounds the broadening measurement.'
-
-  - formula: Ba2CrReO6
-    decision: not_shortlisted
-    reason: 'Doped or mixed-site structure: disorder broadens the transition, which confounds the broadening measurement.'
-
-  - formula: Ba3Cr3ReO9
-    decision: not_shortlisted
-    reason: 'Doped or mixed-site structure: disorder broadens the transition, which confounds the broadening measurement.'
-
-  - formula: Cu823Mn1177As1000
-    decision: not_shortlisted
-    reason: 'Doped or mixed-site structure: disorder broadens the transition, which confounds the broadening measurement.'
-
-  - formula: Mg6Ni44Pb25V50O200
-    decision: not_shortlisted
-    reason: 'Doped or mixed-site structure: disorder broadens the transition, which confounds the broadening measurement.'
-
-  - formula: Mn250Nd68Sr125Tb57O750
-    decision: not_shortlisted
-    reason: 'Doped or mixed-site structure: disorder broadens the transition, which confounds the broadening measurement.'
-
-  - formula: Mn500Nd193Sr250Tb57O1500
-    decision: not_shortlisted
-    reason: 'Doped or mixed-site structure: disorder broadens the transition, which confounds the broadening measurement.'
-
-
-  # ---- compounds whose degree >= 3 phase is a low-temperature phase (added after the grouping fix) ----
-
-  - formula: CeFeO3
-    decision: not_reviewed
-    priority: next
-    reason: Rare-earth (4f) ordering in a degree >= 3 low-temperature phase; review in the next batch.
-
-  - formula: CrErO3
-    decision: not_reviewed
-    priority: next
-    reason: Rare-earth (4f) ordering in a degree >= 3 low-temperature phase; review in the next batch.
-
-  - formula: CrLaO3
-    decision: not_reviewed
-    reason: 3d or 4d/5d ion not expected to be Ising; lower priority, not reviewed yet.
-
-  - formula: CrSmO3
-    decision: not_reviewed
-    priority: next
-    reason: Rare-earth (4f) ordering in a degree >= 3 low-temperature phase; review in the next batch.
-
-  - formula: CuC4N3H9O6
-    decision: not_reviewed
-    reason: 3d or 4d/5d ion not expected to be Ising; lower priority, not reviewed yet.
-
-  - formula: DyFeO3
-    decision: known
-    reason: Low-temperature (Gamma1, below the Morin transition) phase already in Huang et al. Table IV; also a top candidate in the full-MAGNDATA altermagnet screen.
-    checks:
-      prior_altermagnet:
-        status: named
-        sources:
-        - sufyan2026
-        - huang2026
-      prior_field_selection:
-        status: proposed
-        sources:
-        - huang2026
-
-  - formula: HoMnO3
-    decision: not_reviewed
-    priority: next
-    reason: Rare-earth (4f) ordering in a degree >= 3 low-temperature phase; review in the next batch.
-
-  - formula: KMnF3
-    decision: known
-    reason: Tetragonal AFM phase (degree 5) already in Huang et al. Table IV.
-    checks:
-      prior_altermagnet:
-        status: named
-        sources:
-        - huang2026
-      prior_field_selection:
-        status: proposed
-        sources:
-        - huang2026
-
-  - formula: Mn2GeO4
-    decision: not_reviewed
-    reason: 3d or 4d/5d ion not expected to be Ising; lower priority, not reviewed yet.
-
-  - formula: TmVO3
-    decision: not_reviewed
-    priority: next
-    reason: Rare-earth (4f) ordering in a degree >= 3 low-temperature phase; review in the next batch.
+
+- formula: Er3Ga5O12
+  name: erbium gallium garnet (ErGG)
+  decision: shortlist
+  tier: 1
+  reason: DAG-like six-sublattice Ising garnet; Ising along local [100]; no altermagnet label found; T_N 0.8 K needs a 3He stage.
+  checks:
+    prior_altermagnet:
+      status: none_found
+      checked:
+      - 'web: dysprosium aluminum garnet altermagnet'
+      - 'web: garnet noncollinear altermagnetism rare-earth gallium garnet spin group'
+    prior_field_selection:
+      status: none_found
+      checked:
+      - huang2026 Table IV
+    ising:
+      status: 'yes'
+      note: Er3+ ground doublet with strong Ising anisotropy along local [100]; six-sublattice Ising AFM
+      sources:
+      - https://ornl.gov/publication/crystal-fields-and-magnetic-structure-ising-antiferromagnet-er3ga5o12
+      - https://arxiv.org/pdf/1905.03687
+    samples:
+      status: single_crystals
+      note: Er3+xGa5-xO12 series reported as polycrystals and single crystals
+      sources:
+      - https://pdf.arxiv.org/pdf/2306.11854
+    measurements:
+      status: 'yes'
+      note: susceptibility and heat capacity show long-range order at 0.8 K
+      sources:
+      - https://arxiv.org/abs/1905.03687v2
+    structure:
+      status: single_study
+      note: neutron powder diffraction (Cai et al., PRB 100, 184415 (2019))
+      sources:
+      - https://arxiv.org/pdf/1905.03687
+
+- formula: Al5Tb3O12
+  name: terbium aluminum garnet (TbAG)
+  decision: shortlist
+  tier: 1
+  reason: Same AFA order as DAG at T_N 1.35 K; Al garnets have stronger Ising anisotropy; no altermagnet label found.
+  checks:
+    prior_altermagnet:
+      status: none_found
+      checked:
+      - 'web: dysprosium aluminum garnet altermagnet'
+      - 'web: garnet noncollinear altermagnetism rare-earth gallium garnet spin group'
+    prior_field_selection:
+      status: none_found
+      checked:
+      - huang2026 Table IV
+    ising:
+      status: 'yes'
+      note: higher T_N of Ln3Al5O12 (Ln = Tb, Dy, Ho) attributed to stronger Ising anisotropy
+      sources:
+      - garnets2017
+    samples:
+      status: unknown
+    measurements:
+      status: 'yes'
+      note: AFA ordering at T_N = 1.35 K from earlier magnetic and neutron studies (reviewed in garnets2017)
+      sources:
+      - garnets2017
+    structure:
+      status: single_study
+      note: MAGNDATA 0.744 from a 1969 neutron study (Acta Cryst. B, doi 10.1107/S0567740869004833)
+      sources:
+      - garnets2017
+
+- formula: Al5Ho3O12
+  name: holmium aluminum garnet (HoAG)
+  decision: shortlist
+  tier: 1
+  reason: AFA garnet like DAG; Ising-type Al garnet; single crystals studied; T_N about 0.85-0.95 K needs a 3He stage.
+  checks:
+    prior_altermagnet:
+      status: none_found
+      checked:
+      - 'web: dysprosium aluminum garnet altermagnet'
+      - 'web: garnet noncollinear altermagnetism rare-earth gallium garnet spin group'
+    prior_field_selection:
+      status: none_found
+      checked:
+      - huang2026 Table IV
+    ising:
+      status: 'yes'
+      note: stronger Ising anisotropy in Ln3Al5O12 (Ln = Tb, Dy, Ho)
+      sources:
+      - garnets2017
+    samples:
+      status: single_crystals
+      note: specific heat of single crystals
+      sources:
+      - https://peeref.com/works/73869839
+    measurements:
+      status: 'yes'
+      note: specific-heat peaks at 0.839 K (AFM) and 0.220 K (possible quadrupole order)
+      sources:
+      - https://peeref.com/works/73869839
+    structure:
+      status: single_study
+      note: MAGNDATA 0.743 from a 1969 neutron study; second transition at 0.22 K may complicate the low-T state
+      sources:
+      - https://peeref.com/works/73869839
+
+- formula: Er2O3
+  name: erbium sesquioxide (bixbyite)
+  decision: shortlist
+  tier: 1
+  reason: Highest T_N of the pure rare-earth candidates (3.4 K, above DAG); single crystals; field effects seen but never detailed; no altermagnet label found.
+  checks:
+    prior_altermagnet:
+      status: none_found
+      checked:
+      - 'web: Er2O3 altermagnet OR altermagnetic bixbyite'
+    prior_field_selection:
+      status: none_found
+      checked:
+      - huang2026 Table IV
+    ising:
+      status: partial
+      note: C3i-site moments lie along the local <111> axis; anisotropy of the 24 C2 sites not established in the sources found
+      sources:
+      - https://www.scilit.net/publications/4d928b440a2120f987baea9c04384855
+      - https://meetings-archive.aps.org/mar/2024/z61/9
+    samples:
+      status: single_crystals
+      note: neutron diffraction on single crystals and powders (Moon et al. 1967)
+      sources:
+      - https://scilit.com/publications/4d928b440a2120f987baea9c04384855
+    measurements:
+      status: 'yes'
+      note: T_N 3.36-3.4 K; complex magnetic-field effects observed but not reported in detail
+      sources:
+      - https://www.scilit.net/publications/4d928b440a2120f987baea9c04384855
+      - https://arxiv.org/pdf/cond-mat/0403258
+    structure:
+      status: single_study
+      note: noncollinear model from 1967 neutron data; recent work is theory only
+      sources:
+      - https://www.scilit.net/publications/4d928b440a2120f987baea9c04384855
+      - https://arxiv.org/abs/2504.07234
+
+- formula: ErLaO3
+  name: LaErO3 (ordered perovskite)
+  decision: shortlist
+  tier: 1
+  reason: Four Ising Er sublattices, T_N 2.4 K (4He range); T_N shift depends on field direction; no altermagnet label found.
+  checks:
+    prior_altermagnet:
+      status: none_found
+      checked:
+      - 'web: LaErO3 altermagnet'
+    prior_field_selection:
+      status: none_found
+      checked:
+      - huang2026 Table IV
+    ising:
+      status: 'yes'
+      note: metamagnetism with four Ising lattices seen by neutron diffraction at 1.3 K
+      sources:
+      - https://www.bohrium.com/scholar/34535298/P._Pataud
+    samples:
+      status: powder_only
+      note: only powder neutron studies found; perovskite phase exists in a narrow 45-51 mol% Er2O3 range
+      sources:
+      - https://www.pubmed.gov/26796300/
+      - https://edisciplinas.usp.br/mod/resource/view.php?id=3194599
+    measurements:
+      status: 'yes'
+      note: T_N 2.4 K; lowering of T_N in field depends on field direction
+      sources:
+      - https://www.bohrium.com/scholar/34535298/P._Pataud
+    structure:
+      status: confirmed
+      note: 1970s neutron work and a 2016 powder-neutron refinement (GxCyAz, 6.78 muB)
+      sources:
+      - https://www.pubmed.gov/26796300/
+      - https://www.bohrium.com/scholar/34535298/P._Pataud
+
+- formula: CoNdO3
+  name: NdCoO3 (Nd order with nonmagnetic low-spin Co3+)
+  decision: known
+  reason: Listed as an altermagnet in the Chen et al. (Nature 2025) catalogue; no dedicated study found.
+  checks:
+    prior_altermagnet:
+      status: named
+      note: listed as an altermagnet in Chen et al. 2025, Supplementary Table XXIX (MAGNDATA 0.784); no paper names NdCoO3; orthorhombic perovskites are discussed as altermagnets in general
+      sources:
+      - perovskite_am
+      - magnon_catalog
+      checked:
+      - 'web: NdCoO3 altermagnet'
+    prior_field_selection:
+      status: none_found
+      checked:
+      - huang2026 Table IV
+    ising:
+      status: unknown
+    samples:
+      status: powder_only
+      note: only powder work found (neutron below 1 K; synthesis studies)
+      sources:
+      - https://zy.taila03991.ts.net/files/pdf/0.783
+    measurements:
+      status: 'yes'
+      note: Nd orders at T_N = 1.20 K; Co3+ low-spin diamagnetic
+      sources:
+      - https://fmc0.unizar.es/people/bartolom/documents/bartolome_JAP05b.pdf
+    structure:
+      status: single_study
+      note: powder neutron below 1 K (Physica B 234-236, 632 (1997)); copy found only on an unofficial mirror
+      sources:
+      - https://zy.taila03991.ts.net/files/pdf/0.783
+
+- formula: Ga5Tb3O12
+  name: terbium gallium garnet (TGG)
+  decision: shortlist
+  tier: 2
+  reason: AFA garnet with strong easy-axis anisotropy; no altermagnet label found; T_N 0.25 K needs a dilution fridge.
+  checks:
+    prior_altermagnet:
+      status: none_found
+      checked:
+      - 'web: dysprosium aluminum garnet altermagnet'
+      - 'web: garnet noncollinear altermagnetism rare-earth gallium garnet spin group'
+    prior_field_selection:
+      status: none_found
+      checked:
+      - huang2026 Table IV
+    ising:
+      status: 'yes'
+      note: strong easy-axis anisotropy along a local two-fold axis (quasidoublet ground state)
+      sources:
+      - https://arxiv.org/pdf/1910.08570
+    samples:
+      status: single_crystals
+      note: single crystals used in ADR studies
+      sources:
+      - https://pdf.arxiv.org/pdf/2204.01752
+    measurements:
+      status: 'yes'
+      note: susceptibility and magnetization; AFA order below 0.25 K
+      sources:
+      - https://arxiv.org/abs/1910.08570
+      - garnets2017
+    structure:
+      status: confirmed
+      note: two MAGNDATA entries (0.742, 0.746) from independent studies
+      sources:
+      - https://arxiv.org/abs/1910.08570
+
+- formula: Ga5Ho3O12
+  name: holmium gallium garnet (HoGG)
+  decision: shortlist
+  tier: 2
+  reason: Ising garnet with AFA order; no altermagnet label found; T_N 0.15-0.19 K needs a dilution fridge.
+  checks:
+    prior_altermagnet:
+      status: none_found
+      checked:
+      - 'web: dysprosium aluminum garnet altermagnet'
+      - 'web: garnet noncollinear altermagnetism rare-earth gallium garnet spin group'
+    prior_field_selection:
+      status: none_found
+      checked:
+      - huang2026 Table IV
+    ising:
+      status: 'yes'
+      note: isothermal magnetization typical of Ising Ho3+ spins
+      sources:
+      - https://arxiv.org/pdf/1710.05083
+    samples:
+      status: unknown
+    measurements:
+      status: 'yes'
+      note: bulk magnetic measurements and neutron diffraction; AFA order below 0.19 K
+      sources:
+      - garnets2017
+    structure:
+      status: single_study
+      note: MAGNDATA 0.745 from a 1977 study
+      sources:
+      - garnets2017
+
+- formula: Dy3Ga5O12
+  name: dysprosium gallium garnet (DGG)
+  decision: shortlist
+  tier: 2
+  reason: DAG-type order but quasi-planar (not Ising) anisotropy; no altermagnet label found; T_N 0.37 K.
+  checks:
+    prior_altermagnet:
+      status: none_found
+      checked:
+      - 'web: dysprosium aluminum garnet altermagnet'
+      - 'web: garnet noncollinear altermagnetism rare-earth gallium garnet spin group'
+    prior_field_selection:
+      status: none_found
+      checked:
+      - huang2026 Table IV
+    ising:
+      status: 'no'
+      note: crystal-field studies suggest quasi-planar anisotropy, unlike DAG
+      sources:
+      - garnets2017
+    samples:
+      status: single_crystals
+      note: single crystals used in ADR studies
+      sources:
+      - https://pdf.arxiv.org/pdf/2204.01752
+    measurements:
+      status: 'yes'
+      note: sharp heat-capacity transition at 0.373 K
+      sources:
+      - garnets2017
+    structure:
+      status: single_study
+      note: neutron diffraction at 0.07 K
+      sources:
+      - garnets2017
+
+- formula: Fe2RbF6
+  name: RbFe2+Fe3+F6 (charge-ordered pyrochlore-related fluoride)
+  decision: shortlist
+  tier: 2
+  reason: Every subsystem altermagnetic (DAG-type), T_N 16 K, small single crystals; no altermagnet label found; Fe anisotropy unclear.
+  checks:
+    prior_altermagnet:
+      status: none_found
+      checked:
+      - 'web: RbFe2F6 altermagnet'
+    prior_field_selection:
+      status: none_found
+      checked:
+      - huang2026 Table IV
+    ising:
+      status: unknown
+      note: Fe2+ (S = 2) and Fe3+ (S = 5/2); Fe3+ is an S-state ion
+      sources:
+      - https://arxiv.org/pdf/1807.09605
+    samples:
+      status: single_crystals
+      note: small hydrothermal single crystals, co-aligned for neutron spectroscopy
+      sources:
+      - https://arxiv.org/pdf/1807.09605
+    measurements:
+      status: 'yes'
+      note: 'magnetometry: theta_CW = -270 K, frustrated, orders at 16 K'
+      sources:
+      - https://pubs.rsc.org/en/Content/ArticleLanding/2012/SC/C2SC00765G
+    structure:
+      status: confirmed
+      note: powder neutron (2012) and single-crystal neutron spectroscopy (2018) agree on the ordered moments
+      sources:
+      - https://pubs.rsc.org/en/Content/ArticleLanding/2012/SC/C2SC00765G
+      - https://arxiv.org/pdf/1807.09605
+
+- formula: Fe2SiSe4
+  name: olivine-type selenide with a sawtooth Fe lattice
+  decision: shortlist
+  tier: 2
+  reason: Every subsystem altermagnetic (DAG-type) in the 50-110 K phase; single crystals with axis-resolved magnetization; no altermagnet label found.
+  checks:
+    prior_altermagnet:
+      status: none_found
+      checked:
+      - 'web: Fe2SiSe4 altermagnet'
+    prior_field_selection:
+      status: none_found
+      checked:
+      - huang2026 Table IV
+    ising:
+      status: unknown
+      note: low-T transition attributed to spin-orbit manifold on Fe sites
+      sources:
+      - https://www.aminer.org/pub/6524383b939a5f408241428b/multiple-magnetic-transitions-and-complex-magnetic-structures-in-fe-sub-sub-sise
+    samples:
+      status: single_crystals
+      sources:
+      - https://arxiv.org/pdf/2303.13224
+    measurements:
+      status: 'yes'
+      note: transitions at 110 K (AFM), 50 K (ferrimagnetic-like) and 25 K; the screened structure is the 50-110 K phase only
+      sources:
+      - https://arxiv.org/pdf/2303.13224
+    structure:
+      status: single_study
+      note: neutron diffraction, PRB 107, 224423 (2023)
+      sources:
+      - https://www.aminer.org/pub/6524383b939a5f408241428b/multiple-magnetic-transitions-and-complex-magnetic-structures-in-fe-sub-sub-sise
+
+- formula: BaCuTe2O6
+  name: BaCuTe2O6 (quantum magnet)
+  decision: shortlist
+  tier: 2
+  reason: Every subsystem altermagnetic (DAG-type), T_N 6.3 K, large single crystals; no altermagnet label found; S = 1/2 Heisenberg, not Ising.
+  checks:
+    prior_altermagnet:
+      status: none_found
+      checked:
+      - 'web: SrCuTe2O6 OR BaCuTe2O6 magnetic order neutron altermagnet'
+    prior_field_selection:
+      status: none_found
+      checked:
+      - huang2026 Table IV (lists the Sr analogue only)
+    ising:
+      status: 'no'
+      note: Cu2+ S = 1/2 chains (Heisenberg)
+      sources:
+      - https://web3.arxiv.org/pdf/2102.07490
+    samples:
+      status: single_crystals
+      note: large single crystal (15.8 mm long)
+      sources:
+      - https://web3.arxiv.org/pdf/2102.07490
+    measurements:
+      status: 'yes'
+      note: theta_CW about -33 K, long-range order at 6.3 K; signatures of weak spin canting reported (check against the compensated structure)
+      sources:
+      - https://web3.arxiv.org/pdf/2102.07490
+      - https://web3.arxiv.org/pdf/2102.08046
+    structure:
+      status: single_study
+      note: neutron diffraction, PRB 103, 094417 (2021)
+      sources:
+      - https://core.ac.uk/download/516390385.pdf
+
+- formula: CrHoWO6
+  name: HoCrWO6 (polar oxide)
+  decision: shortlist
+  tier: 2
+  reason: Mixed (one altermagnetic subsystem); T_N 24.5 K; no altermagnet label found; powder only, Ho anisotropy not established.
+  checks:
+    prior_altermagnet:
+      status: none_found
+      checked:
+      - 'web: HoCrWO6 magnetic structure neutron diffraction polar magnet'
+    prior_field_selection:
+      status: none_found
+      checked:
+      - huang2026 Table IV
+    ising:
+      status: unknown
+    samples:
+      status: powder_only
+      note: solid-state synthesis
+      sources:
+      - https://digitalcommons.kennesaw.edu/undergradsymposiumksu/spring2020/presentations/153
+    measurements:
+      status: 'yes'
+      note: AFM transition at 24.5 K; magnetocaloric entropy change
+      sources:
+      - https://ornl.gov/publication/crystal-and-magnetic-structure-polar-oxide-hocrwo6
+    structure:
+      status: single_study
+      note: 'neutron diffraction: Cr A-type collinear along b, Ho non-coplanar'
+      sources:
+      - https://ornl.gov/publication/crystal-and-magnetic-structure-polar-oxide-hocrwo6
+
+- formula: Al5Dy3O12
+  name: dysprosium aluminum garnet (DAG)
+  decision: known
+  reason: 'Reference material: Ising, induced staggered field observed in 1974; already measured at UCSC.'
+  checks:
+    prior_altermagnet:
+      status: none_found
+      note: identified as an altermagnet in our own proposal (unpublished)
+      checked:
+      - 'web: dysprosium aluminum garnet altermagnet'
+    prior_field_selection:
+      status: observed
+      note: external field couples linearly to the staggered magnetization (Blume et al., PRL 32, 544 (1974)); induced staggered fields analysed in PRB 15, 4516 (1977)
+      sources:
+      - https://ui.adsabs.harvard.edu/abs/1974PhRvL..32..544B/abstract
+      - https://inis.iaea.org/records/02e80-bne74
+    ising:
+      status: 'yes'
+      note: Kramers doublet about 100 K below excited states; Ising along local axes
+      sources:
+      - https://arxiv.org/pdf/1411.0384
+    samples:
+      status: single_crystals
+      note: measured at UCSC
+    measurements:
+      status: 'yes'
+      sources:
+      - https://scilit.com/publications/0ffa21e1b732a2d126fff60f35bb5591
+    structure:
+      status: confirmed
+      sources:
+      - https://ui.adsabs.harvard.edu/abs/1965PhRv..138..176H/abstract
+      - garnets2017
+
+- formula: CoF2
+  decision: known
+  reason: Studied altermagnet (rutile); already measured at UCSC; piezomagnetism is a confound.
+  checks:
+    prior_altermagnet:
+      status: studied
+      sources:
+      - https://journal.hep.com.cn/fop/EN/10.15302/frontphys.2025.064204
+      - https://arxiv.org/pdf/2608.24227
+      - magnon_catalog
+    prior_field_selection:
+      status: none_found
+      checked:
+      - huang2026 Table IV (lists MnF2, not CoF2)
+
+- formula: MnF2
+  decision: known
+  reason: Canonical altermagnet; field selection already worked out by Huang et al. (Table IV).
+  checks:
+    prior_altermagnet:
+      status: studied
+      sources:
+      - https://arxiv.org/pdf/2601.19343
+      - https://arxiv.org/pdf/2610.37770
+      - magnon_catalog
+    prior_field_selection:
+      status: proposed
+      sources:
+      - huang2026
+
+- formula: CrSb
+  decision: known
+  reason: Well-studied room-temperature altermagnet; in Huang et al. Table IV.
+  checks:
+    prior_altermagnet:
+      status: studied
+      sources:
+      - https://www.nature.com/articles/s41467-024-46476-5
+      - magnon_catalog
+    prior_field_selection:
+      status: proposed
+      sources:
+      - huang2026
+
+- formula: RuO2
+  decision: known
+  reason: Studied altermagnet candidate whose magnetism is disputed.
+  checks:
+    prior_altermagnet:
+      status: studied
+      sources:
+      - https://journal.hep.com.cn/fop/EN/10.15302/frontphys.2025.064204
+      - magnon_catalog
+    structure:
+      status: disputed
+      note: later studies found RuO2 non-magnetic
+      sources:
+      - https://en.wikipedia.org/wiki/Altermagnetism
+
+- formula: MnTe2
+  decision: known
+  reason: Non-collinear (plaid) spin splitting observed; in Huang et al. Table IV.
+  checks:
+    prior_altermagnet:
+      status: studied
+      sources:
+      - https://www.nature.com/articles/s41586-024-07023-w
+      - https://arxiv.org/pdf/2607.02114
+    prior_field_selection:
+      status: proposed
+      sources:
+      - huang2026
+
+- formula: Ba2MnSi2O7
+  decision: known
+  reason: Degree-5 example already in Huang et al. Table IV.
+  checks:
+    prior_altermagnet:
+      status: named
+      note: listed as an altermagnet in Chen et al. 2025, Supplementary Table XXIX (MAGNDATA 0.229)
+      sources:
+      - huang2026
+      - magnon_catalog
+    prior_field_selection:
+      status: proposed
+      sources:
+      - huang2026
+
+- formula: Ho2Ge2O7
+  decision: known
+  reason: Degree-5 non-collinear example already in Huang et al. Table IV.
+  checks:
+    prior_altermagnet:
+      status: named
+      note: listed as a non-collinear AFM by Huang et al.
+      sources:
+      - huang2026
+    prior_field_selection:
+      status: proposed
+      sources:
+      - huang2026
+
+- formula: CuSrTe2O6
+  decision: known
+  reason: Degree-9 example already in Huang et al. Table IV.
+  checks:
+    prior_altermagnet:
+      status: named
+      sources:
+      - huang2026
+    prior_field_selection:
+      status: proposed
+      sources:
+      - huang2026
+    samples:
+      status: single_crystals
+      sources:
+      - https://arxiv.org/pdf/2007.03268v1
+
+- formula: Cd2Os2O7
+  decision: known
+  reason: AIAO 5d pyrochlore already in Huang et al. Table IV.
+  checks:
+    prior_altermagnet:
+      status: named
+      sources:
+      - huang2026
+      - aiao_iridates
+    prior_field_selection:
+      status: proposed
+      sources:
+      - huang2026
+
+- formula: Al3Pt6Tb
+  decision: known
+  reason: The MAGNDATA source paper itself calls TbPt6Al3 a g-wave altermagnet.
+  checks:
+    prior_altermagnet:
+      status: studied
+      sources:
+      - https://journals.aps.org/prb/abstract/10.1103/z1dg-d5fx
+    samples:
+      status: single_crystals
+      sources:
+      - https://journals.aps.org/prb/abstract/10.1103/z1dg-d5fx
+
+- formula: CoNb4Se8
+  decision: known
+  reason: Studied altermagnet (Nature Communications 2025).
+  checks:
+    prior_altermagnet:
+      status: studied
+      sources:
+      - https://www.ornl.gov/publication/altermagnetism-layered-intercalated-transition-metal-dichalcogenide-conb4se8
+
+- formula: CoTa4Se8
+  decision: known
+  reason: Studied altermagnet (ARPES, Nature Communications 2026).
+  checks:
+    prior_altermagnet:
+      status: studied
+      sources:
+      - https://mason.gmu.edu/~imazin2/list/Milo
+      - intercalated_tmd_am
+
+- formula: FeNb4S8
+  decision: known
+  reason: Intercalated M1/4(Nb,Ta)X2 family is studied as altermagnets; Fe site order makes properties sample-dependent.
+  checks:
+    prior_altermagnet:
+      status: named
+      note: listed as an altermagnet in Chen et al. 2025, Supplementary Table XXIX (MAGNDATA 0.1007)
+      sources:
+      - intercalated_tmd_am
+      - magnon_catalog
+    structure:
+      status: single_study
+      note: magnetic properties sensitive to Fe site order
+      sources:
+      - https://my.eng.utah.edu/~fliu/pdfs/Inorg Chem 2023 62 18179.pdf
+
+- formula: Co7Nb25Se50
+  decision: known
+  reason: 'Co-intercalated NbSe2: same studied altermagnet family as CoNb4Se8.'
+  checks:
+    prior_altermagnet:
+      status: family
+      sources:
+      - intercalated_tmd_am
+      - https://www.ornl.gov/publication/altermagnetism-layered-intercalated-transition-metal-dichalcogenide-conb4se8
+
+- formula: CrNb4S8
+  decision: known
+  reason: Intercalated TMD family studied as altermagnets.
+  checks:
+    prior_altermagnet:
+      status: named
+      note: listed as an altermagnet in Chen et al. 2025, Supplementary Table XXIX (MAGNDATA 0.708)
+      sources:
+      - intercalated_tmd_am
+      - magnon_catalog
+
+- formula: Fe2Mo3O8
+  decision: known
+  reason: Studied as a (bi-)altermagnet.
+  checks:
+    prior_altermagnet:
+      status: studied
+      sources:
+      - https://journals.aps.org/prb/abstract/10.1103/dqg4-6l7n
+      - https://arxiv.org/html/2512.00737v1
+      - magnon_catalog
+
+- formula: Co2Mo3O8
+  decision: known
+  reason: Called an altermagnet candidate in a 2025 phonon study.
+  checks:
+    prior_altermagnet:
+      status: named
+      note: listed as an altermagnet in Chen et al. 2025, Supplementary Table XXIX (MAGNDATA 0.332, 0.338)
+      sources:
+      - https://opus.bibliothek.uni-augsburg.de/opus4/files/129046/129046.pdf
+      - magnon_catalog
+
+- formula: Ca2RuO4
+  decision: known
+  reason: Studied altermagnet candidate (reviews and theory).
+  checks:
+    prior_altermagnet:
+      status: studied
+      sources:
+      - https://iris.cnr.it/retrieve/f5c7bacd-4b3f-4046-9c7c-8dc307571f43/Cuono_2025_J._Phys.__Condens._Matter_37_053002.pdf
+      - https://pubs.rsc.org/en/content/articlehtml/2025/nr/d4nr04053h
+
+- formula: CuFeS2
+  decision: known
+  reason: Studied as an altermagnetic semiconductor.
+  checks:
+    prior_altermagnet:
+      status: studied
+      sources:
+      - https://arxiv.org/html/2503.21637v2
+      - magnon_catalog
+
+- formula: NiS2
+  decision: known
+  reason: Used as the example of an achiral non-collinear altermagnet.
+  checks:
+    prior_altermagnet:
+      status: studied
+      sources:
+      - https://arxiv.org/html/2603.01329v1
+
+- formula: La2Mn2Se2O3
+  decision: known
+  reason: Studied d-wave altermagnet (PRM 2025).
+  checks:
+    prior_altermagnet:
+      status: studied
+      sources:
+      - https://par.nsf.gov/servlets/purl/10574234
+
+- formula: FeCO3
+  name: siderite
+  decision: known
+  reason: 'Only theory calls it an altermagnet; strong Ising AFM with T_N 38 K and natural and synthetic crystals: a good control next to CoF2.'
+  checks:
+    prior_altermagnet:
+      status: named
+      note: listed as an altermagnet in Chen et al. 2025, Supplementary Table XXIX (MAGNDATA 0.116); theory only (DFT+DMFT, symmetry catalogues); no experiment on it as an altermagnet found
+      sources:
+      - https://arxiv.org/pdf/2401.11065.pdf
+      - calcite_am
+      - magnon_catalog
+    prior_field_selection:
+      status: none_found
+      checked:
+      - huang2026 Table IV
+    ising:
+      status: 'yes'
+      note: order parameter consistent with a highly anisotropic Ising-type system; classic Ising metamagnet
+      sources:
+      - https://data.zhenzhi.com/details/1/1009855584
+      - https://scilit.com/publications/21612f9844c6c3c8ab6fb0ee993ced0e
+    samples:
+      status: single_crystals
+      note: natural single crystals; impurity-free synthetic crystals grown (2018)
+      sources:
+      - https://scilit.com/publications/21612f9844c6c3c8ab6fb0ee993ced0e
+      - https://zh.mindat.org/reference.php?id=154281
+    measurements:
+      status: 'yes'
+      note: T_N = 38.4 K; metamagnetism of siderite (J. Appl. Phys. 1963)
+      sources:
+      - https://data.zhenzhi.com/details/1/1009855584
+      - https://scilit.com/publications/d6bee385d90533502fb6c79cb7670e81
+
+- formula: CoF3
+  decision: known
+  reason: Named among trigonal altermagnets (theory).
+  checks:
+    prior_altermagnet:
+      status: named
+      note: listed as an altermagnet in Chen et al. 2025, Supplementary Table XXIX (MAGNDATA 0.334)
+      sources:
+      - calcite_am
+      - magnon_catalog
+
+- formula: Fe2LiF6
+  decision: known
+  reason: LiFe2F6 is a top candidate in the full-MAGNDATA altermagnet screen.
+  checks:
+    prior_altermagnet:
+      status: named
+      note: listed as an altermagnet in Chen et al. 2025, Supplementary Table XXIX (MAGNDATA 0.501)
+      sources:
+      - sufyan2026
+      - magnon_catalog
+
+- formula: Al8CaFe4
+  decision: known
+  reason: Ca(Al2Fe)4 is a top candidate in the full-MAGNDATA altermagnet screen.
+  checks:
+    prior_altermagnet:
+      status: named
+      sources:
+      - sufyan2026
+
+- formula: CrTlO3
+  decision: known
+  reason: Named in altermagnet catalogues; metastable high-pressure phase, powder only.
+  checks:
+    prior_altermagnet:
+      status: named
+      note: listed as an altermagnet in Chen et al. 2025, Supplementary Table XXIX (MAGNDATA 0.309)
+      sources:
+      - sufyan2026
+      - https://arxiv.org/pdf/2609.02767
+      - magnon_catalog
+    samples:
+      status: powder_only
+      sources:
+      - https://arxiv.org/pdf/1702.04523
+
+- formula: CrScO3
+  decision: known
+  reason: Named in the altermagnet magnon catalogue; metastable high-pressure phase, powder only.
+  checks:
+    prior_altermagnet:
+      status: named
+      note: listed as an altermagnet in Chen et al. 2025, Supplementary Table XXIX (MAGNDATA 0.307)
+      sources:
+      - magnon_catalog
+    samples:
+      status: powder_only
+      sources:
+      - https://arxiv.org/pdf/1702.04523
+
+- formula: CrInO3
+  decision: known
+  reason: Named in altermagnet catalogues; metastable high-pressure phase, powder only.
+  checks:
+    prior_altermagnet:
+      status: named
+      note: listed as an altermagnet in Chen et al. 2025, Supplementary Table XXIX (MAGNDATA 0.308)
+      sources:
+      - https://arxiv.org/pdf/2609.02767
+      - magnon_catalog
+    samples:
+      status: powder_only
+      sources:
+      - https://arxiv.org/pdf/1702.04523
+
+- formula: Ba3NiRu2O9
+  decision: known
+  reason: Band structure shown in 'Altermagnetism in 6H perovskites'.
+  checks:
+    prior_altermagnet:
+      status: named
+      note: listed as an altermagnet in Chen et al. 2025, Supplementary Table XXIX (MAGNDATA 0.748)
+      sources:
+      - h6_perovskites
+      - magnon_catalog
+
+- formula: Ba3Ru2TbO9
+  decision: not_shortlisted
+  reason: Tb4+ is an S-state ion (not Ising) and published magnetic structures disagree; 6H-perovskite family discussed as altermagnets.
+  checks:
+    prior_altermagnet:
+      status: family
+      sources:
+      - h6_perovskites
+    ising:
+      status: 'no'
+      note: Tb4+ 4f7, L = 0, S = 7/2
+      sources:
+      - https://pubs.rsc.org/en/content/articlelanding/2025/tc/d5tc01652e
+    structure:
+      status: disputed
+      note: moment directions differ between reports; the 2025 PRB says an earlier magnetic space group was inconsistent with the reported structure
+      sources:
+      - https://journals.aps.org/prb/pdf/10.1103/pbtn-g5wz
+      - https://pubs.rsc.org/en/Content/ArticleLanding/2001/JM/B105134M
+
+- formula: Ir2Nd2O7
+  decision: known
+  reason: AIAO iridates are discussed as non-collinear counterparts of altermagnets; no altermagnetic subsystem by our decomposition.
+  checks:
+    prior_altermagnet:
+      status: named
+      sources:
+      - aiao_iridates
+
+- formula: Eu2Ir2O7
+  decision: known
+  reason: AIAO iridates are discussed as non-collinear counterparts of altermagnets.
+  checks:
+    prior_altermagnet:
+      status: named
+      sources:
+      - aiao_iridates
+
+- formula: Ir2Yb2O7
+  decision: known
+  reason: Pyrochlore iridate family discussed as non-collinear counterparts of altermagnets.
+  checks:
+    prior_altermagnet:
+      status: family
+      sources:
+      - aiao_iridates
+
+- formula: MnYO3
+  decision: known
+  reason: h-YMnO3 identified as a non-collinear 'beta-phase' of unconventional magnetism; magnetic structure long debated.
+  checks:
+    prior_altermagnet:
+      status: named
+      sources:
+      - https://arxiv.org/html/2601.01499v1
+    structure:
+      status: disputed
+      sources:
+      - https://journals.aps.org/prb/abstract/10.1103/n3q4-sjmq
+
+- formula: MnPb2O4
+  decision: known
+  reason: Pb2MnO4 used as an example of altermagnet-like spin textures in non-collinear AFMs.
+  checks:
+    prior_altermagnet:
+      status: named
+      sources:
+      - radaelli2025
+
+- formula: IrMn3Ge
+  decision: known
+  reason: Mn3Ir(Ge,Si) used as an example of altermagnet-like spin textures; no altermagnetic subsystem by our decomposition.
+  checks:
+    prior_altermagnet:
+      status: named
+      sources:
+      - radaelli2025
+
+- formula: IrMn3Si
+  decision: known
+  reason: Mn3Ir(Ge,Si) used as an example of altermagnet-like spin textures.
+  checks:
+    prior_altermagnet:
+      status: named
+      sources:
+      - radaelli2025
+
+- formula: Nd2Zr2O7
+  decision: not_shortlisted
+  reason: AIAO Ising pyrochlore with no altermagnetic subsystem; field control of AIAO domains along [111] already reported.
+  checks:
+    prior_field_selection:
+      status: observed
+      note: AIAO domain structure controlled by a field along [111]
+      sources:
+      - https://arxiv.org/pdf/1704.07600
+    ising:
+      status: 'yes'
+      sources:
+      - https://arxiv.org/html/2401.15027v2
+
+- formula: Nd2Sn2O7
+  decision: not_shortlisted
+  reason: AIAO Ising pyrochlore (no altermagnetic subsystem); same physics as Nd2Zr2O7, where field selection is already seen.
+  checks:
+    ising:
+      status: 'yes'
+      sources:
+      - https://arxiv.org/html/2401.15027v2
+
+- formula: Hf2Nd2O7
+  decision: not_shortlisted
+  reason: AIAO Ising pyrochlore (no altermagnetic subsystem); same physics as Nd2Zr2O7, where field selection is already seen.
+  checks:
+    ising:
+      status: 'yes'
+      sources:
+      - https://arxiv.org/html/2401.15027v2
+
+- formula: Sm2Ti2O7
+  decision: not_shortlisted
+  reason: AIAO Ising pyrochlore (no altermagnetic subsystem); T_N 0.35 K; isotopically enriched crystal exists.
+  checks:
+    ising:
+      status: 'yes'
+      sources:
+      - https://ornl.gov/publication/dipolar-octupolar-ising-antiferromagnetism-sm2ti2o7-moment-fragmentation-candidate
+    samples:
+      status: single_crystals
+      sources:
+      - https://ornl.gov/publication/dipolar-octupolar-ising-antiferromagnetism-sm2ti2o7-moment-fragmentation-candidate
+
+- formula: Er2Ge2O7
+  decision: not_shortlisted
+  reason: Local-Ising pyrogermanate (T_N 1.15 K) but no altermagnetic subsystem; a field-selection candidate outside the altermagnet question.
+  checks:
+    ising:
+      status: 'yes'
+      sources:
+      - https://arxiv.org/pdf/1810.00446
+    measurements:
+      status: 'yes'
+      note: metamagnetic transition below 1 T; single-crystal neutron
+      sources:
+      - https://arxiv.org/pdf/1810.00446
+
+- formula: MnYbO3
+  decision: not_shortlisted
+  reason: No altermagnetic subsystem by our decomposition; hexagonal manganite with Mn3+ (not Ising).
+  checks:
+    samples:
+      status: single_crystals
+      sources:
+      - https://arxiv.org/pdf/1809.09370
+
+- formula: Fe2Rb2As2O9
+  decision: not_shortlisted
+  reason: Magnetization shows an uncompensated moment / weak ferromagnetism, at odds with the compensated structure.
+  checks:
+    prior_altermagnet:
+      status: none_found
+      checked:
+      - 'web: Fe2Rb2As2O9 OR Rb2Fe2O(AsO4)2 magnetic'
+    measurements:
+      status: 'yes'
+      note: uncompensated magnetization at low field; earlier report of a weak ferromagnetic state near 25 K
+      sources:
+      - https://www.ornl.gov/publication/complex-magnetic-behavior-sawtooth-fe-chains-rb2fe2oaso42
+      - https://sigmaaldrich.com/PR/en/tech-docs/paper/70806
+    samples:
+      status: single_crystals
+      sources:
+      - https://arxiv.org/pdf/1401.1539
+
+- formula: Cu2Er2O5
+  decision: not_shortlisted
+  reason: Mixed (one altermagnetic subsystem); only the 1991 magnetic study found, too little to judge.
+  checks:
+    prior_altermagnet:
+      status: none_found
+      checked:
+      - 'web: Er2Cu2O5 magnetic structure neutron Er Cu antiferromagnetic 28 K'
+    structure:
+      status: single_study
+      sources:
+      - https://cod.psdi.ac.uk/1006085.cif@14
+
+- formula: Tb3Ge5
+  decision: not_shortlisted
+  reason: Mixed (one altermagnetic subsystem); only the 1989 structure paper, no other literature found.
+  checks:
+    prior_altermagnet:
+      status: none_found
+      checked:
+      - 'web: Tb3Ge5 antiferromagnet magnetic structure'
+
+- formula: ErGe2
+  decision: not_shortlisted
+  reason: Actually ErGe1.83 (Ge-deficient, disordered); one 1997 powder study.
+  checks:
+    structure:
+      status: single_study
+      note: ErGe2-x with x = 0.17, Cmc21
+      sources:
+      - https://eprints.soton.ac.uk/256321/1/oleksyn53.pdf
+    prior_altermagnet:
+      status: named
+      note: listed as an altermagnet in Chen et al. 2025, Supplementary Table XXIX (MAGNDATA 0.344)
+      sources:
+      - magnon_catalog
+
+- formula: HoTm4
+  decision: not_shortlisted
+  reason: Random Ho-Tm alloy (MAGNDATA entry is an ordered model) with competing Ho/Tm anisotropies.
+  checks:
+    structure:
+      status: single_study
+      note: Ho favours the basal plane, Tm the c axis
+      sources:
+      - https://www.fys.ku.dk/~jjensen/Book/HoTmalloys.pdf
+      - https://orbit.dtu.dk/en/publications/magnetic-phase-diagram-of-hosubxsubtmsub1subsub-subsubxsub-alloys/
+
+- formula: BaMn2NdO6
+  decision: not_shortlisted
+  reason: Mn moments (not Ising), T_N 235 K, crystal structure controversial.
+  checks:
+    prior_altermagnet:
+      status: none_found
+      checked:
+      - 'web: NdBaMn2O6 magnetic structure Physical Review B 2025 altermagnet'
+    structure:
+      status: disputed
+      sources:
+      - https://zaguan.unizar.es/record/145613/files/texto_completo.pdf
+      - https://journals.aps.org/prb/abstract/10.1103/y4sd-sl69
+
+- formula: Mn2O3
+  decision: not_shortlisted
+  reason: Magnetic structure described as not completely solved; Mn3+ not Ising.
+  checks:
+    prior_altermagnet:
+      status: none_found
+      checked:
+      - 'web: Mn2O3 bixbyite altermagnet'
+    structure:
+      status: disputed
+      sources:
+      - https://ar5iv.labs.arxiv.org/html/1211.6960
+
+- formula: Bi2NiO2F4
+  decision: not_shortlisted
+  reason: Ni2+ (not Ising), T_N 45 K, powder Aurivillius oxyfluoride; little magnetic data found.
+  checks:
+    prior_altermagnet:
+      status: none_found
+      checked:
+      - 'web: Bi2NiO2F4 magnetic structure antiferromagnet'
+
+- formula: Fe2SiO4
+  decision: not_reviewed
+  priority: next
+  reason: 'Fayalite: collinear below 65 K, canted below 23 K; Fe2+ anisotropy and altermagnet label not checked yet.'
+  checks:
+    structure:
+      status: confirmed
+      note: recent high-resolution neutron agrees with previous studies
+      sources:
+      - https://epubs.stfc.ac.uk/work/54374102
+
+- formula: Ba5Co5O13Cl
+  decision: known
+  reason: Listed as an altermagnet in the Chen et al. (Nature 2025) catalogue; not otherwise reviewed.
+  checks:
+    prior_altermagnet:
+      status: named
+      note: listed as an altermagnet in Chen et al. 2025, Supplementary Table XXIX (MAGNDATA 0.118)
+      sources:
+      - magnon_catalog
+
+- formula: CaCo2TeO6
+  decision: not_reviewed
+  priority: next
+  reason: Co or Fe compound that may be strongly anisotropic; review in the next batch.
+
+- formula: Co2SiO4
+  decision: not_reviewed
+  priority: next
+  reason: Co or Fe compound that may be strongly anisotropic; review in the next batch.
+
+- formula: Co6Te4H3O19
+  decision: not_reviewed
+  priority: next
+  reason: Co or Fe compound that may be strongly anisotropic; review in the next batch.
+
+- formula: CoNa3C2O6Cl
+  decision: not_reviewed
+  priority: next
+  reason: Co or Fe compound that may be strongly anisotropic; review in the next batch.
+
+- formula: CoSO4
+  decision: not_reviewed
+  priority: next
+  reason: Co or Fe compound that may be strongly anisotropic; review in the next batch.
+
+- formula: CoSrVHO5
+  decision: not_reviewed
+  priority: next
+  reason: Co or Fe compound that may be strongly anisotropic; review in the next batch.
+
+- formula: Cs2Fe2Mo3O12
+  decision: not_reviewed
+  priority: next
+  reason: Co or Fe compound that may be strongly anisotropic; review in the next batch.
+
+- formula: CuFePO5
+  decision: known
+  reason: Listed as an altermagnet in the Chen et al. (Nature 2025) catalogue; not otherwise reviewed.
+  checks:
+    prior_altermagnet:
+      status: named
+      note: listed as an altermagnet in Chen et al. 2025, Supplementary Table XXIX (MAGNDATA 0.260)
+      sources:
+      - magnon_catalog
+
+- formula: Fe2NH4F6
+  decision: not_reviewed
+  priority: next
+  reason: Co or Fe compound that may be strongly anisotropic; review in the next batch.
+
+- formula: Fe2PO5
+  decision: known
+  reason: Listed as an altermagnet in the Chen et al. (Nature 2025) catalogue; not otherwise reviewed.
+  checks:
+    prior_altermagnet:
+      status: named
+      note: listed as an altermagnet in Chen et al. 2025, Supplementary Table XXIX (MAGNDATA 0.263)
+      sources:
+      - magnon_catalog
+
+- formula: Fe2SiS4
+  decision: not_reviewed
+  priority: next
+  reason: Co or Fe compound that may be strongly anisotropic; review in the next batch.
+
+- formula: Fe4K2O7
+  decision: known
+  reason: Listed as an altermagnet in the Chen et al. (Nature 2025) catalogue; not otherwise reviewed.
+  checks:
+    prior_altermagnet:
+      status: named
+      note: listed as an altermagnet in Chen et al. 2025, Supplementary Table XXIX (MAGNDATA 0.503)
+      sources:
+      - magnon_catalog
+
+- formula: FeNiPO5
+  decision: known
+  reason: Listed as an altermagnet in the Chen et al. (Nature 2025) catalogue; not otherwise reviewed.
+  checks:
+    prior_altermagnet:
+      status: named
+      note: listed as an altermagnet in Chen et al. 2025, Supplementary Table XXIX (MAGNDATA 0.261)
+      sources:
+      - magnon_catalog
+
+- formula: FeZnH4O2F5
+  decision: known
+  reason: Listed as an altermagnet in the Chen et al. (Nature 2025) catalogue; not otherwise reviewed.
+  checks:
+    prior_altermagnet:
+      status: named
+      note: listed as an altermagnet in Chen et al. 2025, Supplementary Table XXIX (MAGNDATA 0.575)
+      sources:
+      - magnon_catalog
+
+- formula: CeMn2Ge4O12
+  decision: known
+  reason: Listed as an altermagnet in the Chen et al. (Nature 2025) catalogue; not otherwise reviewed.
+  checks:
+    prior_altermagnet:
+      status: named
+      note: listed as an altermagnet in Chen et al. 2025, Supplementary Table XXIX (MAGNDATA 0.189)
+      sources:
+      - magnon_catalog
+
+- formula: CoMn3Ge
+  decision: not_reviewed
+  reason: 3d or 4d/5d ion not expected to be Ising; lower priority, not reviewed yet.
+
+- formula: CrLuWO6
+  decision: not_reviewed
+  reason: 3d or 4d/5d ion not expected to be Ising; lower priority, not reviewed yet.
+
+- formula: CrNiO4
+  decision: known
+  reason: Listed as an altermagnet in the Chen et al. (Nature 2025) catalogue; not otherwise reviewed.
+  checks:
+    prior_altermagnet:
+      status: named
+      note: listed as an altermagnet in Chen et al. 2025, Supplementary Table XXIX (MAGNDATA 0.896)
+      sources:
+      - magnon_catalog
+
+- formula: Cu2Y2O5
+  decision: known
+  reason: Listed as an altermagnet in the Chen et al. (Nature 2025) catalogue; not otherwise reviewed.
+  checks:
+    prior_altermagnet:
+      status: named
+      note: listed as an altermagnet in Chen et al. 2025, Supplementary Table XXIX (MAGNDATA 0.241)
+      sources:
+      - magnon_catalog
+
+- formula: Mn2ZrGe4O12
+  decision: known
+  reason: Listed as an altermagnet in the Chen et al. (Nature 2025) catalogue; not otherwise reviewed.
+  checks:
+    prior_altermagnet:
+      status: named
+      note: listed as an altermagnet in Chen et al. 2025, Supplementary Table XXIX (MAGNDATA 0.315)
+      sources:
+      - magnon_catalog
+
+- formula: Mn3RhGe
+  decision: not_reviewed
+  reason: 3d or 4d/5d ion not expected to be Ising; lower priority, not reviewed yet.
+
+- formula: MnNa2C6H8O10
+  decision: known
+  reason: Listed as an altermagnet in the Chen et al. (Nature 2025) catalogue; not otherwise reviewed.
+  checks:
+    prior_altermagnet:
+      status: named
+      note: listed as an altermagnet in Chen et al. 2025, Supplementary Table XXIX (MAGNDATA 0.955)
+      sources:
+      - magnon_catalog
+
+- formula: NiPbO3
+  decision: known
+  reason: Listed as an altermagnet in the Chen et al. (Nature 2025) catalogue; not otherwise reviewed.
+  checks:
+    prior_altermagnet:
+      status: named
+      note: listed as an altermagnet in Chen et al. 2025, Supplementary Table XXIX (MAGNDATA 0.21)
+      sources:
+      - magnon_catalog
+
+- formula: NiTe2O5
+  decision: not_reviewed
+  reason: 3d or 4d/5d ion not expected to be Ising; lower priority, not reviewed yet.
+
+- formula: Cr10Nd9SrO30
+  decision: not_shortlisted
+  reason: 'Doped or mixed-site structure: disorder broadens the transition, which confounds the broadening measurement.'
+
+- formula: Cr20Nd17Sr3O60
+  decision: not_shortlisted
+  reason: 'Doped or mixed-site structure: disorder broadens the transition, which confounds the broadening measurement.'
+
+- formula: Cr20Nd19SrO60
+  decision: not_shortlisted
+  reason: 'Doped or mixed-site structure: disorder broadens the transition, which confounds the broadening measurement.'
+
+- formula: FeHo100Mn99O300
+  decision: not_shortlisted
+  reason: 'Doped or mixed-site structure: disorder broadens the transition, which confounds the broadening measurement.'
+
+- formula: FeHo20Mn19O60
+  decision: not_shortlisted
+  reason: 'Doped or mixed-site structure: disorder broadens the transition, which confounds the broadening measurement.'
+
+- formula: NbNd2ScO7
+  decision: not_shortlisted
+  reason: 'Doped or mixed-site structure: disorder broadens the transition, which confounds the broadening measurement.'
+
+- formula: Bi19Fe20HoO60
+  decision: not_shortlisted
+  reason: 'Doped or mixed-site structure: disorder broadens the transition, which confounds the broadening measurement.'
+  checks:
+    prior_altermagnet:
+      status: named
+      note: listed as an altermagnet in Chen et al. 2025, Supplementary Table XXIX (MAGNDATA 0.555)
+      sources:
+      - magnon_catalog
+
+- formula: Bi256Cr523Fe477La744O3000
+  decision: not_shortlisted
+  reason: 'Doped or mixed-site structure: disorder broadens the transition, which confounds the broadening measurement.'
+  checks:
+    prior_altermagnet:
+      status: named
+      note: listed as an altermagnet in Chen et al. 2025, Supplementary Table XXIX (MAGNDATA 0.373)
+      sources:
+      - magnon_catalog
+
+- formula: Bi9Fe10HoO30
+  decision: not_shortlisted
+  reason: 'Doped or mixed-site structure: disorder broadens the transition, which confounds the broadening measurement.'
+  checks:
+    prior_altermagnet:
+      status: named
+      note: listed as an altermagnet in Chen et al. 2025, Supplementary Table XXIX (MAGNDATA 0.556)
+      sources:
+      - magnon_catalog
+
+- formula: Co10Er3Sr7O30
+  decision: not_shortlisted
+  reason: 'Doped or mixed-site structure: disorder broadens the transition, which confounds the broadening measurement.'
+  checks:
+    prior_altermagnet:
+      status: named
+      note: listed as an altermagnet in Chen et al. 2025, Supplementary Table XXIX (MAGNDATA 0.533)
+      sources:
+      - magnon_catalog
+
+- formula: Co10Ho3Sr7O30
+  decision: not_shortlisted
+  reason: 'Doped or mixed-site structure: disorder broadens the transition, which confounds the broadening measurement.'
+  checks:
+    prior_altermagnet:
+      status: named
+      note: listed as an altermagnet in Chen et al. 2025, Supplementary Table XXIX (MAGNDATA 0.532)
+      sources:
+      - magnon_catalog
+
+- formula: Co10Sr7Tb3O30
+  decision: not_shortlisted
+  reason: 'Doped or mixed-site structure: disorder broadens the transition, which confounds the broadening measurement.'
+  checks:
+    prior_altermagnet:
+      status: named
+      note: listed as an altermagnet in Chen et al. 2025, Supplementary Table XXIX (MAGNDATA 0.531)
+      sources:
+      - magnon_catalog
+
+- formula: Fe151Mn149B100O500
+  decision: not_shortlisted
+  reason: 'Doped or mixed-site structure: disorder broadens the transition, which confounds the broadening measurement.'
+  checks:
+    prior_altermagnet:
+      status: named
+      note: listed as an altermagnet in Chen et al. 2025, Supplementary Table XXIX (MAGNDATA 0.389)
+      sources:
+      - magnon_catalog
+
+- formula: Fe30La5Sr35O75F26
+  decision: not_shortlisted
+  reason: 'Doped or mixed-site structure: disorder broadens the transition, which confounds the broadening measurement.'
+
+- formula: Ba2CrReO6
+  decision: not_shortlisted
+  reason: 'Doped or mixed-site structure: disorder broadens the transition, which confounds the broadening measurement.'
+
+- formula: Ba3Cr3ReO9
+  decision: not_shortlisted
+  reason: 'Doped or mixed-site structure: disorder broadens the transition, which confounds the broadening measurement.'
+
+- formula: Cu823Mn1177As1000
+  decision: not_shortlisted
+  reason: 'Doped or mixed-site structure: disorder broadens the transition, which confounds the broadening measurement.'
+
+- formula: Mg6Ni44Pb25V50O200
+  decision: not_shortlisted
+  reason: 'Doped or mixed-site structure: disorder broadens the transition, which confounds the broadening measurement.'
+
+- formula: Mn250Nd68Sr125Tb57O750
+  decision: not_shortlisted
+  reason: 'Doped or mixed-site structure: disorder broadens the transition, which confounds the broadening measurement.'
+
+- formula: Mn500Nd193Sr250Tb57O1500
+  decision: not_shortlisted
+  reason: 'Doped or mixed-site structure: disorder broadens the transition, which confounds the broadening measurement.'
+
+- formula: CeFeO3
+  decision: known
+  reason: Listed as an altermagnet in the Chen et al. (Nature 2025) catalogue; not otherwise reviewed.
+  checks:
+    prior_altermagnet:
+      status: named
+      note: listed as an altermagnet in Chen et al. 2025, Supplementary Table XXIX (MAGNDATA 0.758)
+      sources:
+      - magnon_catalog
+
+- formula: CrErO3
+  decision: not_reviewed
+  priority: next
+  reason: Rare-earth (4f) ordering in a degree >= 3 low-temperature phase; review in the next batch.
+
+- formula: CrLaO3
+  decision: known
+  reason: Listed as an altermagnet in the Chen et al. (Nature 2025) catalogue; not otherwise reviewed.
+  checks:
+    prior_altermagnet:
+      status: named
+      note: listed as an altermagnet in Chen et al. 2025, Supplementary Table XXIX (MAGNDATA 0.323, 0.416)
+      sources:
+      - magnon_catalog
+
+- formula: CrSmO3
+  decision: not_reviewed
+  priority: next
+  reason: Rare-earth (4f) ordering in a degree >= 3 low-temperature phase; review in the next batch.
+
+- formula: CuC4N3H9O6
+  decision: known
+  reason: Listed as an altermagnet in the Chen et al. (Nature 2025) catalogue; not otherwise reviewed.
+  checks:
+    prior_altermagnet:
+      status: named
+      note: listed as an altermagnet in Chen et al. 2025, Supplementary Table XXIX (MAGNDATA 0.254)
+      sources:
+      - magnon_catalog
+
+- formula: DyFeO3
+  decision: known
+  reason: Low-temperature (Gamma1, below the Morin transition) phase already in Huang et al. Table IV; also a top candidate in the full-MAGNDATA altermagnet screen.
+  checks:
+    prior_altermagnet:
+      status: named
+      note: listed as an altermagnet in Chen et al. 2025, Supplementary Table XXIX (MAGNDATA 0.840, 0.841)
+      sources:
+      - sufyan2026
+      - huang2026
+      - magnon_catalog
+    prior_field_selection:
+      status: proposed
+      sources:
+      - huang2026
+
+- formula: HoMnO3
+  decision: not_reviewed
+  priority: next
+  reason: Rare-earth (4f) ordering in a degree >= 3 low-temperature phase; review in the next batch.
+
+- formula: KMnF3
+  decision: known
+  reason: Tetragonal AFM phase (degree 5) already in Huang et al. Table IV.
+  checks:
+    prior_altermagnet:
+      status: named
+      note: listed as an altermagnet in Chen et al. 2025, Supplementary Table XXIX (MAGNDATA 0.433)
+      sources:
+      - huang2026
+      - magnon_catalog
+    prior_field_selection:
+      status: proposed
+      sources:
+      - huang2026
+
+- formula: Mn2GeO4
+  decision: not_reviewed
+  reason: 3d or 4d/5d ion not expected to be Ising; lower priority, not reviewed yet.
+
+- formula: TmVO3
+  decision: not_reviewed
+  priority: next
+  reason: Rare-earth (4f) ordering in a degree >= 3 low-temperature phase; review in the next batch.
